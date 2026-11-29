@@ -1,9 +1,64 @@
 {
-  "generatedAt": "2026-11-28T21:47:17.901Z",
+  "generatedAt": "2026-11-29T13:29:41.657Z",
   "batchSize": 120,
   "successfulCount": 5,
-  "failedCount": 7,
+  "failedCount": 13,
   "results": [
+    {
+      "company": "Affine Analytics",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://affineanalytics.com/about-us/careers/",
+        "title": "Careers",
+        "discoveredAt": "2026-11-29T13:29:32.337Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Canoo India (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://kanooit.com/careers/",
+        "title": "Careers - Kanoo",
+        "discoveredAt": "2026-11-29T13:29:38.599Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Cleartrip",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.cleartrip.ae/careers",
+        "title": "Careers at Cleartrip - Join Our Team",
+        "discoveredAt": "2026-11-29T13:29:38.553Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Cleartrip (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.cleartrip.ae/careers",
+        "title": "Careers at Cleartrip - Join Our Team",
+        "discoveredAt": "2026-11-29T13:29:38.526Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Dezerv",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.dezerv.in/careers/",
+        "title": "Careers",
+        "discoveredAt": "2026-11-29T13:29:39.198Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
     {
       "company": "Algoworks Solutions",
       "found": {
@@ -5448,70 +5503,21 @@
         "discoveredAt": "2026-10-04T23:14:51.090Z",
         "discoveryMethod": "homepage-link-crawl"
       }
-    },
-    {
-      "company": "Ecom Express Logistics",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://mousemacrorecorder.com/careers/",
-        "title": "Join Our Team",
-        "discoveredAt": "2026-10-04T23:14:53.233Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Arcesium",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.arcesium.com/careers",
-        "title": "Careers - Arcesium",
-        "discoveredAt": "2026-10-01T23:56:09.198Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Daf India (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.daf.com/en/working-at-daf/vacancies",
-        "title": "Vacancies - DAF Trucks N.V.",
-        "discoveredAt": "2026-09-30T23:55:19.817Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Decentro",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://decentro.tech/careers",
-        "title": "We&#x27;re hiring | Fintech Jobs at API Banking Platform - Decentro",
-        "discoveredAt": "2026-09-30T19:26:16.896Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Desktop Metal",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.desktopmetal.com/careers",
-        "title": "Partner with the binder jetting leaders | Desktop Metal",
-        "discoveredAt": "2026-09-30T19:26:16.124Z",
-        "discoveryMethod": "search-result"
-      }
     }
   ],
   "failures": [
     "3i Infotech: search returned anti-bot page",
+    "Aditya Birla Money (IT): search returned anti-bot page",
+    "Aibono: search returned anti-bot page",
+    "Airbus: search returned anti-bot page",
     "Allsec Technologies: search returned anti-bot page",
-    "Canoo India (IT): search returned anti-bot page",
-    "CASHe: company discovery timeout",
     "Cholamandalam Finance (IT): search returned anti-bot page",
     "Citicorp Services India: search returned anti-bot page",
-    "Coca-Cola India: search returned anti-bot page"
+    "Coca-Cola India: search returned anti-bot page",
+    "Crowe India: search returned anti-bot page",
+    "Dacia India (IT): search returned anti-bot page",
+    "Daffodil Software Pvt Ltd: search returned anti-bot page",
+    "Darwinbox HR Tech: search returned anti-bot page",
+    "Delhivery Supply Chain: search returned anti-bot page"
   ]
 }
