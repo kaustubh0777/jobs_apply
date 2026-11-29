@@ -1,9 +1,53 @@
 {
-  "generatedAt": "2026-11-29T13:29:41.657Z",
+  "generatedAt": "2026-11-29T21:48:36.962Z",
   "batchSize": 120,
-  "successfulCount": 5,
-  "failedCount": 13,
+  "successfulCount": 4,
+  "failedCount": 11,
   "results": [
+    {
+      "company": "Cholamandalam Finance (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://cholarisk.com/careers/",
+        "title": "Cholamandalam Careers | Chola MS Risk Career | Chola MS Jobs",
+        "discoveredAt": "2026-11-29T21:48:33.988Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Coca-Cola India",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.coca-colacompany.com/careers",
+        "title": "Careers at The Coca-Cola Company",
+        "discoveredAt": "2026-11-29T21:48:34.090Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Dacia India (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://careerpanels.com/company-career-portals/company/dacia",
+        "title": "Dacia Careers, Jobs and Official Career Portal | CareerPanels",
+        "discoveredAt": "2026-11-29T21:48:34.100Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Daffodil Software Pvt Ltd",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.daffodilsw.com/career/",
+        "title": "Careers & Culture at Daffodil Software",
+        "discoveredAt": "2026-11-29T21:48:34.012Z",
+        "discoveryMethod": "search-result"
+      }
+    },
     {
       "company": "Affine Analytics",
       "found": {
@@ -5459,65 +5503,19 @@
         "discoveredAt": "2026-10-05T05:50:21.342Z",
         "discoveryMethod": "homepage-link-crawl"
       }
-    },
-    {
-      "company": "ICICI Securities (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://icicisecurities.com/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-05T05:50:21.148Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "IDfy",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://idfy.com/careers/",
-        "title": "Careers",
-        "discoveredAt": "2026-10-05T05:50:23.330Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Dynatrace",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://dynatrace.com/careers",
-        "title": "Home | Dynatrace Careers",
-        "discoveredAt": "2026-10-04T23:14:50.963Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "EarlySalary (Fibe)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://earlysalary.com/careers/",
-        "title": "Careers",
-        "discoveredAt": "2026-10-04T23:14:51.090Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
     }
   ],
   "failures": [
     "3i Infotech: search returned anti-bot page",
-    "Aditya Birla Money (IT): search returned anti-bot page",
-    "Aibono: search returned anti-bot page",
-    "Airbus: search returned anti-bot page",
-    "Allsec Technologies: search returned anti-bot page",
-    "Cholamandalam Finance (IT): search returned anti-bot page",
+    "Aditya Birla Money (IT): company discovery timeout",
+    "Adobe: company discovery timeout",
+    "Aibono: company discovery timeout",
+    "Airbus: company discovery timeout",
+    "Allsec Technologies: company discovery timeout",
     "Citicorp Services India: search returned anti-bot page",
-    "Coca-Cola India: search returned anti-bot page",
     "Crowe India: search returned anti-bot page",
-    "Dacia India (IT): search returned anti-bot page",
-    "Daffodil Software Pvt Ltd: search returned anti-bot page",
     "Darwinbox HR Tech: search returned anti-bot page",
-    "Delhivery Supply Chain: search returned anti-bot page"
+    "Delhivery Supply Chain: search returned anti-bot page",
+    "Digitrak India (IT): search returned anti-bot page"
   ]
 }
