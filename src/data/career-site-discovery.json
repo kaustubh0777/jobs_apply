@@ -1,9 +1,53 @@
 {
-  "generatedAt": "2026-11-30T03:30:14.225Z",
+  "generatedAt": "2026-11-30T15:37:58.983Z",
   "batchSize": 120,
   "successfulCount": 4,
-  "failedCount": 4,
+  "failedCount": 5,
   "results": [
+    {
+      "company": "Auth0",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://www.okta.com/company/careers",
+        "title": "Careers ↗",
+        "discoveredAt": "2026-11-30T15:37:53.448Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Damco Solutions",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.damcogroup.com/careers",
+        "title": "Explore Job Opportunities at Damco | Careers - Damco Solutions",
+        "discoveredAt": "2026-11-30T15:37:58.694Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Delhivery Supply Chain",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.delhivery.com/careers?trk=public_post_comment-text",
+        "title": "Build Your Career with Delhivery - Join India&#x27;s Leading Logistics Innovator",
+        "discoveredAt": "2026-11-30T15:37:57.748Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Digitrak India (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://digitaltracksolutions.com/careers/",
+        "title": "Careers - Digitaltrack",
+        "discoveredAt": "2026-11-30T15:37:57.812Z",
+        "discoveryMethod": "search-result"
+      }
+    },
     {
       "company": "Citicorp Services India",
       "found": {
@@ -5459,56 +5503,13 @@
         "discoveredAt": "2026-10-05T05:50:01.019Z",
         "discoveryMethod": "homepage-link-crawl"
       }
-    },
-    {
-      "company": "HealthifyMe",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://healthifyme.com/careers",
-        "title": "HealthifyMe - Tech, Nutritionists & Fitness Trainer Jobs",
-        "discoveredAt": "2026-10-05T05:50:04.398Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "Hero MotoCorp (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://jobs.heromotocorp.com/viewalljobs",
-        "title": "EXPLORE CAREER OPTIONS",
-        "discoveredAt": "2026-10-05T05:50:03.693Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "HFCL",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://hfcl.com/company/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-05T05:50:02.805Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Honda India (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://hondaindia.com/careers",
-        "title": "Loading...",
-        "discoveredAt": "2026-10-05T05:50:14.185Z",
-        "discoveryMethod": "common-career-path"
-      }
     }
   ],
   "failures": [
     "3i Infotech: search returned anti-bot page",
-    "Damco Solutions: search returned anti-bot page",
-    "Delhivery Supply Chain: search returned anti-bot page",
-    "Digitrak India (IT): search returned anti-bot page"
+    "Airtel X Labs: search returned anti-bot page",
+    "Croma Digital: search returned anti-bot page",
+    "Daf India (IT): search returned anti-bot page",
+    "Desktop Metal: search returned anti-bot page"
   ]
 }
