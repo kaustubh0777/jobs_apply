@@ -1,9 +1,53 @@
 {
-  "generatedAt": "2026-11-29T21:48:36.962Z",
+  "generatedAt": "2026-11-30T03:30:14.225Z",
   "batchSize": 120,
   "successfulCount": 4,
-  "failedCount": 11,
+  "failedCount": 4,
   "results": [
+    {
+      "company": "Citicorp Services India",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://jobs.citi.com/location/india-jobs/287/1269750/2",
+        "title": "Job Search | Citi Careers",
+        "discoveredAt": "2026-11-30T03:30:14.118Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Crowe India",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.crowe.com/careers",
+        "title": "Careers | Crowe",
+        "discoveredAt": "2026-11-30T03:30:14.120Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Darwinbox HR Tech",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://darwinbox.com/careers",
+        "title": "Careers - Darwinbox | End-to-End HRMS Suite",
+        "discoveredAt": "2026-11-30T03:30:14.135Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Directi",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://directiveconsulting.com/about/careers/",
+        "title": "Explore Our Performance Marketing Careers - Directive",
+        "discoveredAt": "2026-11-30T03:30:14.116Z",
+        "discoveryMethod": "search-result"
+      }
+    },
     {
       "company": "Cholamandalam Finance (IT)",
       "found": {
@@ -5459,62 +5503,11 @@
         "discoveredAt": "2026-10-05T05:50:14.185Z",
         "discoveryMethod": "common-career-path"
       }
-    },
-    {
-      "company": "Honeywell",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://honeywell.com/careers",
-        "title": "Honeywell Careers: Find Jobs & Shape the Future",
-        "discoveredAt": "2026-10-05T05:50:14.156Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "Hugging Face",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://huggingface.com/careers",
-        "title": "Hugging Face - Current Openings",
-        "discoveredAt": "2026-10-05T05:50:15.338Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "Icertis",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://icertis.com/company/careers/",
-        "title": "Careers",
-        "discoveredAt": "2026-10-05T05:50:20.138Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "ICICI Bank (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.icicicareers.com/CareerApplicant/Career/Home",
-        "title": "Career opportunities",
-        "discoveredAt": "2026-10-05T05:50:21.342Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
     }
   ],
   "failures": [
     "3i Infotech: search returned anti-bot page",
-    "Aditya Birla Money (IT): company discovery timeout",
-    "Adobe: company discovery timeout",
-    "Aibono: company discovery timeout",
-    "Airbus: company discovery timeout",
-    "Allsec Technologies: company discovery timeout",
-    "Citicorp Services India: search returned anti-bot page",
-    "Crowe India: search returned anti-bot page",
-    "Darwinbox HR Tech: search returned anti-bot page",
+    "Damco Solutions: search returned anti-bot page",
     "Delhivery Supply Chain: search returned anti-bot page",
     "Digitrak India (IT): search returned anti-bot page"
   ]
