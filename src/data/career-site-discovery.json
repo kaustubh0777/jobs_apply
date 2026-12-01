@@ -1,9 +1,42 @@
 {
-  "generatedAt": "2026-11-30T15:37:58.983Z",
+  "generatedAt": "2026-12-01T06:58:29.380Z",
   "batchSize": 120,
-  "successfulCount": 4,
-  "failedCount": 5,
+  "successfulCount": 3,
+  "failedCount": 6,
   "results": [
+    {
+      "company": "Airtel X Labs",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://erey.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
+        "title": "Search Jobs - Airtel Africa Careers Careers",
+        "discoveredAt": "2026-12-01T06:58:26.043Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Arcesium",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.arcesium.com/careers",
+        "title": "Careers - Arcesium",
+        "discoveredAt": "2026-12-01T06:58:26.030Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Croma Digital",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.croma.com/careers-at-croma",
+        "title": "Career Opportunities at Croma | Buy Electronic Appliances online | Croma",
+        "discoveredAt": "2026-12-01T06:58:26.394Z",
+        "discoveryMethod": "search-result"
+      }
+    },
     {
       "company": "Auth0",
       "found": {
@@ -5470,46 +5503,14 @@
         "discoveredAt": "2026-10-05T05:49:11.735Z",
         "discoveryMethod": "homepage-link-crawl"
       }
-    },
-    {
-      "company": "HCLTech",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://hcltech.com/jobs",
-        "title": "HCLTech careers",
-        "discoveredAt": "2026-10-05T05:50:03.737Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "HDFC (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://hdfc.com/careers",
-        "title": "HDFC Bank Careers - Private Bank Job Vacancy & Recruitment | HDFC Bank",
-        "discoveredAt": "2026-10-05T05:50:01.034Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "HDFC Bank (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://hdfcbank.com/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-05T05:50:01.019Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
     }
   ],
   "failures": [
     "3i Infotech: search returned anti-bot page",
-    "Airtel X Labs: search returned anti-bot page",
-    "Croma Digital: search returned anti-bot page",
+    "Addverb Technologies: search returned anti-bot page",
+    "Crofarm (IT): company discovery timeout",
     "Daf India (IT): search returned anti-bot page",
+    "Decentro: search returned anti-bot page",
     "Desktop Metal: search returned anti-bot page"
   ]
 }
