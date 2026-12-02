@@ -1,9 +1,42 @@
 {
-  "generatedAt": "2026-12-01T06:58:29.380Z",
+  "generatedAt": "2026-12-02T05:52:48.040Z",
   "batchSize": 120,
   "successfulCount": 3,
-  "failedCount": 6,
+  "failedCount": 2,
   "results": [
+    {
+      "company": "3i Infotech",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.3i-infotech.com/careers/",
+        "title": "Careers | 3i Infotech",
+        "discoveredAt": "2026-12-02T05:52:47.146Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Addverb Technologies",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://builtin.com/company/addverb/jobs",
+        "title": "Addverb Jobs + Careers | Built In",
+        "discoveredAt": "2026-12-02T05:52:47.712Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Desktop Metal",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.desktopmetal.com/careers",
+        "title": "Partner with the binder jetting leaders | Desktop Metal",
+        "discoveredAt": "2026-12-02T05:52:47.269Z",
+        "discoveryMethod": "search-result"
+      }
+    },
     {
       "company": "Airtel X Labs",
       "found": {
@@ -5470,47 +5503,10 @@
         "discoveredAt": "2026-10-05T05:49:14.356Z",
         "discoveryMethod": "search-result"
       }
-    },
-    {
-      "company": "FirstCry",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.firstcry.com/careers",
-        "title": "Current Openings at FirstCry.com",
-        "discoveredAt": "2026-10-05T05:49:09.987Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Firstsource",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://firstsource.com/careers/our-values",
-        "title": "Values",
-        "discoveredAt": "2026-10-05T05:49:10.648Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "FlexiLoans",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://flexiloans.com/loan/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-05T05:49:11.735Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
     }
   ],
   "failures": [
-    "3i Infotech: search returned anti-bot page",
-    "Addverb Technologies: search returned anti-bot page",
-    "Crofarm (IT): company discovery timeout",
     "Daf India (IT): search returned anti-bot page",
-    "Decentro: search returned anti-bot page",
-    "Desktop Metal: search returned anti-bot page"
+    "Decentro: search returned anti-bot page"
   ]
 }
