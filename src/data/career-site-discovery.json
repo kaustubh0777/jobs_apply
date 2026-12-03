@@ -1,9 +1,31 @@
 {
-  "generatedAt": "2026-12-02T05:52:48.040Z",
+  "generatedAt": "2026-12-03T07:39:56.500Z",
   "batchSize": 120,
-  "successfulCount": 3,
-  "failedCount": 2,
+  "successfulCount": 2,
+  "failedCount": 0,
   "results": [
+    {
+      "company": "Daf India (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.daf.com/en/working-at-daf/vacancies",
+        "title": "Vacancies - DAF Trucks N.V.",
+        "discoveredAt": "2026-12-03T07:39:55.719Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Decentro",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://decentro.tech/careers",
+        "title": "We&#x27;re hiring | Fintech Jobs at API Banking Platform - Decentro",
+        "discoveredAt": "2026-12-03T07:39:56.496Z",
+        "discoveryMethod": "search-result"
+      }
+    },
     {
       "company": "3i Infotech",
       "found": {
@@ -5481,32 +5503,7 @@
         "discoveredAt": "2026-10-05T05:49:14.444Z",
         "discoveryMethod": "search-result"
       }
-    },
-    {
-      "company": "Fi Money",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://fi.money/careers",
-        "title": "Fi Money | Careers | Join us to build the future of fintech",
-        "discoveredAt": "2026-10-05T05:49:14.547Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Fidelity National Information Services India",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://www.fisglobal.com/careers",
-        "title": "Careers | FIS",
-        "discoveredAt": "2026-10-05T05:49:14.356Z",
-        "discoveryMethod": "search-result"
-      }
     }
   ],
-  "failures": [
-    "Daf India (IT): search returned anti-bot page",
-    "Decentro: search returned anti-bot page"
-  ]
+  "failures": []
 }
