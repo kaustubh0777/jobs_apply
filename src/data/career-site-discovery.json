@@ -1,9 +1,64 @@
 {
-  "generatedAt": "2026-12-03T07:39:56.500Z",
+  "generatedAt": "2026-12-04T06:52:45.771Z",
   "batchSize": 120,
-  "successfulCount": 2,
-  "failedCount": 0,
+  "successfulCount": 5,
+  "failedCount": 35,
   "results": [
+    {
+      "company": "Dynatrace",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://dynatrace.com/careers",
+        "title": "Home | Dynatrace Careers",
+        "discoveredAt": "2026-12-04T06:52:18.157Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "EaseMyTrip",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.easemytrip.com/career.html",
+        "title": "Career",
+        "discoveredAt": "2026-12-04T06:52:18.392Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "EaseMyTrip (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.easemytrip.com/career.html",
+        "title": "Career",
+        "discoveredAt": "2026-12-04T06:52:18.603Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "ECGC (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://ecgc.com/careers",
+        "title": "ECGC Distributors",
+        "discoveredAt": "2026-12-04T06:52:18.135Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "eClerx Services",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://eclerx.com/careers/",
+        "title": "Careers",
+        "discoveredAt": "2026-12-04T06:52:18.862Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
     {
       "company": "Daf India (IT)",
       "found": {
@@ -5448,62 +5503,43 @@
         "discoveredAt": "2026-10-05T05:49:07.851Z",
         "discoveryMethod": "homepage-link-crawl"
       }
-    },
-    {
-      "company": "F5",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://www.f5.com/company/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-05T05:49:08.386Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "FabHotels",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://fabhotels.com/careers",
-        "title": "Careers @ FabHotels - FabHotels.com",
-        "discoveredAt": "2026-10-05T05:49:10.111Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "FabHotels (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://fabhotels.com/careers",
-        "title": "Careers @ FabHotels - FabHotels.com",
-        "discoveredAt": "2026-10-05T05:49:10.371Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "FarEye",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://fareye.com/about/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-05T05:49:07.973Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Federal Bank Tech",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.federal.bank.in/careers",
-        "title": "Careers at Federal Bank | Shape the Future of Banking",
-        "discoveredAt": "2026-10-05T05:49:14.444Z",
-        "discoveryMethod": "search-result"
-      }
     }
   ],
-  "failures": []
+  "failures": [
+    "DTDC Express: company discovery timeout",
+    "Dunzo: company discovery timeout",
+    "Dunzo (IT): company discovery timeout",
+    "Dunzo Daily: company discovery timeout",
+    "EarlySalary (Fibe): company discovery timeout",
+    "EatFit: company discovery timeout",
+    "eBay: company discovery timeout",
+    "Ecom Express Logistics: company discovery timeout",
+    "Edelweiss (IT): company discovery timeout",
+    "Edelweiss Securities (IT): company discovery timeout",
+    "Edelweiss Technology: company discovery timeout",
+    "Eicher India (IT): company discovery timeout",
+    "eInfochips (Arrow): company discovery timeout",
+    "ElasticRun: company discovery timeout",
+    "Electronic Arts India: company discovery timeout",
+    "Embitel Technologies: company discovery timeout",
+    "eMudhra: company discovery timeout",
+    "Encora India: company discovery timeout",
+    "Endurance International Group India: company discovery timeout",
+    "Equinix: company discovery timeout",
+    "Equitas Small Finance Bank (IT): company discovery timeout",
+    "Ergos (IT): company discovery timeout",
+    "Ericsson Global Services India: company discovery timeout",
+    "Ericsson India: company discovery timeout",
+    "Ericsson India (IT Services): company discovery timeout",
+    "Eruditus: company discovery timeout",
+    "ESAF Small Finance Bank (IT): company discovery timeout",
+    "Escorts India (IT): company discovery timeout",
+    "Etalon India (IT): company discovery timeout",
+    "Euler Motors (IT): company discovery timeout",
+    "Eurotrac India (IT): company discovery timeout",
+    "Eventbrite: company discovery timeout",
+    "Everest Fleet (IT): company discovery timeout",
+    "EXIM Bank (IT): company discovery timeout",
+    "EXL Service: company discovery timeout"
+  ]
 }
