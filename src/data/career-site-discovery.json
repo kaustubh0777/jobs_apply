@@ -1,9 +1,196 @@
 {
-  "generatedAt": "2026-12-05T10:52:54.452Z",
+  "generatedAt": "2026-12-05T20:39:27.430Z",
   "batchSize": 120,
-  "successfulCount": 33,
-  "failedCount": 87,
+  "successfulCount": 17,
+  "failedCount": 92,
   "results": [
+    {
+      "company": "Force Motors India (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://myinternships.in/jobs-at/force-motors",
+        "title": "Force Motors Careers 2026 — 45 Job Openings, Apply Free",
+        "discoveredAt": "2026-12-05T20:38:27.414Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Fraazo (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://frazagroup.com/careers/",
+        "title": "Fraza Careers | Technician & Corporate Jobs in Michigan",
+        "discoveredAt": "2026-12-05T20:38:27.450Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Goldman Sachs Engineering India",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.goldmansachs.com/worldwide/india/careers/",
+        "title": "Careers in India - Goldman Sachs",
+        "discoveredAt": "2026-12-05T20:38:27.511Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "HDFC Life Insurance Tech",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.hdfclife.com/hdfc-careers/",
+        "title": "HDFC Life Careers - Life Insurance Company",
+        "discoveredAt": "2026-12-05T20:38:27.518Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Ninjacart (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://ninjacart.com/careers",
+        "title": "Careers",
+        "discoveredAt": "2026-12-05T20:38:38.426Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Niramai",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://niramai.com/careers",
+        "title": "Careers",
+        "discoveredAt": "2026-12-05T20:38:37.942Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Nokia",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://nokia.com/careers/",
+        "title": "Careers",
+        "discoveredAt": "2026-12-05T20:38:38.156Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Noom",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.noom.com/careers/job-listings/",
+        "title": "Careers",
+        "discoveredAt": "2026-12-05T20:38:37.878Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "North East Small Finance Bank (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://northeastsmallfinancebank.com/careers",
+        "title": "Careers",
+        "discoveredAt": "2026-12-05T20:38:38.920Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Nutanix",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.nutanix.com/company/careers",
+        "title": "Careers",
+        "discoveredAt": "2026-12-05T20:38:38.637Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Nvidia",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers/",
+        "title": "Read Press Release",
+        "discoveredAt": "2026-12-05T20:38:38.831Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "OutSystems",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://outsystems.com/careers",
+        "title": "Welcome to OutSystems Careers | OutSystems",
+        "discoveredAt": "2026-12-05T20:38:56.241Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "OYO Rooms",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://hospitality.economictimes.indiatimes.com/news/hotels/ipo-bound-prisms-g6-scales-extended-stay-strategy-with-38-new-hotel-openings-across-the-us/131307092",
+        "title": "economictimes.indiatimes.com OYO parent company PRISM's G6 scales extended stay strategy with 38 new hotel openings across the US May 25, 2026",
+        "discoveredAt": "2026-12-05T20:38:57.498Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Ozonetel",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://ozonetel.com/careers/",
+        "title": "Careers",
+        "discoveredAt": "2026-12-05T20:38:58.555Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Paisabazaar",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.paisabazaar.com/careers",
+        "title": "Join Us",
+        "discoveredAt": "2026-12-05T20:38:57.720Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Palo Alto Networks",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://paloaltonetworks.com/careers",
+        "title": "Explore Careers and Jobs in Cybersecurity at Palo Alto Networks",
+        "discoveredAt": "2026-12-05T20:38:58.282Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "PayU",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://payu.in/careers?locale=en_GB&previewCategory=true&referrerSave=false",
+        "title": "PayU Jobs",
+        "discoveredAt": "2026-12-05T20:38:58.276Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
     {
       "company": "Golaz India (IT)",
       "found": {
@@ -5316,202 +5503,14 @@
         "discoveredAt": "2026-10-07T08:47:16.901Z",
         "discoveryMethod": "homepage-link-crawl"
       }
-    },
-    {
-      "company": "Veri5Digital",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://veri5digital.com/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-07T08:47:15.860Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Veritas",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://www.cohesity.com/careers/",
-        "title": "Careers",
-        "discoveredAt": "2026-10-07T08:47:16.338Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Vetic",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://vetic.in/careers",
-        "title": "Vetic Careers | Veterinarian Jobs Across India | Apply Now",
-        "discoveredAt": "2026-10-07T08:47:17.422Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "Vimeo",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://vimeo.com/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-07T08:47:17.048Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Mastercard Labs India",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://www.edyoda.com/jobs/company/mastercard",
-        "title": "Jobs at Mastercard — Current Openings in India | EdYoda",
-        "discoveredAt": "2026-10-07T01:37:25.811Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Maveric Systems",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://maveric-systems.com/careers/",
-        "title": "Explore Exciting Career with Us || Maveric Careers",
-        "discoveredAt": "2026-10-07T01:37:26.586Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Max Life Insurance Tech",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.axismaxlife.com/careers",
-        "title": "Axis Max Life Insurance Jobs and Careers | Explore Opportunities",
-        "discoveredAt": "2026-10-07T01:37:26.590Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Rippling",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://rippling.com/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-07T01:37:38.040Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Samsung",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://samsung.com/careers",
-        "title": "Samsung Careers | Samsung US",
-        "discoveredAt": "2026-10-07T01:37:49.543Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "Searce",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://searce.com/join-us",
-        "title": "join the solver movement",
-        "discoveredAt": "2026-10-07T01:37:48.224Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Segment",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://jobs.twilio.com/careers",
-        "title": "Careers An icon of a right chevron",
-        "discoveredAt": "2026-10-07T01:37:48.789Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "SendinBlue",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://www.brevo.com/careers/",
-        "title": "Careers",
-        "discoveredAt": "2026-10-07T01:37:49.121Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "SentinelOne",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://sentinelone.com/careers/",
-        "title": "Careers",
-        "discoveredAt": "2026-10-07T01:37:49.359Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "ShareChat",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://sharechat.com/careers",
-        "title": "ShareChat Moj Careers - Engineering, Tech, Product, Sales, Content and Design jobs",
-        "discoveredAt": "2026-10-07T01:37:50.729Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "Shell",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://shell.com/careers",
-        "title": "Careers at Shell | Shell Global",
-        "discoveredAt": "2026-10-07T01:37:51.311Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "Shivalik Small Finance Bank (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://shivalik.darwinbox.in/ms/candidate/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-07T01:37:53.080Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Snapchat",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://snapchat.com/jobs",
-        "title": "Jobs - Snap Inc",
-        "discoveredAt": "2026-10-07T01:38:14.671Z",
-        "discoveryMethod": "common-career-path"
-      }
     }
   ],
   "failures": [
     "Expedia: search returned anti-bot page",
-    "Force Motors India (IT): search returned anti-bot page",
-    "Fraazo (IT): search returned anti-bot page",
     "GlobalFoundries India: search returned anti-bot page",
-    "HDFC Life Insurance Tech: search returned anti-bot page",
+    "Go Digit General Insurance: search returned anti-bot page",
     "HealthKart: search returned anti-bot page",
+    "Hexaware Global Services: search returned anti-bot page",
     "Hike Messenger: search returned anti-bot page",
     "Hinduja Global Solutions Ltd: search returned anti-bot page",
     "Hino India (IT): search returned anti-bot page",
@@ -5525,36 +5524,37 @@
     "ICE Data Services India: search returned anti-bot page",
     "Kobelco India (IT): search returned anti-bot page",
     "Koenigsegg India (IT): search returned anti-bot page",
-    "Konstant Infosolutions: search returned anti-bot page",
+    "Konstant Infosolutions: company discovery timeout",
     "Kotak Securities Tech: search returned anti-bot page",
     "KrAZ India (IT): search returned anti-bot page",
-    "L&T Infotech (Merged): company discovery timeout",
-    "LatentView Analytics: company discovery timeout",
-    "Licious (IT): company discovery timeout",
-    "Liebherr India (IT): company discovery timeout",
-    "Lifestyle (IT): company discovery timeout",
-    "This operation was aborted",
-    "Lithium Urban (IT): company discovery timeout",
-    "Loadshare Networks: company discovery timeout",
-    "Lockheed Martin India: company discovery timeout",
-    "LogMeIn: company discovery timeout",
-    "Lonking India (IT): company discovery timeout",
-    "Loom: company discovery timeout",
-    "Lordstown India (IT): company discovery timeout",
-    "Lovol India (IT): company discovery timeout",
-    "Lowe's: company discovery timeout",
-    "LTI: company discovery timeout",
-    "LuAZ India (IT): company discovery timeout",
-    "Lucid: company discovery timeout",
-    "Lucid India (IT): company discovery timeout",
-    "Lybrate: company discovery timeout",
-    "Lybrate Health: company discovery timeout",
-    "M2P Fintech: company discovery timeout",
-    "Mack India (IT): company discovery timeout",
-    "Macquarie Group India: company discovery timeout",
-    "Mad Street Den: company discovery timeout",
-    "MagicBricks: company discovery timeout",
-    "Magicbricks (IT): company discovery timeout",
-    "Mahindra Electric: company discovery timeout"
+    "Manappuram Finance (IT): search returned anti-bot page",
+    "MathWorks: search returned anti-bot page",
+    "Mphasis F1 Soft: search returned anti-bot page",
+    "MPL (Mobile Premier League): search returned anti-bot page",
+    "MSCI India: search returned anti-bot page",
+    "Mu Sigma: search returned anti-bot page",
+    "Mudrex: search returned anti-bot page",
+    "Muthoot Finance (IT): search returned anti-bot page",
+    "Muthoot Fincorp Tech: search returned anti-bot page",
+    "Myntra: company discovery timeout",
+    "NHB (IT): search returned anti-bot page",
+    "Niro: company discovery timeout",
+    "Nissan India (IT): search returned anti-bot page",
+    "NPCIL (IT): company discovery timeout",
+    "NSDL Payments Bank (IT): search returned anti-bot page",
+    "Nuance: company discovery timeout",
+    "Nuvepro: company discovery timeout",
+    "NxtWave: company discovery timeout",
+    "Nykaa: company discovery timeout",
+    "Nykaa Fashion: company discovery timeout",
+    "OkCredit: company discovery timeout",
+    "Ola: company discovery timeout",
+    "Ola (IT): company discovery timeout",
+    "Ola Electric: company discovery timeout",
+    "Ola Electric (IT): company discovery timeout",
+    "Ola Money (IT): company discovery timeout",
+    "OneCard: company discovery timeout",
+    "ONGC (IT): company discovery timeout",
+    "Onward Technologies: company discovery timeout"
   ]
 }
