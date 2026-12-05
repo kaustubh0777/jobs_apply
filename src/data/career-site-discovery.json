@@ -1,9 +1,372 @@
 {
-  "generatedAt": "2026-12-05T01:03:53.387Z",
+  "generatedAt": "2026-12-05T10:52:54.452Z",
   "batchSize": 120,
-  "successfulCount": 16,
-  "failedCount": 104,
+  "successfulCount": 33,
+  "failedCount": 87,
   "results": [
+    {
+      "company": "Golaz India (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://golaxindiapvtltd.in/careers",
+        "title": "Careers | Golax India",
+        "discoveredAt": "2026-12-05T10:51:51.554Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "HashiCorp",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.hashicorp.com/en/careers",
+        "title": "Careers Overview - HashiCorp",
+        "discoveredAt": "2026-12-05T10:51:50.366Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "HDFC Securities Tech",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.hdfcsec.com/careers",
+        "title": "Online Stock Market Trading and Investment in India with HDFC securities",
+        "discoveredAt": "2026-12-05T10:51:51.357Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Hilton Technology India",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://hiltonglobal.in/careers",
+        "title": "Careers | Hilton Software Technologies Pvt Ltd.",
+        "discoveredAt": "2026-12-05T10:51:51.556Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "LiuGong India (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://liugongindia.com/careers",
+        "title": "Careers &#8211; LiuGong India Pvt. Ltd.",
+        "discoveredAt": "2026-12-05T10:51:59.789Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "Livspace",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://livspace.com/in/careers",
+        "title": "Careers",
+        "discoveredAt": "2026-12-05T10:51:59.773Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Locus",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://locus.com/careers",
+        "title": "Locus careers",
+        "discoveredAt": "2026-12-05T10:52:02.873Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "Locus.sh",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://locus.sh/careers/",
+        "title": "Careers",
+        "discoveredAt": "2026-12-05T10:52:00.911Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Majesco",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.majesco.com/why-majesco/careers/",
+        "title": "Careers",
+        "discoveredAt": "2026-12-05T10:52:26.357Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Marlabs",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://marlabs.com/careers",
+        "title": "Careers",
+        "discoveredAt": "2026-12-05T10:52:24.800Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Marriott (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://marriott.com/careers",
+        "title": "Marriott International Careers | Find Job & Career Opportunities",
+        "discoveredAt": "2026-12-05T10:52:26.624Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "Maruti Suzuki (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://marutisuzuki.com/corporate/careers",
+        "title": "WORK WITH US",
+        "discoveredAt": "2026-12-05T10:52:25.445Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Maruti Techlabs",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://marutitechlabs.com/careers/",
+        "title": "Careers",
+        "discoveredAt": "2026-12-05T10:52:25.578Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Mastercard",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://mastercard.com/careers",
+        "title": "Careers at Mastercard | Search Jobs and Opportunities",
+        "discoveredAt": "2026-12-05T10:52:28.010Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "McCormick India (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://mccormickindia.com/pages/careers",
+        "title": "Careers",
+        "discoveredAt": "2026-12-05T10:52:26.201Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Medlife",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://medlife.co.in/career",
+        "title": "Career",
+        "discoveredAt": "2026-12-05T10:52:30.644Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Mensa Brands",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://mensabrands.com/join-us.html",
+        "title": "Join Us",
+        "discoveredAt": "2026-12-05T10:52:28.395Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Micron",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.micron.com/about/careers",
+        "title": "Careers",
+        "discoveredAt": "2026-12-05T10:52:29.319Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Mindteck",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://mindteck.com/career",
+        "title": "Mindteck Careers",
+        "discoveredAt": "2026-12-05T10:52:31.465Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "MoEngage",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://moengage.com/careers/",
+        "title": "Careers Join our team, make an impact",
+        "discoveredAt": "2026-12-05T10:52:32.255Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Moj",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://moj.com/job-openings/",
+        "title": "Job Openings",
+        "discoveredAt": "2026-12-05T10:52:32.644Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Molbio Diagnostics",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://molbiodiagnostics.com/careers/",
+        "title": "Careers",
+        "discoveredAt": "2026-12-05T10:52:35.211Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "MoneyTap",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://moneytap.com/careers/",
+        "title": "Careers",
+        "discoveredAt": "2026-12-05T10:52:33.953Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "More Retail (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://moreretail.in/careers",
+        "title": "Careers",
+        "discoveredAt": "2026-12-05T10:52:38.200Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Morgan Stanley",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://morganstanley.com/careers/career-opportunities-search",
+        "title": "Search All Opportunities",
+        "discoveredAt": "2026-12-05T10:52:34.485Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Motilal Oswal (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://motilaloswal.com/careers",
+        "title": "Careers at Motilal Oswal | Join MOFSL",
+        "discoveredAt": "2026-12-05T10:52:37.801Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "MyOperator",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://myoperator.com/careers",
+        "title": "Careers Join our growing team of entrepreneurs",
+        "discoveredAt": "2026-12-05T10:52:44.683Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Nagarro",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://nagarro.com/en/careers?hsLang=en",
+        "title": "careers",
+        "discoveredAt": "2026-12-05T10:52:46.517Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "NASDAQ",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://nasdaq.com/about/careers",
+        "title": "Careers",
+        "discoveredAt": "2026-12-05T10:52:45.221Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "NestAway (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://nestaway.com/careers",
+        "title": "Explore exciting career opportunities at Nestaway! Join our dynamic team and be part of revolutionizing the home rental experience. Apply now!",
+        "discoveredAt": "2026-12-05T10:52:46.817Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "Net Solutions",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://netsolutions.com/careers/",
+        "title": "Careers",
+        "discoveredAt": "2026-12-05T10:52:45.399Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Nike",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://nike.com/careers",
+        "title": "Nike Careers",
+        "discoveredAt": "2026-12-05T10:52:47.696Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "Ninjacart",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://ninjacart.com/careers",
+        "title": "Careers",
+        "discoveredAt": "2026-12-05T10:52:48.858Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
     {
       "company": "Fi Money",
       "found": {
@@ -5140,369 +5503,6 @@
         "discoveredAt": "2026-10-07T01:38:14.671Z",
         "discoveryMethod": "common-career-path"
       }
-    },
-    {
-      "company": "Snyk",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://snyk.com/jobs",
-        "title": "Careers | Snyk",
-        "discoveredAt": "2026-10-07T01:38:15.666Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "Sourcegraph",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://sourcegraph.com/jobs",
-        "title": "Careers",
-        "discoveredAt": "2026-10-07T01:38:13.864Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Spendflo",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://spendflo.zohorecruit.com/jobs/Job-openings",
-        "title": "Careers",
-        "discoveredAt": "2026-10-07T01:38:15.146Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "SwiftSku",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://swiftsku.com/careers",
-        "title": "Join Our Team - Careers at SwiftSku",
-        "discoveredAt": "2026-10-07T01:38:33.737Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "L&T Securities (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://www.larsentoubro.com/careers",
-        "title": "Careers | L&T Corporate - LARSEN & TOUBRO",
-        "discoveredAt": "2026-10-06T21:01:56.073Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Landini India (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://careers.ril.com/rilcareers/index.aspx",
-        "title": "Careers Home | Reliance Industries Limited",
-        "discoveredAt": "2026-10-06T21:01:56.424Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "PropTiger",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://proptiger.com/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-06T21:02:14.321Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "PropTiger (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://proptiger.com/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-06T21:02:14.418Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Publicis Sapient",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://publicissapient.com/careers",
-        "title": "Careers at Publicis Sapient",
-        "discoveredAt": "2026-10-06T21:02:14.406Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "Quantiphi",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://quantiphi.com/careers/",
-        "title": "Careers",
-        "discoveredAt": "2026-10-06T21:02:15.306Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Red Hat",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://redhat.com/jobs",
-        "title": "Red Hat Jobs | Opportunities are open",
-        "discoveredAt": "2026-10-06T21:02:41.354Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "Retool",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://retool.com/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-06T21:02:48.208Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Revv (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://revv.com/careers/",
-        "title": "Careers",
-        "discoveredAt": "2026-10-06T21:02:48.556Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "RingCentral",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://ringcentral.com/careers",
-        "title": "Join Our Team | RingCentral Careers",
-        "discoveredAt": "2026-10-06T21:02:49.032Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "RSM India",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://rsmindia.in/india/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-06T21:02:58.961Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Rupeek",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://rupeek.com/careers?city=undefined",
-        "title": "Careers",
-        "discoveredAt": "2026-10-06T21:02:58.745Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Sabre",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.sabre.com/careers/",
-        "title": "Careers",
-        "discoveredAt": "2026-10-06T21:02:58.819Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Hexaware Global Services",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://fa-etqo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
-        "title": "Search Jobs - HEXAWARE Careers",
-        "discoveredAt": "2026-10-06T15:15:44.076Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Hyundai Ce India (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.hyundai.com/in/en/hyundai-story/career/overview",
-        "title": "Career - Opportunity | Hyundai Motor India",
-        "discoveredAt": "2026-10-06T15:15:44.100Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "IBM Consulting India",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.ibm.com/in-en/careers/consulting",
-        "title": "Jobs in Consulting | IBM Careers",
-        "discoveredAt": "2026-10-06T15:15:44.055Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "ICICI Lombard Tech",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.icicilombard.com/careers/career-prospects",
-        "title": "Career Prospects - ICICI Lombard",
-        "discoveredAt": "2026-10-06T15:15:44.061Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "ICICI Prudential Tech",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.iciciprulife.com/insurance-careers.html",
-        "title": "Careers in Life Insurance - ICICI Prulife",
-        "discoveredAt": "2026-10-06T15:15:44.119Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Nutanix",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.nutanix.com/company/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-06T15:15:58.381Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Nvidia",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.nvidia.com/en-us/about-nvidia/careers/",
-        "title": "Careers",
-        "discoveredAt": "2026-10-06T15:15:58.843Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Ola Electric",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://olaelectric.com/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-06T15:16:03.692Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Ola Electric (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://olaelectric.com/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-06T15:16:04.077Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Paisabazaar",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.paisabazaar.com/careers",
-        "title": "Join Us",
-        "discoveredAt": "2026-10-06T15:16:22.681Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Palo Alto Networks",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://paloaltonetworks.com/careers",
-        "title": "Explore Careers and Jobs in Cybersecurity at Palo Alto Networks",
-        "discoveredAt": "2026-10-06T15:16:19.571Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "PeopleStrong",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.peoplestrong.com/career-and-skills/",
-        "title": "Career and Skills",
-        "discoveredAt": "2026-10-06T15:16:22.307Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Pfizer India",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://pfizerindia.com/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-06T15:16:23.504Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "PharmEasy",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://pharmeasy.in/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-06T15:16:23.672Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Procore",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://procore.com/jobs",
-        "title": "Build A Career with Impact At Procore",
-        "discoveredAt": "2026-10-06T15:16:46.891Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "Grofers (Blinkit)",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://blinkit.com/careers/careers/careers/",
-        "title": "blinkit | careers",
-        "discoveredAt": "2026-10-06T06:28:31.156Z",
-        "discoveryMethod": "search-result"
-      }
     }
   ],
   "failures": [
@@ -5510,51 +5510,51 @@
     "Force Motors India (IT): search returned anti-bot page",
     "Fraazo (IT): search returned anti-bot page",
     "GlobalFoundries India: search returned anti-bot page",
-    "HashiCorp: search returned anti-bot page",
     "HDFC Life Insurance Tech: search returned anti-bot page",
-    "HDFC Securities Tech: search returned anti-bot page",
     "HealthKart: search returned anti-bot page",
     "Hike Messenger: search returned anti-bot page",
-    "Hilton Technology India: search returned anti-bot page",
     "Hinduja Global Solutions Ltd: search returned anti-bot page",
     "Hino India (IT): search returned anti-bot page",
+    "Hitachi Consulting India: search returned anti-bot page",
     "Honasa Consumer (Mamaearth): search returned anti-bot page",
     "Honeywell Aerospace India: search returned anti-bot page",
     "Housing.com (IT): search returned anti-bot page",
     "HROne Cloud: search returned anti-bot page",
+    "HSBC Global Technology India: search returned anti-bot page",
     "Hyundai India (IT): search returned anti-bot page",
-    "IFCI (IT): company discovery timeout",
-    "IIFL Finance (IT): company discovery timeout",
-    "Incred Capital (IT): company discovery timeout",
-    "IndiaLends: company discovery timeout",
-    "Indian Bank (IT): company discovery timeout",
-    "Indian Overseas Bank (IT): company discovery timeout",
-    "Indifi Technologies: company discovery timeout",
-    "INDmoney: company discovery timeout",
-    "Indo Farm India (IT): company discovery timeout",
-    "IndusInd Bank (IT): company discovery timeout",
-    "IndusInd Securities (IT): company discovery timeout",
-    "Infineon Technologies India: company discovery timeout",
-    "Infoline (IT): company discovery timeout",
-    "Innova Solutions India: company discovery timeout",
-    "Innovaccer: company discovery timeout",
-    "Innovaccer Analytics: company discovery timeout",
-    "Innover Digital: company discovery timeout",
-    "Instamojo: company discovery timeout",
-    "InsuranceDekho: company discovery timeout",
-    "Intellect Design Arena: company discovery timeout",
-    "Intello Labs: company discovery timeout",
-    "Intello Labs (IT): company discovery timeout",
-    "InterContinental (IT): company discovery timeout",
-    "IntrCity (IT): company discovery timeout",
-    "Intuit: company discovery timeout",
-    "Inventure Growth (IT): company discovery timeout",
-    "IOCL (IT): company discovery timeout",
-    "IRDAI (IT): company discovery timeout",
-    "IREDA (IT): company discovery timeout",
-    "Ironclad: company discovery timeout",
-    "ISRO (IT): company discovery timeout",
-    "ISRO (Software Engineering): company discovery timeout",
-    "ITC Hotels (IT): company discovery timeout"
+    "ICE Data Services India: search returned anti-bot page",
+    "Kobelco India (IT): search returned anti-bot page",
+    "Koenigsegg India (IT): search returned anti-bot page",
+    "Konstant Infosolutions: search returned anti-bot page",
+    "Kotak Securities Tech: search returned anti-bot page",
+    "KrAZ India (IT): search returned anti-bot page",
+    "L&T Infotech (Merged): company discovery timeout",
+    "LatentView Analytics: company discovery timeout",
+    "Licious (IT): company discovery timeout",
+    "Liebherr India (IT): company discovery timeout",
+    "Lifestyle (IT): company discovery timeout",
+    "This operation was aborted",
+    "Lithium Urban (IT): company discovery timeout",
+    "Loadshare Networks: company discovery timeout",
+    "Lockheed Martin India: company discovery timeout",
+    "LogMeIn: company discovery timeout",
+    "Lonking India (IT): company discovery timeout",
+    "Loom: company discovery timeout",
+    "Lordstown India (IT): company discovery timeout",
+    "Lovol India (IT): company discovery timeout",
+    "Lowe's: company discovery timeout",
+    "LTI: company discovery timeout",
+    "LuAZ India (IT): company discovery timeout",
+    "Lucid: company discovery timeout",
+    "Lucid India (IT): company discovery timeout",
+    "Lybrate: company discovery timeout",
+    "Lybrate Health: company discovery timeout",
+    "M2P Fintech: company discovery timeout",
+    "Mack India (IT): company discovery timeout",
+    "Macquarie Group India: company discovery timeout",
+    "Mad Street Den: company discovery timeout",
+    "MagicBricks: company discovery timeout",
+    "Magicbricks (IT): company discovery timeout",
+    "Mahindra Electric: company discovery timeout"
   ]
 }
