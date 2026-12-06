@@ -1,9 +1,141 @@
 {
-  "generatedAt": "2026-12-06T03:19:54.769Z",
+  "generatedAt": "2026-12-06T13:39:25.690Z",
   "batchSize": 120,
-  "successfulCount": 13,
-  "failedCount": 78,
+  "successfulCount": 12,
+  "failedCount": 84,
   "results": [
+    {
+      "company": "GlobalFoundries India",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://gf.com/careers/",
+        "title": "Careers | GlobalFoundries",
+        "discoveredAt": "2026-12-06T13:38:35.660Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Healthkart Nutrabox",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://www.hirezapp.com/careers/healthkart/jobs",
+        "title": "Careers at HealthKart",
+        "discoveredAt": "2026-12-06T13:38:35.617Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Housing.com (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://housing.freshteam.com/jobs",
+        "title": "Careers - Housing.com",
+        "discoveredAt": "2026-12-06T13:38:35.708Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Rippling",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://rippling.com/careers",
+        "title": "Careers",
+        "discoveredAt": "2026-12-06T13:39:03.615Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Samsung",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://samsung.com/us/careers/",
+        "title": "Careers",
+        "discoveredAt": "2026-12-06T13:39:11.287Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Searce",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://searce.com/join-us",
+        "title": "join the solver movement",
+        "discoveredAt": "2026-12-06T13:39:12.590Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Segment",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://segment.com/en-us/careers",
+        "title": "Careers An icon of a right chevron",
+        "discoveredAt": "2026-12-06T13:39:13.788Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "SendinBlue",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://www.brevo.com/careers/",
+        "title": "Careers",
+        "discoveredAt": "2026-12-06T13:39:13.802Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "SentinelOne",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://sentinelone.in/careers",
+        "title": "Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster) - YouTube",
+        "discoveredAt": "2026-12-06T13:39:16.600Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "ShareChat",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://sharechat.com/careers",
+        "title": "ShareChat Moj Careers - Engineering, Tech, Product, Sales, Content and Design jobs",
+        "discoveredAt": "2026-12-06T13:39:17.691Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "Shell",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://shell.com/careers",
+        "title": "Careers at Shell | Shell Global",
+        "discoveredAt": "2026-12-06T13:39:15.457Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "Shivalik Small Finance Bank (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://shivalik.darwinbox.in/ms/candidate/careers",
+        "title": "Careers",
+        "discoveredAt": "2026-12-06T13:39:17.749Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
     {
       "company": "Go Digit General Insurance",
       "found": {
@@ -5371,190 +5503,58 @@
         "discoveredAt": "2026-10-07T17:27:25.031Z",
         "discoveryMethod": "common-career-path"
       }
-    },
-    {
-      "company": "WayCool Foods",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://www.jobaaj.com/company/waycool-foods-and-produc-careers",
-        "title": "WayCool Foods and Produc... Careers and Employment | Jobaaj",
-        "discoveredAt": "2026-10-07T17:27:31.180Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Weichai India (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://weichaiindia.com/career/",
-        "title": "Career",
-        "discoveredAt": "2026-10-07T17:27:26.353Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Wheelseye",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://wheelseye.com/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-07T17:27:32.847Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Wingify",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://wingify.com/company/careers/",
-        "title": "Careers",
-        "discoveredAt": "2026-10-07T17:27:32.934Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Zoom",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://zoom.com/careers",
-        "title": "Careers | Zoom",
-        "discoveredAt": "2026-10-07T17:28:16.107Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "Zynga",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.zynga.com/jobs/careers/",
-        "title": "Careers",
-        "discoveredAt": "2026-10-07T17:28:17.443Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "DataRobot",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.datarobot.com/careers/",
-        "title": "Careers",
-        "discoveredAt": "2026-10-07T08:46:16.713Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Marwadi Shares (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://marwadionline.com/career",
-        "title": "Marwadi Shares and Finance Limited",
-        "discoveredAt": "2026-10-07T08:46:21.596Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Maz India (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.mazel.in/careers",
-        "title": "Careers | Mazel Group of Companies",
-        "discoveredAt": "2026-10-07T08:46:22.053Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Talkdesk",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://talkdesk.com/careers",
-        "title": "Jobs at Talkdesk",
-        "discoveredAt": "2026-10-07T08:46:17.420Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "Target",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://target.com/careers",
-        "title": "Jobs at Target",
-        "discoveredAt": "2026-10-07T08:46:17.917Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "TaskUs India",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.taskus.com/careers/",
-        "title": "Careers",
-        "discoveredAt": "2026-10-07T08:46:17.962Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
     }
   ],
   "failures": [
     "Expedia: search returned anti-bot page",
-    "GlobalFoundries India: search returned anti-bot page",
-    "HealthKart: company discovery timeout",
-    "Healthkart Nutrabox: search returned anti-bot page",
     "Hike Messenger: search returned anti-bot page",
     "Hinduja Global Solutions Ltd: search returned anti-bot page",
     "Honasa Consumer (Mamaearth): search returned anti-bot page",
     "Honeywell Aerospace India: search returned anti-bot page",
-    "Housing.com (IT): search returned anti-bot page",
     "HROne Cloud: search returned anti-bot page",
     "HSBC Global Technology India: search returned anti-bot page",
     "Hyundai Ce India (IT): search returned anti-bot page",
     "Hyundai India (IT): search returned anti-bot page",
+    "IBM Consulting India: search returned anti-bot page",
     "ICE Data Services India: search returned anti-bot page",
     "ICICI Lombard Tech: search returned anti-bot page",
+    "ICICI Prudential Tech: search returned anti-bot page",
+    "IDFC FIRST Bank Tech: search returned anti-bot page",
+    "IIFL Securities Tech: search returned anti-bot page",
+    "IIT Research Labs Tech Transfer: search returned anti-bot page",
     "Kobelco India (IT): search returned anti-bot page",
     "Koenigsegg India (IT): search returned anti-bot page",
     "Kotak Securities Tech: search returned anti-bot page",
     "KrAZ India (IT): search returned anti-bot page",
     "Manappuram Finance (IT): search returned anti-bot page",
-    "MathWorks: company discovery timeout",
     "Mphasis F1 Soft: search returned anti-bot page",
     "MPL (Mobile Premier League): search returned anti-bot page",
     "MSCI India: search returned anti-bot page",
     "Mu Sigma: search returned anti-bot page",
-    "Mudrex: company discovery timeout",
-    "Muthoot Finance (IT): company discovery timeout",
-    "Muthoot Fincorp Tech: company discovery timeout",
-    "NHB (IT): company discovery timeout",
-    "Nissan India (IT): company discovery timeout",
-    "NSDL Payments Bank (IT): company discovery timeout",
-    "NTT Data India: company discovery timeout",
-    "Okinawa (IT): company discovery timeout",
-    "Ola Dash (IT): company discovery timeout",
-    "Plum Insurance: company discovery timeout",
-    "Proofpoint India: company discovery timeout",
-    "Protiviti India: company discovery timeout",
-    "Publicis Sapient: company discovery timeout",
-    "Punjab & Sind Bank (IT): company discovery timeout",
-    "Punjab National Bank (IT): company discovery timeout",
-    "Purplle: company discovery timeout",
-    "Qualcomm India R&D: company discovery timeout",
-    "Qualys India: company discovery timeout",
-    "QuantumScape: company discovery timeout",
-    "Quess Corp IT: company discovery timeout",
-    "QuEST Global: company discovery timeout",
-    "Quibi: company discovery timeout",
-    "Quinnox: company discovery timeout",
-    "Qure.ai: company discovery timeout",
-    "Qure.ai Diagnostics: company discovery timeout"
+    "Nazara Technologies: search returned anti-bot page",
+    "NEC Corporation India: search returned anti-bot page",
+    "Nefaz India (IT): search returned anti-bot page",
+    "NestAway Technologies: search returned anti-bot page",
+    "Nestle India: search returned anti-bot page",
+    "Netmeds Pharmacy: search returned anti-bot page",
+    "NetSol Technologies India: search returned anti-bot page",
+    "Newgen Software: search returned anti-bot page",
+    "Niki.ai: search returned anti-bot page",
+    "Nikola India (IT): search returned anti-bot page",
+    "Nio India (IT): search returned anti-bot page",
+    "Niramai Health: search returned anti-bot page",
+    "NiYO Solutions: search returned anti-bot page",
+    "Nokia India (IT Services): search returned anti-bot page",
+    "Nokia Solutions and Networks India: search returned anti-bot page",
+    "Nomura India: search returned anti-bot page",
+    "Northern Trust India: search returned anti-bot page",
+    "Novartis India: search returned anti-bot page",
+    "NTT DATA Business Solutions India: search returned anti-bot page",
+    "NVIDIA Graphics India: search returned anti-bot page",
+    "NXP Semiconductors India: search returned anti-bot page",
+    "NxtGen Datacenter: search returned anti-bot page",
+    "RBL Bank Tech: search returned anti-bot page",
+    "RedDoorz India: search returned anti-bot page",
+    "Redington India: search 403"
   ]
 }
