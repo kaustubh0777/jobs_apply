@@ -1,9 +1,42 @@
 {
-  "generatedAt": "2026-12-06T13:39:25.690Z",
+  "generatedAt": "2026-12-06T21:57:33.548Z",
   "batchSize": 120,
-  "successfulCount": 12,
-  "failedCount": 84,
+  "successfulCount": 3,
+  "failedCount": 116,
   "results": [
+    {
+      "company": "Hinduja Global Solutions Ltd",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://careerpanels.com/company-career-portals/company/hinduja-global-solutions",
+        "title": "Hinduja Global Solutions Careers, Jobs and Official Career Portal ...",
+        "discoveredAt": "2026-12-06T21:56:13.112Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Honasa Consumer (Mamaearth)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://honasa.in/pages/careers",
+        "title": "Careers - Honasa.in",
+        "discoveredAt": "2026-12-06T21:56:13.140Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "HROne Cloud",
+      "found": {
+        "source": "workday",
+        "confidence": 70,
+        "url": "https://hrone.wd1.myworkdayjobs.com/TRG/",
+        "title": "Search for Jobs - myworkdayjobs.com",
+        "discoveredAt": "2026-12-06T21:56:12.662Z",
+        "discoveryMethod": "search-result"
+      }
+    },
     {
       "company": "GlobalFoundries India",
       "found": {
@@ -5470,51 +5503,15 @@
         "discoveredAt": "2026-10-11T18:58:25.918Z",
         "discoveryMethod": "homepage-link-crawl"
       }
-    },
-    {
-      "company": "Volvo Group India",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://volvogroupindia.com/en/careers.html",
-        "title": "Careers",
-        "discoveredAt": "2026-10-07T17:27:14.641Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "VRL Logistics",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://vrllogistics.com/Careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-07T17:27:24.227Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Vymo",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://vymo.com/careers",
-        "title": "Careers | Vymo",
-        "discoveredAt": "2026-10-07T17:27:25.031Z",
-        "discoveryMethod": "common-career-path"
-      }
     }
   ],
   "failures": [
-    "Expedia: search returned anti-bot page",
+    "Expedia: company discovery timeout",
     "Hike Messenger: search returned anti-bot page",
-    "Hinduja Global Solutions Ltd: search returned anti-bot page",
-    "Honasa Consumer (Mamaearth): search returned anti-bot page",
     "Honeywell Aerospace India: search returned anti-bot page",
-    "HROne Cloud: search returned anti-bot page",
     "HSBC Global Technology India: search returned anti-bot page",
     "Hyundai Ce India (IT): search returned anti-bot page",
-    "Hyundai India (IT): search returned anti-bot page",
+    "Hyundai India (IT): company discovery timeout",
     "IBM Consulting India: search returned anti-bot page",
     "ICE Data Services India: search returned anti-bot page",
     "ICICI Lombard Tech: search returned anti-bot page",
@@ -5522,22 +5519,24 @@
     "IDFC FIRST Bank Tech: search returned anti-bot page",
     "IIFL Securities Tech: search returned anti-bot page",
     "IIT Research Labs Tech Transfer: search returned anti-bot page",
+    "Justdial Limited: search returned anti-bot page",
     "Kobelco India (IT): search returned anti-bot page",
     "Koenigsegg India (IT): search returned anti-bot page",
     "Kotak Securities Tech: search returned anti-bot page",
-    "KrAZ India (IT): search returned anti-bot page",
-    "Manappuram Finance (IT): search returned anti-bot page",
+    "KrAZ India (IT): company discovery timeout",
+    "L&T Securities (IT): search returned anti-bot page",
+    "Manappuram Finance (IT): company discovery timeout",
     "Mphasis F1 Soft: search returned anti-bot page",
-    "MPL (Mobile Premier League): search returned anti-bot page",
-    "MSCI India: search returned anti-bot page",
+    "MPL (Mobile Premier League): company discovery timeout",
+    "MSCI India: company discovery timeout",
     "Mu Sigma: search returned anti-bot page",
-    "Nazara Technologies: search returned anti-bot page",
-    "NEC Corporation India: search returned anti-bot page",
-    "Nefaz India (IT): search returned anti-bot page",
-    "NestAway Technologies: search returned anti-bot page",
-    "Nestle India: search returned anti-bot page",
-    "Netmeds Pharmacy: search returned anti-bot page",
-    "NetSol Technologies India: search returned anti-bot page",
+    "Nazara Technologies: company discovery timeout",
+    "NEC Corporation India: company discovery timeout",
+    "Nefaz India (IT): company discovery timeout",
+    "NestAway Technologies: company discovery timeout",
+    "Nestle India: company discovery timeout",
+    "Netmeds Pharmacy: company discovery timeout",
+    "NetSol Technologies India: company discovery timeout",
     "Newgen Software: search returned anti-bot page",
     "Niki.ai: search returned anti-bot page",
     "Nikola India (IT): search returned anti-bot page",
@@ -5552,9 +5551,10 @@
     "NTT DATA Business Solutions India: search returned anti-bot page",
     "NVIDIA Graphics India: search returned anti-bot page",
     "NXP Semiconductors India: search returned anti-bot page",
-    "NxtGen Datacenter: search returned anti-bot page",
-    "RBL Bank Tech: search returned anti-bot page",
-    "RedDoorz India: search returned anti-bot page",
-    "Redington India: search 403"
+    "NxtGen Datacenter: company discovery timeout",
+    "RBL Bank Tech: company discovery timeout",
+    "RedDoorz India: company discovery timeout",
+    "Refinitiv India: company discovery timeout",
+    "SIDBI (IT): company discovery timeout"
   ]
 }
