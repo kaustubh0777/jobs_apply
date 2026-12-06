@@ -1,9 +1,152 @@
 {
-  "generatedAt": "2026-12-05T20:39:27.430Z",
+  "generatedAt": "2026-12-06T03:19:54.769Z",
   "batchSize": 120,
-  "successfulCount": 17,
-  "failedCount": 92,
+  "successfulCount": 13,
+  "failedCount": 78,
   "results": [
+    {
+      "company": "Go Digit General Insurance",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.godigit.com/careers",
+        "title": "Careers at Digit Insurance | Join us",
+        "discoveredAt": "2026-12-06T03:19:01.315Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Hexaware Global Services",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://fa-etqo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
+        "title": "Search Jobs - HEXAWARE Careers",
+        "discoveredAt": "2026-12-06T03:19:01.267Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Hino India (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.hino.com/about-us/careers",
+        "title": "Careers | HINO",
+        "discoveredAt": "2026-12-06T03:19:01.177Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Hitachi Consulting India",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.hitachi.com/en-in/careers/",
+        "title": "Careers: Hitachi in India",
+        "discoveredAt": "2026-12-06T03:19:01.163Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "PropTiger",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://proptiger.com/careers",
+        "title": "Careers",
+        "discoveredAt": "2026-12-06T03:19:18.752Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "PropTiger (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://proptiger.com/careers",
+        "title": "Careers",
+        "discoveredAt": "2026-12-06T03:19:18.749Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Quantiphi",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://quantiphi.com/careers/",
+        "title": "Careers",
+        "discoveredAt": "2026-12-06T03:19:19.706Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Razorpay",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://razorpay.com/jobs",
+        "title": "Razorpay Careers | Jobs, Hiring & Career Opportunities at Razorpay",
+        "discoveredAt": "2026-12-06T03:19:41.153Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "Red Hat",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://redhat.com/careers",
+        "title": "Red Hat Jobs | Opportunities are open",
+        "discoveredAt": "2026-12-06T03:19:40.231Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "Retool",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://retool.com/careers",
+        "title": "Careers",
+        "discoveredAt": "2026-12-06T03:19:43.949Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Revv (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://revv.com/careers/?hsLang=en",
+        "title": "Careers",
+        "discoveredAt": "2026-12-06T03:19:44.276Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "RingCentral",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://ringcentral.com/company/careers/overview.html",
+        "title": "Careers",
+        "discoveredAt": "2026-12-06T03:19:44.257Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Sabre",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.sabre.com/careers/",
+        "title": "Careers",
+        "discoveredAt": "2026-12-06T03:19:47.163Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
     {
       "company": "Force Motors India (IT)",
       "found": {
@@ -5360,201 +5503,58 @@
         "discoveredAt": "2026-10-07T08:46:17.962Z",
         "discoveryMethod": "homepage-link-crawl"
       }
-    },
-    {
-      "company": "Tata Capital (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.tatacapital.com/careers.html",
-        "title": "Careers",
-        "discoveredAt": "2026-10-07T08:46:23.104Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Tata Electronics",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.tataelectronics.com/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-07T08:46:23.433Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "TATA Elxsi",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.tataelxsi.com/careers",
-        "title": "Explore what’s possible",
-        "discoveredAt": "2026-10-07T08:46:24.739Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Tata Teleservices",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://tatateleservices.com/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-07T08:46:26.418Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "TatvaSoft",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.tatvasoft.com/career",
-        "title": "Career",
-        "discoveredAt": "2026-10-07T08:46:26.463Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "TCI Express",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://tciexpress.in/career",
-        "title": "Careers",
-        "discoveredAt": "2026-10-07T08:46:26.944Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Teachmint",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://teachmint.com/en-us/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-07T08:46:27.242Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Tejas Networks",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://tejasnetworks.com/careers/",
-        "title": "Careers",
-        "discoveredAt": "2026-10-07T08:46:29.140Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Tenable",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://tenable.com/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-07T08:46:27.742Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Testbook",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://testbook.com/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-07T08:46:31.280Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "ThoughtSpot",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://thoughtspot.com/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-07T08:46:33.946Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Unity",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://unity.com/careers",
-        "title": "Unity Careers",
-        "discoveredAt": "2026-10-07T08:47:07.848Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "Vedantu",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.vedantu.com/careers",
-        "title": "Careers Check out the roles we&#x27;re currently hiring for",
-        "discoveredAt": "2026-10-07T08:47:16.901Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
     }
   ],
   "failures": [
     "Expedia: search returned anti-bot page",
     "GlobalFoundries India: search returned anti-bot page",
-    "Go Digit General Insurance: search returned anti-bot page",
-    "HealthKart: search returned anti-bot page",
-    "Hexaware Global Services: search returned anti-bot page",
+    "HealthKart: company discovery timeout",
+    "Healthkart Nutrabox: search returned anti-bot page",
     "Hike Messenger: search returned anti-bot page",
     "Hinduja Global Solutions Ltd: search returned anti-bot page",
-    "Hino India (IT): search returned anti-bot page",
-    "Hitachi Consulting India: search returned anti-bot page",
     "Honasa Consumer (Mamaearth): search returned anti-bot page",
     "Honeywell Aerospace India: search returned anti-bot page",
     "Housing.com (IT): search returned anti-bot page",
     "HROne Cloud: search returned anti-bot page",
     "HSBC Global Technology India: search returned anti-bot page",
+    "Hyundai Ce India (IT): search returned anti-bot page",
     "Hyundai India (IT): search returned anti-bot page",
     "ICE Data Services India: search returned anti-bot page",
+    "ICICI Lombard Tech: search returned anti-bot page",
     "Kobelco India (IT): search returned anti-bot page",
     "Koenigsegg India (IT): search returned anti-bot page",
-    "Konstant Infosolutions: company discovery timeout",
     "Kotak Securities Tech: search returned anti-bot page",
     "KrAZ India (IT): search returned anti-bot page",
     "Manappuram Finance (IT): search returned anti-bot page",
-    "MathWorks: search returned anti-bot page",
+    "MathWorks: company discovery timeout",
     "Mphasis F1 Soft: search returned anti-bot page",
     "MPL (Mobile Premier League): search returned anti-bot page",
     "MSCI India: search returned anti-bot page",
     "Mu Sigma: search returned anti-bot page",
-    "Mudrex: search returned anti-bot page",
-    "Muthoot Finance (IT): search returned anti-bot page",
-    "Muthoot Fincorp Tech: search returned anti-bot page",
-    "Myntra: company discovery timeout",
-    "NHB (IT): search returned anti-bot page",
-    "Niro: company discovery timeout",
-    "Nissan India (IT): search returned anti-bot page",
-    "NPCIL (IT): company discovery timeout",
-    "NSDL Payments Bank (IT): search returned anti-bot page",
-    "Nuance: company discovery timeout",
-    "Nuvepro: company discovery timeout",
-    "NxtWave: company discovery timeout",
-    "Nykaa: company discovery timeout",
-    "Nykaa Fashion: company discovery timeout",
-    "OkCredit: company discovery timeout",
-    "Ola: company discovery timeout",
-    "Ola (IT): company discovery timeout",
-    "Ola Electric: company discovery timeout",
-    "Ola Electric (IT): company discovery timeout",
-    "Ola Money (IT): company discovery timeout",
-    "OneCard: company discovery timeout",
-    "ONGC (IT): company discovery timeout",
-    "Onward Technologies: company discovery timeout"
+    "Mudrex: company discovery timeout",
+    "Muthoot Finance (IT): company discovery timeout",
+    "Muthoot Fincorp Tech: company discovery timeout",
+    "NHB (IT): company discovery timeout",
+    "Nissan India (IT): company discovery timeout",
+    "NSDL Payments Bank (IT): company discovery timeout",
+    "NTT Data India: company discovery timeout",
+    "Okinawa (IT): company discovery timeout",
+    "Ola Dash (IT): company discovery timeout",
+    "Plum Insurance: company discovery timeout",
+    "Proofpoint India: company discovery timeout",
+    "Protiviti India: company discovery timeout",
+    "Publicis Sapient: company discovery timeout",
+    "Punjab & Sind Bank (IT): company discovery timeout",
+    "Punjab National Bank (IT): company discovery timeout",
+    "Purplle: company discovery timeout",
+    "Qualcomm India R&D: company discovery timeout",
+    "Qualys India: company discovery timeout",
+    "QuantumScape: company discovery timeout",
+    "Quess Corp IT: company discovery timeout",
+    "QuEST Global: company discovery timeout",
+    "Quibi: company discovery timeout",
+    "Quinnox: company discovery timeout",
+    "Qure.ai: company discovery timeout",
+    "Qure.ai Diagnostics: company discovery timeout"
   ]
 }

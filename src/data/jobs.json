@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-05T20:44:43.726Z",
+  "generatedAt": "2026-12-06T03:26:13.394Z",
   "sourceNote": "Fetched from each company in the Excel-backed catalog using known ATS portals plus direct official company career pages when configured or confirmed. Generic official pages are only trusted when the script finds structured JobPosting data or a supported official payload such as Google, Amazon, Apple, Flipkart, or Meta Careers.",
   "sourceStats": {
     "companyCatalogSize": 1649,
-    "configuredWithPortal": 939,
-    "unconfiguredRemaining": 710,
+    "configuredWithPortal": 940,
+    "unconfiguredRemaining": 709,
     "discoveryProbedThisRun": 0,
     "totalSourcesAttempted": 463,
-    "successfulSources": 181,
+    "successfulSources": 185,
     "cutoffDays": 90,
     "genericSourcesConfirmed": 20,
-    "genericCandidatesProbedThisRun": 479,
-    "stillUnconfiguredAfterGeneric": 710
+    "genericCandidatesProbedThisRun": 480,
+    "stillUnconfiguredAfterGeneric": 709
   },
   "failures": [
     "Boston Consulting Group (BCG) India GH 404",
@@ -42,16 +42,12 @@
     "Atlassian Bengaluru LV 404",
     "Axis Bank Technology LV 404",
     "Better.com LV 404",
-    "This operation was aborted",
-    "This operation was aborted",
     "Clari India LV 404",
-    "This operation was aborted",
     "FIS Global India LV 404",
     "Hotstar LV 404",
     "Hotstar (Disney+ Hotstar) LV 404",
     "Mistral Solutions LV 404",
     "Netflix LV 404",
-    "This operation was aborted",
     "Plaid LV 404",
     "Plivo LV 404",
     "Starlink Ashby: Starlink AB 404",
@@ -63,12 +59,37 @@
     "Citi India Tech Workday: no working datacenter found",
     "Citroen India (IT) Workday: no working datacenter found",
     "Cyient Workday: no working datacenter found",
-    "Deloitte India Workday: no working datacenter found"
+    "Deloitte India Workday: no working datacenter found",
+    "Deutsche Bank Global Technology India Workday: no working datacenter found",
+    "EY India Workday: no working datacenter found",
+    "Fractal Analytics Workday: no working datacenter found",
+    "HCL Tech Workday: no working datacenter found"
   ],
   "jobs": [
     {
-      "id": "generic-abbindia-FireProtectionLifeSafetySystemsEngineer20261206T0048030530",
-      "role": "Fire Protection & Life Safety Systems Engineer",
+      "id": "generic-abbindia-AutomationPLCSystemsEngineeringIntern20261206T0553440530",
+      "role": "Automation & PLC Systems Engineering Intern",
+      "company": "ABB India",
+      "companyType": "Product",
+      "location": "Chennai",
+      "country": "India",
+      "countryGroup": "India",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "INR",
+      "experienceMin": 0,
+      "experienceMax": null,
+      "experienceLabel": "Not specified by portal",
+      "experienceSource": "Not specified by portal",
+      "postedAt": "2026-12-06T05:53:44+05:30",
+      "source": "Company career site (structured data)",
+      "directApplyUrl": "https://clickcareerpro.com/jobs/automation-plc-systems-engineering-intern-665",
+      "department": "Engineering",
+      "summary": "ABB India Limited is seeking an ambitious and enthusiastic Automation & PLC Systems Engineering Intern to join our high-performing team in Chennai, Tamil Nadu. In this intensive program, you will work on real-world projects, gain mentorship from industry veterans, and make a tang"
+    },
+    {
+      "id": "generic-abbindia-ElectricalControlSystemsEngineer20261206T0546580530",
+      "role": "Electrical & Control Systems Engineer",
       "company": "ABB India",
       "companyType": "Product",
       "location": "Bengaluru",
@@ -81,14 +102,14 @@
       "experienceMax": null,
       "experienceLabel": "Not specified by portal",
       "experienceSource": "Not specified by portal",
-      "postedAt": "2026-12-06T00:48:03+05:30",
+      "postedAt": "2026-12-06T05:46:58+05:30",
       "source": "Company career site (structured data)",
-      "directApplyUrl": "https://clickcareerpro.com/jobs/fire-protection-life-safety-systems-engineer-9566",
+      "directApplyUrl": "https://clickcareerpro.com/jobs/electrical-control-systems-engineer-5102",
       "department": "Engineering",
-      "summary": "ABB India Limited is currently hiring an experienced Fire Protection & Life Safety Systems Engineer to join our team in Bengaluru. In this key role, you will play a central part in executing mission-critical projects, collaborating with world-class peers, and driving operational "
+      "summary": "ABB India Limited is currently hiring for the position of Electrical & Control Systems Engineer based in Bengaluru, Karnataka, India. In this role, you will be part of an established professional team dedicated to operational excellence, service reliability, and candidate success"
     },
     {
-      "id": "generic-abbindia-RoboticsApplicationEngineerAutomotiveBodyinWhite20261205T224",
+      "id": "generic-abbindia-RoboticsApplicationEngineerAutomotiveBodyinWhite20261206T032",
       "role": "Robotics Application Engineer (Automotive Body-in-White)",
       "company": "ABB India",
       "companyType": "Product",
@@ -102,7 +123,7 @@
       "experienceMax": null,
       "experienceLabel": "Not specified by portal",
       "experienceSource": "Not specified by portal",
-      "postedAt": "2026-12-05T22:48:00+05:30",
+      "postedAt": "2026-12-06T03:29:14+05:30",
       "source": "Company career site (structured data)",
       "directApplyUrl": "https://clickcareerpro.com/jobs/robotics-application-engineer-automotive-body-in-white-97",
       "department": "Engineering",
@@ -6409,6 +6430,27 @@
       "summary": "Senior Software Engineer - I - Apps/Solutions/Integrations Development Location - Noida Build state of the art content, integrations and solutions providing Sumo Logic customers with insights on the health of operations and/or security posture of their infrastructure &amp; servic"
     },
     {
+      "id": "greenhouse-toast-8284248",
+      "role": "Staff Software Engineer",
+      "company": "Toast",
+      "companyType": "Product",
+      "location": "Bangalore, India",
+      "country": "India",
+      "countryGroup": "India",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "INR",
+      "experienceMin": 9,
+      "experienceMax": 13,
+      "experienceLabel": "9-13 yrs",
+      "experienceSource": "Portal requirement",
+      "postedAt": "2026-11-04T02:24:40-05:00",
+      "source": "Greenhouse career portal",
+      "directApplyUrl": "https://careers.toasttab.com/jobs?gh_jid=8284248",
+      "department": "R & D : Engineering : Payments",
+      "summary": "Toast is driven by building the restaurant platform that helps restaurants adapt, take control, and get back to what they do best: building the businesses they love. Are you bready* for a change? Toast is looking for a Staff Software engineer to join our Payments team in Bangalor"
+    },
+    {
       "id": "greenhouse-zscaler-5279075007",
       "role": "Sr. Staff Software Development Engineer - Go + Networking",
       "company": "Zscaler",
@@ -8484,7 +8526,7 @@
       "postedAt": "2026-10-22T11:01:04-04:00",
       "source": "Greenhouse career portal",
       "directApplyUrl": "https://careers.airbnb.com/positions/8312713?gh_jid=8312713",
-      "department": "Software Engineering",
+      "department": "Engineering",
       "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that"
     },
     {
@@ -8572,6 +8614,27 @@
       "summary": "About the role We are looking for a Senior AI Engineer to join Rubrik's Applied AI Apps org, building production-grade, full-stack applications and APIs for our internal Business teams while embedding AI-agentified capabilities into these internal platforms. This is a hands-on bu"
     },
     {
+      "id": "lever-outreach-88257b0f-9915-4e5f-96bf-d37b183b6cf6",
+      "role": "Staff Software Engineer (Backend Engineer – Golang | 7+ Years of Experience)",
+      "company": "Outreach India",
+      "companyType": "Product",
+      "location": "Hyderabad",
+      "country": "India",
+      "countryGroup": "India",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "INR",
+      "experienceMin": 7,
+      "experienceMax": null,
+      "experienceLabel": "7+ yrs",
+      "experienceSource": "Portal requirement",
+      "postedAt": "2026-10-21T11:34:17.428Z",
+      "source": "Lever career portal",
+      "directApplyUrl": "https://jobs.lever.co/outreach/88257b0f-9915-4e5f-96bf-d37b183b6cf6",
+      "department": "Engineering",
+      "summary": "About Outreach\nOutreach is a leading agentic AI platform built for revenue teams. Outreach lets revenue leaders hireAI agents that act rather than advise, working as true teammates that expand capacity and embed the skills of top sellers across every go-to-market workflow, from p"
+    },
+    {
       "id": "greenhouse-mongodb-8304447",
       "role": "Manager, Solutions Architecture",
       "company": "MongoDB",
@@ -8612,6 +8675,27 @@
       "directApplyUrl": "https://stripe.com/jobs/search?gh_jid=8185012",
       "department": "8516 Payments Global",
       "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue and accelerate new business opportunities. Our mis"
+    },
+    {
+      "id": "lever-outreach-75b437e3-8c71-4df7-905b-fddf7c68fd19",
+      "role": "Staff Software Engineer (Backend)",
+      "company": "Outreach India",
+      "companyType": "Product",
+      "location": "Hyderabad",
+      "country": "India",
+      "countryGroup": "India",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "INR",
+      "experienceMin": 7,
+      "experienceMax": null,
+      "experienceLabel": "7+ yrs est.",
+      "experienceSource": "Estimated from seniority",
+      "postedAt": "2026-10-19T10:26:32.590Z",
+      "source": "Lever career portal",
+      "directApplyUrl": "https://jobs.lever.co/outreach/75b437e3-8c71-4df7-905b-fddf7c68fd19",
+      "department": "Engineering",
+      "summary": "About Outreach\nOutreach is a leading agentic AI platform built for revenue teams. Outreach lets revenue leaders hireAI agents that act rather than advise, working as true teammates that expand capacity and embed the skills of top sellers across every go-to-market workflow, from p"
     },
     {
       "id": "smartrecruiters-ixigo-744000156277867",
@@ -12205,27 +12289,6 @@
       "summary": "THE OPPORTUNITY\n\nThe Content Platform team builds the shared systems that help Hinge Health create, manage, enrich, localize, publish, search, and deliver content across treatment experiences. The platform supports assets such as video, audio, images, captions, and text used by a"
     },
     {
-      "id": "official-amazonjobs-10531173",
-      "role": "Software Development Manager, Measurements and Data Science (MADS)",
-      "company": "Amazon",
-      "companyType": "Product",
-      "location": "Bengaluru, Karnataka, IND",
-      "country": "India",
-      "countryGroup": "India",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "INR",
-      "experienceMin": 0,
-      "experienceMax": null,
-      "experienceLabel": "Not specified by official site",
-      "experienceSource": "Not specified by official site",
-      "postedAt": "2026-09-07T00:00:00.000Z",
-      "source": "Amazon Jobs official site",
-      "directApplyUrl": "https://www.amazon.jobs/en/jobs/10531173/software-development-manager-measurements-and-data-science-mads",
-      "department": "Software Development",
-      "summary": "Love building and leading high-performing engineering teams? Want to own the systems that keep billing accurate and trustworthy for millions of advertisers spending billions of dollars worldwide? Excited Love building and leading high-performing engineering teams? Want to own the"
-    },
-    {
       "id": "official-flipkartcareers-0managerbusinessdevel",
       "role": "Manager - Business Devel...",
       "company": "Flipkart",
@@ -15309,7 +15372,7 @@
       "postedAt": "2026-12-03T13:46:01-05:00",
       "source": "Greenhouse career portal",
       "directApplyUrl": "https://careers.airbnb.com/positions/8443252?gh_jid=8443252",
-      "department": "Software Engineering",
+      "department": "Engineering",
       "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that"
     },
     {
@@ -15393,7 +15456,7 @@
       "postedAt": "2026-12-03T13:01:12-05:00",
       "source": "Greenhouse career portal",
       "directApplyUrl": "https://careers.airbnb.com/positions/8438314?gh_jid=8438314",
-      "department": "Software Engineering",
+      "department": "Engineering",
       "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that"
     },
     {
@@ -19467,7 +19530,7 @@
       "postedAt": "2026-12-01T11:23:36-05:00",
       "source": "Greenhouse career portal",
       "directApplyUrl": "https://careers.airbnb.com/positions/8431720?gh_jid=8431720",
-      "department": "Software Engineering",
+      "department": "Engineering",
       "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that"
     },
     {
@@ -23795,6 +23858,27 @@
       "directApplyUrl": "https://boards.greenhouse.io/spacex/jobs/8946160002?gh_jid=8946160002",
       "department": "SI - Revenue Operations",
       "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars."
+    },
+    {
+      "id": "greenhouse-elastic-8412060",
+      "role": "Senior Platform Engineer - Developer Productivity",
+      "company": "Elastic India",
+      "companyType": "Product",
+      "location": "United States",
+      "country": "United States",
+      "countryGroup": "Global",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "INR",
+      "experienceMin": 5,
+      "experienceMax": null,
+      "experienceLabel": "5+ yrs est.",
+      "experienceSource": "Estimated from seniority",
+      "postedAt": "2026-11-29T22:38:23-05:00",
+      "source": "Greenhouse career portal",
+      "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8412060&gh_jid=8412060",
+      "department": "Engineering Productivity",
+      "summary": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision"
     },
     {
       "id": "greenhouse-agoda-8416604",
@@ -28833,7 +28917,7 @@
       "postedAt": "2026-11-23T15:18:00-05:00",
       "source": "Greenhouse career portal",
       "directApplyUrl": "https://careers.airbnb.com/positions/8411254?gh_jid=8411254",
-      "department": "Software Engineering",
+      "department": "Engineering",
       "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that"
     },
     {
@@ -32323,6 +32407,27 @@
       "summary": "About Lucid At Lucid, we are creating exceptional mobility experiences through innovation to drive the world forward. Built on Lucid’s proprietary technology and software-defined vehicle architecture, our award-winning vehicles bring our “Compromise Nothing™” approach to the glob"
     },
     {
+      "id": "greenhouse-intercom-8405770",
+      "role": "Forward Deployed Engineer",
+      "company": "Intercom India",
+      "companyType": "Product",
+      "location": "New York, New York",
+      "country": "United States",
+      "countryGroup": "Global",
+      "salaryMin": 149,
+      "salaryMax": 197,
+      "salaryCurrency": "INR",
+      "experienceMin": 0,
+      "experienceMax": null,
+      "experienceLabel": "0+ yrs est.",
+      "experienceSource": "Not specified by portal",
+      "postedAt": "2026-11-20T09:33:55-05:00",
+      "source": "Greenhouse career portal",
+      "directApplyUrl": "https://job-boards.greenhouse.io/intercom/jobs/8405770",
+      "department": "R&D",
+      "summary": "Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences. Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journ"
+    },
+    {
       "id": "greenhouse-mongodb-8403318",
       "role": "Senior Software Engineer, Cloud Payments",
       "company": "MongoDB",
@@ -32592,7 +32697,7 @@
       "postedAt": "2026-11-20T02:06:54-05:00",
       "source": "Greenhouse career portal",
       "directApplyUrl": "https://careers.airbnb.com/positions/8374427?gh_jid=8374427",
-      "department": "Software Engineering",
+      "department": "Engineering",
       "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that"
     },
     {
@@ -37611,7 +37716,7 @@
       "postedAt": "2026-11-16T19:52:32-05:00",
       "source": "Greenhouse career portal",
       "directApplyUrl": "https://careers.airbnb.com/positions/8394382?gh_jid=8394382",
-      "department": "Software Engineering",
+      "department": "Engineering",
       "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that"
     },
     {
@@ -37926,7 +38031,7 @@
       "postedAt": "2026-11-16T18:01:53-05:00",
       "source": "Greenhouse career portal",
       "directApplyUrl": "https://careers.airbnb.com/positions/8393726?gh_jid=8393726",
-      "department": "Software Engineering",
+      "department": "Engineering",
       "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that"
     },
     {
@@ -43995,7 +44100,7 @@
       "postedAt": "2026-11-10T16:34:40-05:00",
       "source": "Greenhouse career portal",
       "directApplyUrl": "https://careers.airbnb.com/positions/8374537?gh_jid=8374537",
-      "department": "Security",
+      "department": "Engineering",
       "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that"
     },
     {
@@ -51765,7 +51870,7 @@
       "postedAt": "2026-11-03T19:31:12-05:00",
       "source": "Greenhouse career portal",
       "directApplyUrl": "https://careers.airbnb.com/positions/8351417?gh_jid=8351417",
-      "department": "Software Engineering",
+      "department": "Engineering",
       "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that"
     },
     {
@@ -51828,7 +51933,7 @@
       "postedAt": "2026-11-03T18:41:12-05:00",
       "source": "Greenhouse career portal",
       "directApplyUrl": "https://careers.airbnb.com/positions/8330153?gh_jid=8330153",
-      "department": "Software Engineering",
+      "department": "Engineering",
       "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that"
     },
     {
@@ -53781,7 +53886,7 @@
       "postedAt": "2026-11-02T14:02:27-05:00",
       "source": "Greenhouse career portal",
       "directApplyUrl": "https://careers.airbnb.com/positions/8335541?gh_jid=8335541",
-      "department": "Software Engineering",
+      "department": "Engineering",
       "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that"
     },
     {
@@ -53808,8 +53913,8 @@
     {
       "id": "lever-blue-babcd2b8-7d61-4686-90f6-38fa7ac5bebf",
       "role": "#738 - Manager, Analytics & Solutions Architecture",
-      "company": "Blue Tribe (IT)",
-      "companyType": "Service",
+      "company": "Blue Yonder",
+      "companyType": "Product",
       "location": "LatAm 2",
       "country": "Global",
       "countryGroup": "Global",
@@ -55402,6 +55507,27 @@
       "summary": "We believe independent restaurants deserve the same advantages as big chains without giving up their independence. Ilir Sela started Slice in his family’s pizzerias, where he saw firsthand what it takes to run a local shop. Now we’re taking everything we’ve learned beyond pizza, "
     },
     {
+      "id": "greenhouse-intercom-8333679",
+      "role": "Forward Deployed Engineer",
+      "company": "Intercom India",
+      "companyType": "Product",
+      "location": "Chicago, Illinois",
+      "country": "United States",
+      "countryGroup": "Global",
+      "salaryMin": 133,
+      "salaryMax": 177,
+      "salaryCurrency": "INR",
+      "experienceMin": 0,
+      "experienceMax": null,
+      "experienceLabel": "0+ yrs est.",
+      "experienceSource": "Not specified by portal",
+      "postedAt": "2026-10-30T08:03:46-04:00",
+      "source": "Greenhouse career portal",
+      "directApplyUrl": "https://job-boards.greenhouse.io/intercom/jobs/8333679",
+      "department": "R&D",
+      "summary": "Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences. Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journ"
+    },
+    {
       "id": "ashby-uipath-cbe38caa-a673-485f-82a2-748701f76dd8",
       "role": "Principal Software Engineer, LLM Gateway",
       "company": "UiPath",
@@ -55421,6 +55547,27 @@
       "directApplyUrl": "https://jobs.ashbyhq.com/uipath/cbe38caa-a673-485f-82a2-748701f76dd8",
       "department": "Engineering",
       "summary": "LIFE AT UIPATH\n\nThe people at UiPath believe in the transformative power of automation to change how the world works. We’re committed to creating category-leading enterprise software that unleashes that power.\n\nTo make that happen, we need people who are curious, self-propelled, "
+    },
+    {
+      "id": "greenhouse-intercom-8333690",
+      "role": "Forward Deployed Engineer",
+      "company": "Intercom India",
+      "companyType": "Product",
+      "location": "San Francisco, California",
+      "country": "United States",
+      "countryGroup": "Global",
+      "salaryMin": 149,
+      "salaryMax": 197,
+      "salaryCurrency": "INR",
+      "experienceMin": 0,
+      "experienceMax": null,
+      "experienceLabel": "0+ yrs est.",
+      "experienceSource": "Not specified by portal",
+      "postedAt": "2026-10-30T07:51:29-04:00",
+      "source": "Greenhouse career portal",
+      "directApplyUrl": "https://job-boards.greenhouse.io/intercom/jobs/8333690",
+      "department": "R&D",
+      "summary": "Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences. Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journ"
     },
     {
       "id": "greenhouse-dropbox-7752226",
@@ -55965,7 +56112,7 @@
       "postedAt": "2026-10-29T15:09:42-04:00",
       "source": "Greenhouse career portal",
       "directApplyUrl": "https://careers.airbnb.com/positions/8334880?gh_jid=8334880",
-      "department": "Software Engineering",
+      "department": "Engineering",
       "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that"
     },
     {
@@ -59094,7 +59241,7 @@
       "postedAt": "2026-10-26T18:12:12-04:00",
       "source": "Greenhouse career portal",
       "directApplyUrl": "https://careers.airbnb.com/positions/8325753?gh_jid=8325753",
-      "department": "Software Engineering",
+      "department": "Engineering",
       "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that"
     },
     {
@@ -59220,7 +59367,7 @@
       "postedAt": "2026-10-26T16:52:49-04:00",
       "source": "Greenhouse career portal",
       "directApplyUrl": "https://careers.airbnb.com/positions/8325603?gh_jid=8325603",
-      "department": "Software Engineering",
+      "department": "Engineering",
       "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that"
     },
     {
@@ -61278,7 +61425,7 @@
       "postedAt": "2026-10-22T19:06:18-04:00",
       "source": "Greenhouse career portal",
       "directApplyUrl": "https://careers.airbnb.com/positions/8316130?gh_jid=8316130",
-      "department": "Software Engineering",
+      "department": "Engineering",
       "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that"
     },
     {
@@ -66402,7 +66549,7 @@
       "postedAt": "2026-10-16T04:21:04-04:00",
       "source": "Greenhouse career portal",
       "directApplyUrl": "https://careers.airbnb.com/positions/8281533?gh_jid=8281533",
-      "department": "Software Engineering",
+      "department": "Engineering",
       "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that"
     },
     {
@@ -69069,7 +69216,7 @@
       "postedAt": "2026-10-13T12:50:08-04:00",
       "source": "Greenhouse career portal",
       "directApplyUrl": "https://careers.airbnb.com/positions/8263282?gh_jid=8263282",
-      "department": "Software Engineering",
+      "department": "Engineering",
       "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that"
     },
     {
@@ -69090,7 +69237,7 @@
       "postedAt": "2026-10-13T12:49:55-04:00",
       "source": "Greenhouse career portal",
       "directApplyUrl": "https://careers.airbnb.com/positions/8263303?gh_jid=8263303",
-      "department": "Software Engineering",
+      "department": "Engineering",
       "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that"
     },
     {
@@ -70665,7 +70812,7 @@
       "postedAt": "2026-10-09T14:07:33-04:00",
       "source": "Greenhouse career portal",
       "directApplyUrl": "https://careers.airbnb.com/positions/8242248?gh_jid=8242248",
-      "department": "Software Engineering",
+      "department": "Engineering",
       "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that"
     },
     {
@@ -70938,7 +71085,7 @@
       "postedAt": "2026-10-09T00:06:42-04:00",
       "source": "Greenhouse career portal",
       "directApplyUrl": "https://careers.airbnb.com/positions/8262769?gh_jid=8262769",
-      "department": "Software Engineering",
+      "department": "Engineering",
       "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that"
     },
     {
@@ -70959,7 +71106,7 @@
       "postedAt": "2026-10-09T00:03:32-04:00",
       "source": "Greenhouse career portal",
       "directApplyUrl": "https://careers.airbnb.com/positions/8262812?gh_jid=8262812",
-      "department": "Software Engineering",
+      "department": "Engineering",
       "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that"
     },
     {
@@ -73458,7 +73605,7 @@
       "postedAt": "2026-10-06T15:59:10-04:00",
       "source": "Greenhouse career portal",
       "directApplyUrl": "https://careers.airbnb.com/positions/8259526?gh_jid=8259526",
-      "department": "Software Engineering",
+      "department": "Engineering",
       "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that"
     },
     {
@@ -73479,7 +73626,7 @@
       "postedAt": "2026-10-06T15:57:58-04:00",
       "source": "Greenhouse career portal",
       "directApplyUrl": "https://careers.airbnb.com/positions/8259504?gh_jid=8259504",
-      "department": "Software Engineering",
+      "department": "Engineering",
       "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that"
     },
     {
@@ -74088,7 +74235,7 @@
       "postedAt": "2026-10-05T20:47:52-04:00",
       "source": "Greenhouse career portal",
       "directApplyUrl": "https://careers.airbnb.com/positions/8257909?gh_jid=8257909",
-      "department": "Software Engineering",
+      "department": "Engineering",
       "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that"
     },
     {
@@ -78036,7 +78183,7 @@
       "postedAt": "2026-09-29T13:13:56-04:00",
       "source": "Greenhouse career portal",
       "directApplyUrl": "https://careers.airbnb.com/positions/8238592?gh_jid=8238592",
-      "department": "Software Engineering",
+      "department": "Engineering",
       "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that"
     },
     {
@@ -78057,7 +78204,7 @@
       "postedAt": "2026-09-29T13:12:47-04:00",
       "source": "Greenhouse career portal",
       "directApplyUrl": "https://careers.airbnb.com/positions/8238604?gh_jid=8238604",
-      "department": "Software Engineering",
+      "department": "Engineering",
       "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that"
     },
     {
@@ -80325,7 +80472,7 @@
       "postedAt": "2026-09-24T19:24:17-04:00",
       "source": "Greenhouse career portal",
       "directApplyUrl": "https://careers.airbnb.com/positions/8232153?gh_jid=8232153",
-      "department": "Software Engineering",
+      "department": "Engineering",
       "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that"
     },
     {
@@ -89019,7 +89166,7 @@
       "postedAt": "2026-09-11T16:29:55-04:00",
       "source": "Greenhouse career portal",
       "directApplyUrl": "https://careers.airbnb.com/positions/8197715?gh_jid=8197715",
-      "department": "Software Engineering",
+      "department": "Engineering",
       "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that"
     },
     {
@@ -92360,27 +92507,6 @@
       "directApplyUrl": "https://stripe.com/jobs/search?gh_jid=8130883",
       "department": "5112 General University",
       "summary": "Who we are About Stripe Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and cheaper for an"
-    },
-    {
-      "id": "ashby-openai-6668417f-6878-4244-940f-9a99ae4ebcb0",
-      "role": "Applied AI Engineer, Codex | Tokyo",
-      "company": "OpenAI",
-      "companyType": "Product",
-      "location": "Tokyo, Japan",
-      "country": "Japan",
-      "countryGroup": "Global",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "INR",
-      "experienceMin": 0,
-      "experienceMax": null,
-      "experienceLabel": "0+ yrs est.",
-      "experienceSource": "Not specified by portal",
-      "postedAt": "2026-09-07T00:33:34.942+00:00",
-      "source": "Ashby career portal",
-      "directApplyUrl": "https://jobs.ashbyhq.com/openai/6668417f-6878-4244-940f-9a99ae4ebcb0",
-      "department": "Go To Market",
-      "summary": "ABOUT THE TEAM\n\nOpenAI’s Applied AI Engineering team helps organizations turn frontier AI capabilities into safe, reliable, and high-impact production systems. For software engineering organizations, this means helping customers adopt Codex and other OpenAI capabilities across th"
     },
     {
       "id": "official-flipkartcareers-9seniormanager2",
