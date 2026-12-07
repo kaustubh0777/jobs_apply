@@ -1,9 +1,229 @@
 {
-  "generatedAt": "2026-12-06T21:57:33.548Z",
+  "generatedAt": "2026-12-07T03:35:08.159Z",
   "batchSize": 120,
-  "successfulCount": 3,
-  "failedCount": 116,
+  "successfulCount": 20,
+  "failedCount": 81,
   "results": [
+    {
+      "company": "Honeywell Aerospace India",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://careers.honeywell.com/en/sites/Honeywell/jobs?keyword=India",
+        "title": "Search Jobs - Honeywell Careers",
+        "discoveredAt": "2026-12-07T03:34:35.610Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "HSBC Global Technology India",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.hsbc.com/careers/where-we-hire/india/technology",
+        "title": "Careers with HSBC Technology India | HSBC Holdings plc",
+        "discoveredAt": "2026-12-07T03:34:35.572Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Hyundai Ce India (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.hyundai.com/in/en/hyundai-story/career/overview",
+        "title": "Career - Opportunity | Hyundai Motor India",
+        "discoveredAt": "2026-12-07T03:34:35.622Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "IBM Consulting India",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.ibm.com/in-en/careers/search",
+        "title": "Search jobs | IBM Careers",
+        "discoveredAt": "2026-12-07T03:34:35.574Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "ICE Data Services India",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.ice.com/careers",
+        "title": "Careers at ICE",
+        "discoveredAt": "2026-12-07T03:34:35.639Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "IIFL Securities Tech",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.iifl.com/finance/career",
+        "title": "Careers with IIFL - Leading Finance Company | IIFL Finance",
+        "discoveredAt": "2026-12-07T03:34:35.606Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Systematix Shares (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://systematixshares.com/career/",
+        "title": "Careers",
+        "discoveredAt": "2026-12-07T03:34:39.719Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Team Lease Digital",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://teamleasedigital.com/careers",
+        "title": "Teamlease Digital Careers",
+        "discoveredAt": "2026-12-07T03:34:43.081Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "Teleperformance India",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://teleperformanceindia.com/en-us/careers/job-opportunities/",
+        "title": "JOB OPPORTUNITIES",
+        "discoveredAt": "2026-12-07T03:34:40.720Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Tenable",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://tenable.com/careers",
+        "title": "Careers",
+        "discoveredAt": "2026-12-07T03:34:39.604Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Terex India (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://terexindia.com/en-in/careers",
+        "title": "Careers",
+        "discoveredAt": "2026-12-07T03:34:40.510Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Testbook",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://testbook.com/careers",
+        "title": "Careers",
+        "discoveredAt": "2026-12-07T03:34:40.225Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "ThoughtSpot",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://thoughtspot.com/careers",
+        "title": "Careers",
+        "discoveredAt": "2026-12-07T03:34:40.894Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Times Internet",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://timesinternet.in/careers",
+        "title": "Careers at Times Internet | Explore Jobs with Times of India, Economic Times, Times Prime & More",
+        "discoveredAt": "2026-12-07T03:34:43.182Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "Toffee Insurance",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://toffcover.in/careers/",
+        "title": "Careers",
+        "discoveredAt": "2026-12-07T03:34:45.816Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Tork Motors (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://torkmotors.com/careers",
+        "title": "Cà Khịa TV - Website trực tiếp bóng đá hàng đầu Việt Nam",
+        "discoveredAt": "2026-12-07T03:34:43.973Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "Tower Research",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://tower-research.com/careers/",
+        "title": "Careers",
+        "discoveredAt": "2026-12-07T03:34:43.634Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "TradeIndia.com",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://tradeindia.com/careers",
+        "title": "Careers in Tradeindia - Jobs in Tradeindia - Current openings in Tradeindia",
+        "discoveredAt": "2026-12-07T03:34:48.701Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "Treebo (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://treebo.com/join-us/",
+        "title": "Hotel Development",
+        "discoveredAt": "2026-12-07T03:34:48.350Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Treebo Hotels",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://treebohotels.com/join-us/",
+        "title": "Hotel Development",
+        "discoveredAt": "2026-12-07T03:34:48.602Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
     {
       "company": "Hinduja Global Solutions Ltd",
       "found": {
@@ -5283,260 +5503,26 @@
         "discoveredAt": "2026-10-28T08:40:08.169Z",
         "discoveryMethod": "homepage-link-crawl"
       }
-    },
-    {
-      "company": "Aspire Systems",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://aspiresystems.com/en/careers",
-        "title": "Why Aspire?",
-        "discoveredAt": "2026-10-28T08:40:10.613Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "3i Infotech",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.3i-infotech.com/careers/",
-        "title": "Careers | 3i Infotech",
-        "discoveredAt": "2026-10-28T01:26:24.237Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "ABB India",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://careers.abb/global/en/r-d-careers-india",
-        "title": "R&D careers India - ABB",
-        "discoveredAt": "2026-10-28T01:26:23.578Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Aditya Birla Capital Tech",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.adityabirlacapital.com/careers",
-        "title": "Aditya Birla Capital Careers: Explore Career Opportunities Now!",
-        "discoveredAt": "2026-10-27T20:45:04.567Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Aditya Birla Fashion (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://www.abfrl.com/careers/",
-        "title": "Careers - ABFRL",
-        "discoveredAt": "2026-10-27T20:45:04.624Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "1mg",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://1mg.com/jobs",
-        "title": "Careers@Tata1mg",
-        "discoveredAt": "2026-10-27T14:35:48.894Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "1mg (Tata 1mg)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://1mg.com/jobs",
-        "title": "Careers@Tata1mg",
-        "discoveredAt": "2026-10-27T14:35:49.822Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "5paisa (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.5paisa.com/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-27T14:35:46.773Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "5paisa Capital",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.5paisa.com/careers",
-        "title": "Careers - 5paisa",
-        "discoveredAt": "2026-10-27T14:35:52.909Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Aavas Financiers (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.aavas.in/career",
-        "title": "Job Opportunity & Career - Aavas.in",
-        "discoveredAt": "2026-10-27T14:35:53.199Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Acko",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://acko.com/careers/",
-        "title": "Careers",
-        "discoveredAt": "2026-10-27T14:35:47.946Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Acqueon",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://acqueon.com/company/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-27T14:35:46.363Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Active.Ai",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://active.ai/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-27T14:35:48.325Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Discovery Inc",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://jobs.discovery.com/careers-home/jobs",
-        "title": "Discovery Careers",
-        "discoveredAt": "2026-10-19T23:45:31.128Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Google",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://google.com/careers",
-        "title": "Search for your career at Google.",
-        "discoveredAt": "2026-10-16T21:17:15.012Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "Amazon",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://amazon.com/careers",
-        "title": "Amazon Careers: Impact the Future, Today",
-        "discoveredAt": "2026-10-16T13:18:17.524Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "Amazon India (IT Services)",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://aws.amazon.com/careers/",
-        "title": "Cloud computing jobs - Working at AWS | AWS Careers",
-        "discoveredAt": "2026-10-16T13:18:22.544Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Apple",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://apple.com/careers/us/",
-        "title": "Career Opportunities",
-        "discoveredAt": "2026-10-16T13:18:16.394Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Auth0",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://www.okta.com/company/careers",
-        "title": "Careers ↗",
-        "discoveredAt": "2026-10-16T13:18:16.222Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "NTPC (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://careers-ntpc.icims.com/jobs/intro?hashed=-435594588&mobile=false&width=1044&height=500&bga=true&needsRedirect=false&jan1offset=-420&jun1offset=-360",
-        "title": "Current Job Openings",
-        "discoveredAt": "2026-10-11T18:58:25.918Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
     }
   ],
   "failures": [
-    "Expedia: company discovery timeout",
+    "Grofers (Blinkit): search returned anti-bot page",
     "Hike Messenger: search returned anti-bot page",
-    "Honeywell Aerospace India: search returned anti-bot page",
-    "HSBC Global Technology India: search returned anti-bot page",
-    "Hyundai Ce India (IT): search returned anti-bot page",
-    "Hyundai India (IT): company discovery timeout",
-    "IBM Consulting India: search returned anti-bot page",
-    "ICE Data Services India: search returned anti-bot page",
     "ICICI Lombard Tech: search returned anti-bot page",
     "ICICI Prudential Tech: search returned anti-bot page",
     "IDFC FIRST Bank Tech: search returned anti-bot page",
-    "IIFL Securities Tech: search returned anti-bot page",
     "IIT Research Labs Tech Transfer: search returned anti-bot page",
+    "Indiabulls Housing Finance (IT): search returned anti-bot page",
     "Justdial Limited: search returned anti-bot page",
     "Kobelco India (IT): search returned anti-bot page",
     "Koenigsegg India (IT): search returned anti-bot page",
     "Kotak Securities Tech: search returned anti-bot page",
-    "KrAZ India (IT): company discovery timeout",
     "L&T Securities (IT): search returned anti-bot page",
-    "Manappuram Finance (IT): company discovery timeout",
+    "Landini India (IT): search returned anti-bot page",
+    "McLaren India (IT): search returned anti-bot page",
+    "MobiKwik (IT): search returned anti-bot page",
     "Mphasis F1 Soft: search returned anti-bot page",
-    "MPL (Mobile Premier League): company discovery timeout",
-    "MSCI India: company discovery timeout",
     "Mu Sigma: search returned anti-bot page",
-    "Nazara Technologies: company discovery timeout",
-    "NEC Corporation India: company discovery timeout",
-    "Nefaz India (IT): company discovery timeout",
-    "NestAway Technologies: company discovery timeout",
-    "Nestle India: company discovery timeout",
-    "Netmeds Pharmacy: company discovery timeout",
-    "NetSol Technologies India: company discovery timeout",
     "Newgen Software: search returned anti-bot page",
     "Niki.ai: search returned anti-bot page",
     "Nikola India (IT): search returned anti-bot page",
@@ -5551,10 +5537,24 @@
     "NTT DATA Business Solutions India: search returned anti-bot page",
     "NVIDIA Graphics India: search returned anti-bot page",
     "NXP Semiconductors India: search returned anti-bot page",
-    "NxtGen Datacenter: company discovery timeout",
-    "RBL Bank Tech: company discovery timeout",
-    "RedDoorz India: company discovery timeout",
-    "Refinitiv India: company discovery timeout",
-    "SIDBI (IT): company discovery timeout"
+    "Taj Hotels (IT): search returned anti-bot page",
+    "Tamilnad Mercantile Bank (IT): search returned anti-bot page",
+    "Tata Capital Digital: search returned anti-bot page",
+    "Tata CLiQ: search returned anti-bot page",
+    "Tata Consultancy Engineering: search returned anti-bot page",
+    "Tata Consultancy Services (TCS): search returned anti-bot page",
+    "Tata Securities (IT): search returned anti-bot page",
+    "Temenos India: search returned anti-bot page",
+    "Tencent: company discovery timeout",
+    "Tendercuts (IT): search returned anti-bot page",
+    "Teradata: company discovery timeout",
+    "Tesla: search returned anti-bot page",
+    "Tesla India (IT): company discovery timeout",
+    "Texas Instruments: company discovery timeout",
+    "THDC (IT): company discovery timeout",
+    "Thyrocare: search returned anti-bot page",
+    "TicketNew: company discovery timeout",
+    "Tietoevry India: search returned anti-bot page",
+    "Toppr: company discovery timeout"
   ]
 }
