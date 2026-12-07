@@ -1,9 +1,119 @@
 {
-  "generatedAt": "2026-12-07T03:35:08.159Z",
+  "generatedAt": "2026-12-07T15:36:06.186Z",
   "batchSize": 120,
-  "successfulCount": 20,
-  "failedCount": 81,
+  "successfulCount": 10,
+  "failedCount": 106,
   "results": [
+    {
+      "company": "Vimeo",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://vimeo.com/careers",
+        "title": "Careers at Vimeo",
+        "discoveredAt": "2026-12-07T15:35:33.398Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "Vodafone Idea (IT Services)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://vodafoneidea.com/careers",
+        "title": "Vi (Vodafone Idea) Careers | Explore Career Opportunities at Vodafone Idea (Vi)",
+        "discoveredAt": "2026-12-07T15:35:38.273Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "Volvo Group India",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://volvogroupindia.com/en/careers/students-and-graduates.html",
+        "title": "Students, graduates & internships",
+        "discoveredAt": "2026-12-07T15:35:38.016Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "VRL Logistics",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://vrllogistics.com/Careers",
+        "title": "Careers",
+        "discoveredAt": "2026-12-07T15:35:39.911Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Vymo",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://vymo.com/careers",
+        "title": "Careers | Vymo",
+        "discoveredAt": "2026-12-07T15:35:42.372Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "WazirX",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://wazirx.com/careers",
+        "title": "Buy Bitcoin, Cryptocurrency at India’s Largest Exchange | Trading Platform | WazirX",
+        "discoveredAt": "2026-12-07T15:35:44.998Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "Weichai India (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://weichaiindia.com/career/",
+        "title": "Career",
+        "discoveredAt": "2026-12-07T15:35:44.147Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Wheelseye",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://wheelseye.com/careers",
+        "title": "Careers",
+        "discoveredAt": "2026-12-07T15:35:48.619Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Whirlpool India",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://whirlpoolindia.com/careers",
+        "title": "Link paused · RedirHub",
+        "discoveredAt": "2026-12-07T15:35:48.515Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "Wingify",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://wingify.com/company/careers/",
+        "title": "Careers",
+        "discoveredAt": "2026-12-07T15:35:50.267Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
     {
       "company": "Honeywell Aerospace India",
       "found": {
@@ -5393,143 +5503,42 @@
         "discoveredAt": "2026-10-28T08:39:59.281Z",
         "discoveryMethod": "homepage-link-crawl"
       }
-    },
-    {
-      "company": "Amagi",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.amagi.com/careers",
-        "title": "Careers Thrive in a culture of innovation and growth",
-        "discoveredAt": "2026-10-28T08:40:00.403Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Amazon Fresh (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://amazonfresh.com/careers",
-        "title": "Amazon Fresh Groceries",
-        "discoveredAt": "2026-10-28T08:40:03.733Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "Amazon Pay (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://amazonpay.in/careers",
-        "title": "Amazon Pay",
-        "discoveredAt": "2026-10-28T08:40:04.872Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "AMD",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://amd.com/en/corporate/careers.html",
-        "title": "Careers",
-        "discoveredAt": "2026-10-28T08:40:00.842Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "American Express",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.americanexpress.com/en-us/careers/?inav=en_us_footer_About_Careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-28T08:40:00.880Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Anand Rathi (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://anandrathi.com/career",
-        "title": "Career",
-        "discoveredAt": "2026-10-28T08:40:01.614Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Ansys",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.ansys.synopsys.com/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-28T08:40:04.363Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "AppDynamics",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://appdynamics.com/careers",
-        "title": "AppDynamics joins the Splunk Observability portfolio | Splunk",
-        "discoveredAt": "2026-10-28T08:40:05.179Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "Arihant Capital (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://arihantcapital.com/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-28T08:40:08.529Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Arya.ai",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://arya.ai/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-28T08:40:08.169Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
     }
   ],
   "failures": [
-    "Grofers (Blinkit): search returned anti-bot page",
-    "Hike Messenger: search returned anti-bot page",
-    "ICICI Lombard Tech: search returned anti-bot page",
-    "ICICI Prudential Tech: search returned anti-bot page",
-    "IDFC FIRST Bank Tech: search returned anti-bot page",
+    "Fincare Small Finance Bank (IT): company discovery timeout",
+    "Fino Payments Bank (IT): company discovery timeout",
+    "Finvasia (IT): company discovery timeout",
+    "Hike Messenger: company discovery timeout",
+    "HSBC India: company discovery timeout",
+    "This operation was aborted",
+    "This operation was aborted",
+    "This operation was aborted",
+    "iEnergizer: company discovery timeout",
     "IIT Research Labs Tech Transfer: search returned anti-bot page",
-    "Indiabulls Housing Finance (IT): search returned anti-bot page",
-    "Justdial Limited: search returned anti-bot page",
+    "This operation was aborted",
+    "This operation was aborted",
     "Kobelco India (IT): search returned anti-bot page",
     "Koenigsegg India (IT): search returned anti-bot page",
-    "Kotak Securities Tech: search returned anti-bot page",
+    "Kotak Securities Tech: company discovery timeout",
+    "Kubota India (IT): search returned anti-bot page",
     "L&T Securities (IT): search returned anti-bot page",
-    "Landini India (IT): search returned anti-bot page",
-    "McLaren India (IT): search returned anti-bot page",
-    "MobiKwik (IT): search returned anti-bot page",
+    "Lamborghini India (IT): search returned anti-bot page",
+    "Lancia India (IT): company discovery timeout",
+    "Landini India (IT): company discovery timeout",
+    "Landwind India (IT): search returned anti-bot page",
+    "Larsen & Toubro Infotech: search returned anti-bot page",
+    "McLaren India (IT): company discovery timeout",
+    "MobiKwik (IT): company discovery timeout",
     "Mphasis F1 Soft: search returned anti-bot page",
     "Mu Sigma: search returned anti-bot page",
     "Newgen Software: search returned anti-bot page",
     "Niki.ai: search returned anti-bot page",
-    "Nikola India (IT): search returned anti-bot page",
-    "Nio India (IT): search returned anti-bot page",
-    "Niramai Health: search returned anti-bot page",
-    "NiYO Solutions: search returned anti-bot page",
-    "Nokia India (IT Services): search returned anti-bot page",
+    "Nikola India (IT): company discovery timeout",
+    "Nio India (IT): company discovery timeout",
+    "Niramai Health: company discovery timeout",
+    "NiYO Solutions: company discovery timeout",
+    "Nokia India (IT Services): company discovery timeout",
     "Nokia Solutions and Networks India: search returned anti-bot page",
     "Nomura India: search returned anti-bot page",
     "Northern Trust India: search returned anti-bot page",
@@ -5537,24 +5546,15 @@
     "NTT DATA Business Solutions India: search returned anti-bot page",
     "NVIDIA Graphics India: search returned anti-bot page",
     "NXP Semiconductors India: search returned anti-bot page",
-    "Taj Hotels (IT): search returned anti-bot page",
+    "Taj Hotels (IT): company discovery timeout",
     "Tamilnad Mercantile Bank (IT): search returned anti-bot page",
     "Tata Capital Digital: search returned anti-bot page",
-    "Tata CLiQ: search returned anti-bot page",
+    "Tata CLiQ: company discovery timeout",
     "Tata Consultancy Engineering: search returned anti-bot page",
     "Tata Consultancy Services (TCS): search returned anti-bot page",
-    "Tata Securities (IT): search returned anti-bot page",
+    "Tata Securities (IT): company discovery timeout",
     "Temenos India: search returned anti-bot page",
-    "Tencent: company discovery timeout",
-    "Tendercuts (IT): search returned anti-bot page",
-    "Teradata: company discovery timeout",
-    "Tesla: search returned anti-bot page",
-    "Tesla India (IT): company discovery timeout",
-    "Texas Instruments: company discovery timeout",
-    "THDC (IT): company discovery timeout",
-    "Thyrocare: search returned anti-bot page",
-    "TicketNew: company discovery timeout",
-    "Tietoevry India: search returned anti-bot page",
-    "Toppr: company discovery timeout"
+    "Tendercuts (IT): company discovery timeout",
+    "Tesla: company discovery timeout"
   ]
 }
