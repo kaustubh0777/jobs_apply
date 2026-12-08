@@ -1,9 +1,141 @@
 {
-  "generatedAt": "2026-12-07T15:36:06.186Z",
+  "generatedAt": "2026-12-08T05:08:47.582Z",
   "batchSize": 120,
-  "successfulCount": 10,
-  "failedCount": 106,
+  "successfulCount": 12,
+  "failedCount": 107,
   "results": [
+    {
+      "company": "L&T Securities (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://www.larsentoubro.com/careers",
+        "title": "Careers | L&T Corporate - LARSEN & TOUBRO",
+        "discoveredAt": "2026-12-08T05:07:29.717Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Lamborghini India (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.lamborghini.com/en-en/company/careers",
+        "title": "Careers | Lamborghini.com",
+        "discoveredAt": "2026-12-08T05:07:29.773Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Xebia",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://xebia.com/career",
+        "title": "Join Xebia: Top Digital Experts Wanted | People-First Culture",
+        "discoveredAt": "2026-12-08T05:08:12.806Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "Yahoo",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.yahooinc.com/careers/",
+        "title": "Careers",
+        "discoveredAt": "2026-12-08T05:08:14.972Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Yellow.ai",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://yellow.ai/career/",
+        "title": "Career",
+        "discoveredAt": "2026-12-08T05:08:16.497Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "ZestMoney",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.zestmoney.in/career/",
+        "title": "Careers",
+        "discoveredAt": "2026-12-08T05:08:37.524Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Zluri",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://zluri.com/careers",
+        "title": "Careers",
+        "discoveredAt": "2026-12-08T05:08:34.833Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Zoho",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://zoho.com/careers",
+        "title": "Zoho Corporation | Careers",
+        "discoveredAt": "2026-12-08T05:08:34.647Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "Zolo Stays",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://zolostays.com/careers",
+        "title": "Careers",
+        "discoveredAt": "2026-12-08T05:08:35.329Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Zoom",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://zoom.com/careers",
+        "title": "Careers | Zoom",
+        "discoveredAt": "2026-12-08T05:08:36.062Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "Zoomcar (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://zoomcar.in/careers",
+        "title": "Careers at Zoomcar | Join Our Team in India",
+        "discoveredAt": "2026-12-08T05:08:37.931Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "Zynga",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.zynga.com/jobs/careers/",
+        "title": "Careers",
+        "discoveredAt": "2026-12-08T05:08:39.747Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
     {
       "company": "Vimeo",
       "found": {
@@ -5371,190 +5503,58 @@
         "discoveredAt": "2026-10-28T16:42:51.827Z",
         "discoveryMethod": "common-career-path"
       }
-    },
-    {
-      "company": "Choice International (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.choiceinternational.in/study-abroad-services/free-career-counseling/",
-        "title": "Free Career Counseling",
-        "discoveredAt": "2026-10-28T16:42:53.332Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "CitiusTech",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.citiustech.com/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-28T16:42:52.894Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Citrix",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://citrix.com/careers",
-        "title": "Careers Home - Cloud Software Group",
-        "discoveredAt": "2026-10-28T16:42:54.186Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "City Union Bank (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://hcm.cub.bank.in/ords/r/hrprod_ax/cub-careers-public101/careers-at-cub?session=0",
-        "title": "Careers",
-        "discoveredAt": "2026-10-28T16:42:54.849Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Clevertap",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://clevertap.com/careers/",
-        "title": "Careers Let's work together",
-        "discoveredAt": "2026-10-28T16:42:54.624Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Cloudera",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://cloudera.com/careers.html",
-        "title": "Careers",
-        "discoveredAt": "2026-10-28T16:42:55.656Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Coding Ninjas",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.codingninjas.com/careercamp/iitm-student-training-and-internship-certification-fswd/?utm_source=internal&utm_medium=internal&utm_campaign=homepage_new_courses&angular_version=18",
-        "title": "Advanced Certification in Software Development with GenAI and DSA",
-        "discoveredAt": "2026-10-28T16:42:57.466Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Agco India (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://careers.agcocorp.com/go/View-All-Jobs/9335900/",
-        "title": "Jobs at AGCO",
-        "discoveredAt": "2026-10-28T08:39:57.310Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "AgroStar",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://agrostar.com/info/Jobs.html%3E?ses=ogcWCaEK4pf1viCks3U9VlloZ6oz-uP6jGIFL2JQKvO0V--fGl_Mjdr4cd-HDRBE4MKY4fRxPByEdEdjHgAltcxpCfFVILae7dTPKPANDT2P2iTW5cd9qlbfo5bWQ-T4rvgECYfxTVLyTYV5EcsURu3BU7JjWcE__DvACJjc5mLzKcWNzcIK4dM-7M9s6cVCXQ1ijOIpjBvfRQ-Td9_KyzeFjSc9m_-AUg3p63MKfK7Y4biktvI3J0e4ryRpYy2lZIzbR-9xZpjfcN1sryYmD-vR4WNY1TOyPm7iBSr-v2UxPgVpmBhy21_mpEx7rGxdW12lrOI3-s&category=Jobs&keyword=Jobs",
-        "title": "Jobs",
-        "discoveredAt": "2026-10-28T08:39:50.983Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "AgroStar (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://corporate.agrostar.in/join-us",
-        "title": "Join Us",
-        "discoveredAt": "2026-10-28T08:39:54.108Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Aindra Systems",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://myinternships.in/jobs-at/aindra-systems",
-        "title": "AIndra Systems Careers 2026 — 41 Job Openings, Apply Free",
-        "discoveredAt": "2026-10-28T08:39:56.933Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Altigreen (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://altigreen.darwinbox.in/ms/candidate/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-28T08:39:59.281Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
     }
   ],
   "failures": [
-    "Fincare Small Finance Bank (IT): company discovery timeout",
-    "Fino Payments Bank (IT): company discovery timeout",
-    "Finvasia (IT): company discovery timeout",
-    "Hike Messenger: company discovery timeout",
-    "HSBC India: company discovery timeout",
-    "This operation was aborted",
-    "This operation was aborted",
-    "This operation was aborted",
-    "iEnergizer: company discovery timeout",
+    "Grofers (Blinkit): company discovery timeout",
     "IIT Research Labs Tech Transfer: search returned anti-bot page",
     "This operation was aborted",
-    "This operation was aborted",
-    "Kobelco India (IT): search returned anti-bot page",
-    "Koenigsegg India (IT): search returned anti-bot page",
-    "Kotak Securities Tech: company discovery timeout",
-    "Kubota India (IT): search returned anti-bot page",
-    "L&T Securities (IT): search returned anti-bot page",
-    "Lamborghini India (IT): search returned anti-bot page",
-    "Lancia India (IT): company discovery timeout",
-    "Landini India (IT): company discovery timeout",
-    "Landwind India (IT): search returned anti-bot page",
-    "Larsen & Toubro Infotech: search returned anti-bot page",
-    "McLaren India (IT): company discovery timeout",
-    "MobiKwik (IT): company discovery timeout",
-    "Mphasis F1 Soft: search returned anti-bot page",
-    "Mu Sigma: search returned anti-bot page",
-    "Newgen Software: search returned anti-bot page",
-    "Niki.ai: search returned anti-bot page",
-    "Nikola India (IT): company discovery timeout",
-    "Nio India (IT): company discovery timeout",
-    "Niramai Health: company discovery timeout",
-    "NiYO Solutions: company discovery timeout",
-    "Nokia India (IT Services): company discovery timeout",
-    "Nokia Solutions and Networks India: search returned anti-bot page",
-    "Nomura India: search returned anti-bot page",
-    "Northern Trust India: search returned anti-bot page",
-    "Novartis India: search returned anti-bot page",
-    "NTT DATA Business Solutions India: search returned anti-bot page",
-    "NVIDIA Graphics India: search returned anti-bot page",
-    "NXP Semiconductors India: search returned anti-bot page",
-    "Taj Hotels (IT): company discovery timeout",
-    "Tamilnad Mercantile Bank (IT): search returned anti-bot page",
-    "Tata Capital Digital: search returned anti-bot page",
-    "Tata CLiQ: company discovery timeout",
-    "Tata Consultancy Engineering: search returned anti-bot page",
-    "Tata Consultancy Services (TCS): search returned anti-bot page",
-    "Tata Securities (IT): company discovery timeout",
-    "Temenos India: search returned anti-bot page",
-    "Tendercuts (IT): company discovery timeout",
-    "Tesla: company discovery timeout"
+    "Koenigsegg India (IT): company discovery timeout",
+    "Kubota India (IT): company discovery timeout",
+    "Landwind India (IT): company discovery timeout",
+    "Larsen & Toubro Infotech: company discovery timeout",
+    "Leena AI: company discovery timeout",
+    "Li Auto India (IT): company discovery timeout",
+    "Liaz India (IT): company discovery timeout",
+    "Lifan India (IT): search returned anti-bot page",
+    "Manappuram Finance Tech: search returned anti-bot page",
+    "Marvell Technology India: search returned anti-bot page",
+    "Maserati India (IT): search returned anti-bot page",
+    "Mastercard Labs India: search returned anti-bot page",
+    "Maveric Systems: search returned anti-bot page",
+    "Max Life Insurance Tech: search returned anti-bot page",
+    "Maybach India (IT): search returned anti-bot page",
+    "Maz India (IT): search returned anti-bot page",
+    "Mentor Graphics (Siemens EDA) India: search returned anti-bot page",
+    "Mercedes-Benz India (IT): search returned anti-bot page",
+    "Mercedes-Benz R&D India: search returned anti-bot page",
+    "Merck India: company discovery timeout",
+    "Meta India: company discovery timeout",
+    "Mfine Health: company discovery timeout",
+    "Microsoft India (IT Services): company discovery timeout",
+    "Mindbowser Technologies: company discovery timeout",
+    "Mini India (IT): company discovery timeout",
+    "Monday.com India: company discovery timeout",
+    "Moody's Corporation India: company discovery timeout",
+    "Morgan India (IT): company discovery timeout",
+    "Morgan Stanley Advantage Services India: company discovery timeout",
+    "Mphasis F1 Soft: company discovery timeout",
+    "Mu Sigma: company discovery timeout",
+    "Myntra Pay (IT): company discovery timeout",
+    "Nainital Bank (IT): company discovery timeout",
+    "Newgen Software: company discovery timeout",
+    "Niki.ai: company discovery timeout",
+    "Nokia Solutions and Networks India: company discovery timeout",
+    "Nomura India: company discovery timeout",
+    "Northern Trust India: company discovery timeout",
+    "Novartis India: company discovery timeout",
+    "NTT DATA Business Solutions India: company discovery timeout",
+    "NVIDIA Graphics India: company discovery timeout",
+    "NXP Semiconductors India: company discovery timeout",
+    "Tafe India (IT): company discovery timeout",
+    "Tamilnad Mercantile Bank (IT): company discovery timeout",
+    "Tata AIA Life Tech: company discovery timeout",
+    "Tata Capital Digital: company discovery timeout",
+    "Tata Consultancy Engineering: company discovery timeout"
   ]
 }
