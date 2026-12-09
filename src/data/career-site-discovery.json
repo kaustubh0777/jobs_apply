@@ -1,9 +1,42 @@
 {
-  "generatedAt": "2026-12-09T04:51:35.532Z",
+  "generatedAt": "2026-12-09T21:14:40.150Z",
   "batchSize": 120,
   "successfulCount": 3,
-  "failedCount": 28,
+  "failedCount": 25,
   "results": [
+    {
+      "company": "Manappuram Finance Tech",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.manappuram.com/career-landing",
+        "title": "Join Our Team - Career Opportunities | Manappuram Finance",
+        "discoveredAt": "2026-12-09T21:14:30.111Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Marvell Technology India",
+      "found": {
+        "source": "workday",
+        "confidence": 70,
+        "url": "https://marvell.wd1.myworkdayjobs.com/marvellcareers",
+        "title": "Marvell Careers",
+        "discoveredAt": "2026-12-09T21:14:29.826Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Max Life Insurance Tech",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.axismaxlife.com/careers",
+        "title": "Axis Max Life Insurance Jobs and Careers | Explore Opportunities",
+        "discoveredAt": "2026-12-09T21:14:30.142Z",
+        "discoveryMethod": "search-result"
+      }
+    },
     {
       "company": "LIC Technology Division",
       "found": {
@@ -5470,51 +5503,15 @@
         "discoveredAt": "2026-10-28T16:42:06.409Z",
         "discoveryMethod": "search-result"
       }
-    },
-    {
-      "company": "Agritrac India (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://agricareers.in/jobs/",
-        "title": "Jobs - agricareers.in",
-        "discoveredAt": "2026-10-28T16:42:06.500Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Akrivia HCM",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://akriviahealth.com/careers/",
-        "title": "Careers - Akrivia Health",
-        "discoveredAt": "2026-10-28T16:42:06.426Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Boeing",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://boeing.com/company/careers",
-        "title": "Careers Learn more about our job opportunities, programs and benefits More",
-        "discoveredAt": "2026-10-28T16:42:08.403Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
     }
   ],
   "failures": [
     "IIT Research Labs Tech Transfer: search returned anti-bot page",
     "LIC Housing Finance (IT): search returned anti-bot page",
-    "Manappuram Finance Tech: search returned anti-bot page",
-    "Marvell Technology India: search returned anti-bot page",
     "Marwadi Shares (IT): search returned anti-bot page",
     "Maserati India (IT): search returned anti-bot page",
     "Mastercard Labs India: search returned anti-bot page",
     "Max Fashion (IT): search returned anti-bot page",
-    "Max Life Insurance Tech: search returned anti-bot page",
     "Maybach India (IT): search returned anti-bot page",
     "Maz India (IT): search returned anti-bot page",
     "Mentor Graphics (Siemens EDA) India: search returned anti-bot page",
