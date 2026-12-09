@@ -1,9 +1,42 @@
 {
-  "generatedAt": "2026-12-08T05:08:47.582Z",
+  "generatedAt": "2026-12-09T04:51:35.532Z",
   "batchSize": 120,
-  "successfulCount": 12,
-  "failedCount": 107,
+  "successfulCount": 3,
+  "failedCount": 28,
   "results": [
+    {
+      "company": "LIC Technology Division",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://licindia.in/Careers/",
+        "title": "LIC Careers - Explore Exciting Job Opportunities in Insurance ...",
+        "discoveredAt": "2026-12-09T04:51:26.419Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Lifan India (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://www.efinancialcareers.co.uk/jobs/lifan-dynamic-200/in-india",
+        "title": "Lifan Dynamic 200 jobs in India - efinancialcareers.co.uk",
+        "discoveredAt": "2026-12-09T04:51:26.266Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Maveric Systems",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://maveric-systems.com/careers/",
+        "title": "Explore Exciting Career with Us || Maveric Careers",
+        "discoveredAt": "2026-12-09T04:51:25.318Z",
+        "discoveryMethod": "search-result"
+      }
+    },
     {
       "company": "L&T Securities (IT)",
       "found": {
@@ -5470,91 +5503,36 @@
         "discoveredAt": "2026-10-28T16:42:08.403Z",
         "discoveryMethod": "homepage-link-crawl"
       }
-    },
-    {
-      "company": "Cashfree",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.cashfree.com/careers/",
-        "title": "Cashfree Payments - Fastest way to collect online payments",
-        "discoveredAt": "2026-10-28T16:42:36.635Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Central Bank of India (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://centralbankofindia.com/careers",
-        "title": "Loading...",
-        "discoveredAt": "2026-10-28T16:42:37.955Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "Chargebee",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://chargebee.com/jobs",
-        "title": "Join a Global Product Company | Hiring Globally",
-        "discoveredAt": "2026-10-28T16:42:51.827Z",
-        "discoveryMethod": "common-career-path"
-      }
     }
   ],
   "failures": [
-    "Grofers (Blinkit): company discovery timeout",
     "IIT Research Labs Tech Transfer: search returned anti-bot page",
-    "This operation was aborted",
-    "Koenigsegg India (IT): company discovery timeout",
-    "Kubota India (IT): company discovery timeout",
-    "Landwind India (IT): company discovery timeout",
-    "Larsen & Toubro Infotech: company discovery timeout",
-    "Leena AI: company discovery timeout",
-    "Li Auto India (IT): company discovery timeout",
-    "Liaz India (IT): company discovery timeout",
-    "Lifan India (IT): search returned anti-bot page",
+    "LIC Housing Finance (IT): search returned anti-bot page",
     "Manappuram Finance Tech: search returned anti-bot page",
     "Marvell Technology India: search returned anti-bot page",
+    "Marwadi Shares (IT): search returned anti-bot page",
     "Maserati India (IT): search returned anti-bot page",
     "Mastercard Labs India: search returned anti-bot page",
-    "Maveric Systems: search returned anti-bot page",
+    "Max Fashion (IT): search returned anti-bot page",
     "Max Life Insurance Tech: search returned anti-bot page",
     "Maybach India (IT): search returned anti-bot page",
     "Maz India (IT): search returned anti-bot page",
     "Mentor Graphics (Siemens EDA) India: search returned anti-bot page",
     "Mercedes-Benz India (IT): search returned anti-bot page",
     "Mercedes-Benz R&D India: search returned anti-bot page",
-    "Merck India: company discovery timeout",
-    "Meta India: company discovery timeout",
-    "Mfine Health: company discovery timeout",
-    "Microsoft India (IT Services): company discovery timeout",
-    "Mindbowser Technologies: company discovery timeout",
-    "Mini India (IT): company discovery timeout",
-    "Monday.com India: company discovery timeout",
-    "Moody's Corporation India: company discovery timeout",
-    "Morgan India (IT): company discovery timeout",
-    "Morgan Stanley Advantage Services India: company discovery timeout",
-    "Mphasis F1 Soft: company discovery timeout",
-    "Mu Sigma: company discovery timeout",
-    "Myntra Pay (IT): company discovery timeout",
-    "Nainital Bank (IT): company discovery timeout",
-    "Newgen Software: company discovery timeout",
-    "Niki.ai: company discovery timeout",
-    "Nokia Solutions and Networks India: company discovery timeout",
-    "Nomura India: company discovery timeout",
-    "Northern Trust India: company discovery timeout",
-    "Novartis India: company discovery timeout",
-    "NTT DATA Business Solutions India: company discovery timeout",
-    "NVIDIA Graphics India: company discovery timeout",
-    "NXP Semiconductors India: company discovery timeout",
-    "Tafe India (IT): company discovery timeout",
-    "Tamilnad Mercantile Bank (IT): company discovery timeout",
-    "Tata AIA Life Tech: company discovery timeout",
-    "Tata Capital Digital: company discovery timeout",
-    "Tata Consultancy Engineering: company discovery timeout"
+    "Monarch Networth (IT): search returned anti-bot page",
+    "Naggaro: search returned anti-bot page",
+    "NatWest Group India: search returned anti-bot page",
+    "Suryoday Small Finance Bank (IT): search returned anti-bot page",
+    "Synchrony International Services India: search returned anti-bot page",
+    "Synoptek: search returned anti-bot page",
+    "Verloop.io: search returned anti-bot page",
+    "Xpeng India (IT): search returned anti-bot page",
+    "ZF Group India: search returned anti-bot page",
+    "Zimyo HRMS: search returned anti-bot page",
+    "Zoho People: search returned anti-bot page",
+    "Zomato Hyperpure: search returned anti-bot page",
+    "Zotye India (IT): search returned anti-bot page",
+    "ZTE Telecom India: search returned anti-bot page"
   ]
 }
