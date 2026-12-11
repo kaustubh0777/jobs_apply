@@ -1,9 +1,53 @@
 {
-  "generatedAt": "2026-12-09T21:14:40.150Z",
+  "generatedAt": "2026-12-11T05:57:44.019Z",
   "batchSize": 120,
-  "successfulCount": 3,
-  "failedCount": 25,
+  "successfulCount": 4,
+  "failedCount": 20,
   "results": [
+    {
+      "company": "Marwadi Shares (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://marwadionline.com/career",
+        "title": "Marwadi Shares and Finance Limited",
+        "discoveredAt": "2026-12-11T05:57:36.694Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Maserati India (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://masarrati.com/career",
+        "title": "Careers at Masarrati — Join Our Engineering Team",
+        "discoveredAt": "2026-12-11T05:57:36.696Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Maybach India (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://www.mercedes-benz.co.in/passengercars/brand/career.html",
+        "title": "Careers - Mercedes Benz India",
+        "discoveredAt": "2026-12-11T05:57:36.708Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Mercedes-Benz R&D India",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.mercedes-benz.co.in/passengercars/brand/career.html",
+        "title": "Careers - Mercedes Benz India",
+        "discoveredAt": "2026-12-11T05:57:36.753Z",
+        "discoveryMethod": "search-result"
+      }
+    },
     {
       "company": "Manappuram Finance Tech",
       "found": {
@@ -5459,64 +5503,15 @@
         "discoveredAt": "2026-10-28T22:40:11.258Z",
         "discoveryMethod": "homepage-link-crawl"
       }
-    },
-    {
-      "company": "DeHaat",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://agrevolution.in/careers",
-        "title": "Careers at Dehaat",
-        "discoveredAt": "2026-10-28T22:40:12.799Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "DeHaat (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://agrevolution.in/careers",
-        "title": "Careers at Dehaat",
-        "discoveredAt": "2026-10-28T22:40:12.809Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Delhivery",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://delhivery.com/careers",
-        "title": "Build Your Career with Delhivery – Join India's Leading Logistics Innovator",
-        "discoveredAt": "2026-10-28T22:40:12.888Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "Adobe Systems India Engineering",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.adobe.com/careers.html",
-        "title": "Let&#x27;s Adobe together. | Adobe Careers",
-        "discoveredAt": "2026-10-28T16:42:06.409Z",
-        "discoveryMethod": "search-result"
-      }
     }
   ],
   "failures": [
     "IIT Research Labs Tech Transfer: search returned anti-bot page",
     "LIC Housing Finance (IT): search returned anti-bot page",
-    "Marwadi Shares (IT): search returned anti-bot page",
-    "Maserati India (IT): search returned anti-bot page",
-    "Mastercard Labs India: search returned anti-bot page",
     "Max Fashion (IT): search returned anti-bot page",
-    "Maybach India (IT): search returned anti-bot page",
     "Maz India (IT): search returned anti-bot page",
     "Mentor Graphics (Siemens EDA) India: search returned anti-bot page",
     "Mercedes-Benz India (IT): search returned anti-bot page",
-    "Mercedes-Benz R&D India: search returned anti-bot page",
     "Monarch Networth (IT): search returned anti-bot page",
     "Naggaro: search returned anti-bot page",
     "NatWest Group India: search returned anti-bot page",
