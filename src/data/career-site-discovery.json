@@ -1,9 +1,31 @@
 {
-  "generatedAt": "2026-12-11T23:41:23.951Z",
+  "generatedAt": "2026-12-12T14:54:04.124Z",
   "batchSize": 120,
   "successfulCount": 2,
-  "failedCount": 18,
+  "failedCount": 16,
   "results": [
+    {
+      "company": "NatWest Group India",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://jobs.natwestgroup.com/search/jobs/in/country/india",
+        "title": "India Jobs | NatWest Group Careers",
+        "discoveredAt": "2026-12-12T14:54:00.549Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Verloop.io",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.verloop.io/careers-opportunities/",
+        "title": "Verloop.io Career Opportunities",
+        "discoveredAt": "2026-12-12T14:54:00.442Z",
+        "discoveryMethod": "search-result"
+      }
+    },
     {
       "company": "Maz India (IT)",
       "found": {
@@ -5481,28 +5503,6 @@
         "discoveredAt": "2026-10-28T22:40:07.316Z",
         "discoveryMethod": "homepage-link-crawl"
       }
-    },
-    {
-      "company": "Cyient DLM",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://cyientdlm.com/careers",
-        "title": "Cyient DLM | Integrated Electronics & Mechanical Manufacturing",
-        "discoveredAt": "2026-10-28T22:40:11.962Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "D. E. Shaw",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://deshaw.com/careers",
-        "title": "How To Join",
-        "discoveredAt": "2026-10-28T22:40:10.848Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
     }
   ],
   "failures": [
@@ -5512,11 +5512,9 @@
     "Mentor Graphics (Siemens EDA) India: search returned anti-bot page",
     "Mercedes-Benz India (IT): search returned anti-bot page",
     "Monarch Networth (IT): search returned anti-bot page",
-    "NatWest Group India: search returned anti-bot page",
     "Suryoday Small Finance Bank (IT): search returned anti-bot page",
     "Synchrony International Services India: search returned anti-bot page",
     "Synoptek: search returned anti-bot page",
-    "Verloop.io: search returned anti-bot page",
     "Xpeng India (IT): search returned anti-bot page",
     "ZF Group India: search returned anti-bot page",
     "Zimyo HRMS: search returned anti-bot page",
