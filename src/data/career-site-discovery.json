@@ -1,9 +1,31 @@
 {
-  "generatedAt": "2026-12-11T05:57:44.019Z",
+  "generatedAt": "2026-12-11T23:41:23.951Z",
   "batchSize": 120,
-  "successfulCount": 4,
-  "failedCount": 20,
+  "successfulCount": 2,
+  "failedCount": 18,
   "results": [
+    {
+      "company": "Maz India (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.mazinc.com/careers",
+        "title": "Careers - MAZ",
+        "discoveredAt": "2026-12-11T23:41:19.985Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Naggaro",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://www.nagarro.com/en/careers",
+        "title": "Careers | Nagarro",
+        "discoveredAt": "2026-12-11T23:41:19.838Z",
+        "discoveryMethod": "search-result"
+      }
+    },
     {
       "company": "Marwadi Shares (IT)",
       "found": {
@@ -5481,39 +5503,15 @@
         "discoveredAt": "2026-10-28T22:40:10.848Z",
         "discoveryMethod": "homepage-link-crawl"
       }
-    },
-    {
-      "company": "Darwinbox",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://darwinbox.com/careers",
-        "title": "Careers - Darwinbox | End-to-End HRMS Suite",
-        "discoveredAt": "2026-10-28T22:40:11.979Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "DCB Bank (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://zingnext.zinghr.com/portal/embed/career-website?CareerClientKey=ASDFQ-BAHDV-QWERM",
-        "title": "Careers",
-        "discoveredAt": "2026-10-28T22:40:11.258Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
     }
   ],
   "failures": [
     "IIT Research Labs Tech Transfer: search returned anti-bot page",
     "LIC Housing Finance (IT): search returned anti-bot page",
     "Max Fashion (IT): search returned anti-bot page",
-    "Maz India (IT): search returned anti-bot page",
     "Mentor Graphics (Siemens EDA) India: search returned anti-bot page",
     "Mercedes-Benz India (IT): search returned anti-bot page",
     "Monarch Networth (IT): search returned anti-bot page",
-    "Naggaro: search returned anti-bot page",
     "NatWest Group India: search returned anti-bot page",
     "Suryoday Small Finance Bank (IT): search returned anti-bot page",
     "Synchrony International Services India: search returned anti-bot page",
