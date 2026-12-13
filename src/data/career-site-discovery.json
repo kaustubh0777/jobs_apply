@@ -1,9 +1,42 @@
 {
-  "generatedAt": "2026-12-12T14:54:04.124Z",
+  "generatedAt": "2026-12-13T06:29:03.849Z",
   "batchSize": 120,
-  "successfulCount": 2,
-  "failedCount": 16,
+  "successfulCount": 3,
+  "failedCount": 13,
   "results": [
+    {
+      "company": "LIC Housing Finance (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.lichousing.com/careers",
+        "title": "Careers & Job Opportunities | LIC HFL",
+        "discoveredAt": "2026-12-13T06:28:59.729Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Monarch Networth (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.monarch.com/careers",
+        "title": "Careers at Monarch - Join Our Team | Monarch",
+        "discoveredAt": "2026-12-13T06:28:59.709Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Synchrony International Services India",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://synchronygroup.com/careers/",
+        "title": "Careers - Synchrony Group",
+        "discoveredAt": "2026-12-13T06:28:59.717Z",
+        "discoveryMethod": "search-result"
+      }
+    },
     {
       "company": "NatWest Group India",
       "found": {
@@ -5470,50 +5503,14 @@
         "discoveredAt": "2026-10-28T22:39:58.794Z",
         "discoveryMethod": "search-result"
       }
-    },
-    {
-      "company": "Cropin",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://cropin.com/career/",
-        "title": "Careers Agronomists, engineers and data scientists.",
-        "discoveredAt": "2026-10-28T22:39:59.598Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Cure.fit",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://cure.fit/careers",
-        "title": ".style-prefix-1gpe2ah{background-size:cover;background-repeat:no-repeat;border-radius:30px;border:none;height:100%;background-position:center;}@media only screen and (max-width: 768px){.style-prefix-1gpe2ah{margin-bottom:35px;min-height:220px;}} .style-prefix-x393ch{padding:20px 40px 25px;height:100%;display:flex;flex-flow:column;}@media only screen and (max-width: 768px){.style-prefix-x393ch{padding:20px 30px 0px;}} .style-prefix-3q6kuy{text-align:center;cursor:pointer;margin:0;color:white;font-size:40px;font-family:Inter-Bold,Helvetica Neue,Helvetica,Roboto,Arial,sans-serif;letter-spacing:0.01px;line-height:60px;margin-bottom:6%;}@media only screen and (min-width: 769px) and (max-width: 1024px){.style-prefix-3q6kuy{font-size:22px;font-family:Inter-Bold,Helvetica Neue,Helvetica,Roboto,Arial,sans-serif;letter-spacing:0px;line-height:35px;}}@media only screen and (max-width: 768px){.style-prefix-3q6kuy{font-size:24px;font-family:Inter-Extra-Bold,Helvetica Neue,Helvetica,Roboto,Arial,sans-serif;letter-spacing:-0.3px;line-height:30px;}} Careers at Cult .style-prefix-rfpv5a{padding-bottom:41.66666666666667%;transition:all 50ms ease;background:transparent;} .style-prefix-18wbqqg{cursor:pointer;font-family:Inter-Medium,Helvetica Neue,Helvetica,Roboto,Arial,sans-serif;border:1px solid transparent;transition:all 250ms ease;display:flex;justify-content:center;align-items:center;color:#3888FF;background:transparent;font-size:12px;line-height:12px;border-radius:5px;padding:7px 15px;font-weight:700;margin:auto;margin-bottom:0;}.style-prefix-18wbqqg:hover{background:rgba(0, 0, 0, 0.12);} LEARN MORE",
-        "discoveredAt": "2026-10-28T22:40:02.031Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Curefoods",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://curefoods.in/pages/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-10-28T22:40:07.316Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
     }
   ],
   "failures": [
     "IIT Research Labs Tech Transfer: search returned anti-bot page",
-    "LIC Housing Finance (IT): search returned anti-bot page",
     "Max Fashion (IT): search returned anti-bot page",
     "Mentor Graphics (Siemens EDA) India: search returned anti-bot page",
     "Mercedes-Benz India (IT): search returned anti-bot page",
-    "Monarch Networth (IT): search returned anti-bot page",
     "Suryoday Small Finance Bank (IT): search returned anti-bot page",
-    "Synchrony International Services India: search returned anti-bot page",
     "Synoptek: search returned anti-bot page",
     "Xpeng India (IT): search returned anti-bot page",
     "ZF Group India: search returned anti-bot page",
