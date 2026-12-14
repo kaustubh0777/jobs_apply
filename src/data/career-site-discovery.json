@@ -1,9 +1,31 @@
 {
-  "generatedAt": "2026-12-13T06:29:03.849Z",
+  "generatedAt": "2026-12-13T23:53:43.050Z",
   "batchSize": 120,
-  "successfulCount": 3,
-  "failedCount": 13,
+  "successfulCount": 2,
+  "failedCount": 11,
   "results": [
+    {
+      "company": "Synoptek",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://synoptek.com/about-us/careers/",
+        "title": "Careers - Synoptek",
+        "discoveredAt": "2026-12-13T23:53:41.257Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Xpeng India (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.xpeng.com/join-us",
+        "title": "XPENG Careers | AI & Autonomous Driving Jobs",
+        "discoveredAt": "2026-12-13T23:53:41.453Z",
+        "discoveryMethod": "search-result"
+      }
+    },
     {
       "company": "LIC Housing Finance (IT)",
       "found": {
@@ -5481,28 +5503,6 @@
         "discoveredAt": "2026-10-28T22:39:58.717Z",
         "discoveryMethod": "search-result"
       }
-    },
-    {
-      "company": "Bank of America Continuum Solutions",
-      "found": {
-        "source": "workday",
-        "confidence": 70,
-        "url": "https://ghr.wd1.myworkdayjobs.com/lateral-ba_continuum",
-        "title": "Search for Jobs",
-        "discoveredAt": "2026-10-28T22:39:58.792Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Bloomberg L.P. India",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.bloomberg.com/company/careers/global-roles/working-at-bloomberg-in-mumbai-pune/",
-        "title": "Working at Bloomberg in Mumbai, New Delhi, and Pune | Bloomberg LP",
-        "discoveredAt": "2026-10-28T22:39:58.794Z",
-        "discoveryMethod": "search-result"
-      }
     }
   ],
   "failures": [
@@ -5511,8 +5511,6 @@
     "Mentor Graphics (Siemens EDA) India: search returned anti-bot page",
     "Mercedes-Benz India (IT): search returned anti-bot page",
     "Suryoday Small Finance Bank (IT): search returned anti-bot page",
-    "Synoptek: search returned anti-bot page",
-    "Xpeng India (IT): search returned anti-bot page",
     "ZF Group India: search returned anti-bot page",
     "Zimyo HRMS: search returned anti-bot page",
     "Zoho People: search returned anti-bot page",
