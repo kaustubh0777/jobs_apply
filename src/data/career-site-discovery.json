@@ -1,9 +1,42 @@
 {
-  "generatedAt": "2026-12-13T23:53:43.050Z",
+  "generatedAt": "2026-12-14T14:22:53.322Z",
   "batchSize": 120,
-  "successfulCount": 2,
-  "failedCount": 11,
+  "successfulCount": 3,
+  "failedCount": 8,
   "results": [
+    {
+      "company": "Zoho People",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.zoho.com/careers/",
+        "title": "Zoho Corporation | Careers",
+        "discoveredAt": "2026-12-14T14:22:52.904Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Zomato Hyperpure",
+      "found": {
+        "source": "smartrecruiters",
+        "confidence": 70,
+        "url": "https://careers.smartrecruiters.com/Zomato1",
+        "title": "Careers at Zomato",
+        "discoveredAt": "2026-12-14T14:22:52.901Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Zotye India (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://www2.zoetis.in/zicc/careers",
+        "title": "Careers | Zoetis",
+        "discoveredAt": "2026-12-14T14:22:52.919Z",
+        "discoveryMethod": "search-result"
+      }
+    },
     {
       "company": "Synoptek",
       "found": {
@@ -5470,39 +5503,6 @@
         "discoveredAt": "2026-10-29T05:55:18.202Z",
         "discoveryMethod": "search-result"
       }
-    },
-    {
-      "company": "Canoo India (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://in.canon/en/consumer/web/career",
-        "title": "Careers - Canon India",
-        "discoveredAt": "2026-10-29T05:55:18.094Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Alfa Romeo India (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://www.alfaindia.com/career/",
-        "title": "Career - Alfa India",
-        "discoveredAt": "2026-10-28T22:39:58.847Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Altran India (Capgemini Engineering)",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://www.capgemini.com/in-en/careers/career-paths/careers-at-capgemini-engineering/",
-        "title": "Capgemini Engineering Careers & Jobs | Capgemini India",
-        "discoveredAt": "2026-10-28T22:39:58.717Z",
-        "discoveryMethod": "search-result"
-      }
     }
   ],
   "failures": [
@@ -5513,9 +5513,6 @@
     "Suryoday Small Finance Bank (IT): search returned anti-bot page",
     "ZF Group India: search returned anti-bot page",
     "Zimyo HRMS: search returned anti-bot page",
-    "Zoho People: search returned anti-bot page",
-    "Zomato Hyperpure: search returned anti-bot page",
-    "Zotye India (IT): search returned anti-bot page",
     "ZTE Telecom India: search returned anti-bot page"
   ]
 }
