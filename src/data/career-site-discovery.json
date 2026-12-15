@@ -1,9 +1,31 @@
 {
-  "generatedAt": "2026-12-14T14:22:53.322Z",
+  "generatedAt": "2026-12-15T12:47:01.695Z",
   "batchSize": 120,
-  "successfulCount": 3,
-  "failedCount": 8,
+  "successfulCount": 2,
+  "failedCount": 6,
   "results": [
+    {
+      "company": "Mercedes-Benz India (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.mercedes-benz.co.in/passengercars/brand/career.html",
+        "title": "Careers - Mercedes Benz India",
+        "discoveredAt": "2026-12-15T12:47:01.271Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "ZTE Telecom India",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://www.bebee.com/in/companies/zte-corporation/jobs",
+        "title": "Jobs - ZTE Corporation | India | BeBee",
+        "discoveredAt": "2026-12-15T12:47:01.563Z",
+        "discoveryMethod": "search-result"
+      }
+    },
     {
       "company": "Zoho People",
       "found": {
@@ -5481,38 +5503,14 @@
         "discoveredAt": "2026-10-29T05:55:18.121Z",
         "discoveryMethod": "search-result"
       }
-    },
-    {
-      "company": "Bain & Company India",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.bain.com/careers",
-        "title": "Careers at Bain | Bain & Company",
-        "discoveredAt": "2026-10-29T05:55:18.141Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Bajaj Allianz Tech",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.bajajallianz.openings.co/jobs",
-        "title": "TechCorp Careers",
-        "discoveredAt": "2026-10-29T05:55:18.202Z",
-        "discoveryMethod": "search-result"
-      }
     }
   ],
   "failures": [
     "IIT Research Labs Tech Transfer: search returned anti-bot page",
     "Max Fashion (IT): search returned anti-bot page",
     "Mentor Graphics (Siemens EDA) India: search returned anti-bot page",
-    "Mercedes-Benz India (IT): search returned anti-bot page",
     "Suryoday Small Finance Bank (IT): search returned anti-bot page",
     "ZF Group India: search returned anti-bot page",
-    "Zimyo HRMS: search returned anti-bot page",
-    "ZTE Telecom India: search returned anti-bot page"
+    "Zimyo HRMS: search returned anti-bot page"
   ]
 }
