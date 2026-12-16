@@ -1,9 +1,31 @@
 {
-  "generatedAt": "2026-12-15T12:47:01.695Z",
+  "generatedAt": "2026-12-16T07:00:54.957Z",
   "batchSize": 120,
   "successfulCount": 2,
-  "failedCount": 6,
+  "failedCount": 4,
   "results": [
+    {
+      "company": "ZF Group India",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://www.zf.com/india/en/careers/careers.html",
+        "title": "Join ZF India: Careers in Technology and Innovation | ZF India Jobs - ZF",
+        "discoveredAt": "2026-12-16T07:00:54.277Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Zimyo HRMS",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.zimyo.com/about/career/",
+        "title": "Career at Zimyo - Join Our Team and Build Your Future - Zimyo HRMS",
+        "discoveredAt": "2026-12-16T07:00:54.181Z",
+        "discoveryMethod": "search-result"
+      }
+    },
     {
       "company": "Mercedes-Benz India (IT)",
       "found": {
@@ -5481,36 +5503,12 @@
         "discoveredAt": "2026-10-29T13:11:45.801Z",
         "discoveryMethod": "search-result"
       }
-    },
-    {
-      "company": "Citicorp Services India",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://jobs.citi.com/location/india-jobs/287/1269750/2",
-        "title": "Job Search | Citi Careers",
-        "discoveredAt": "2026-10-29T13:11:45.872Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Algoworks Solutions",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.algoworks.com/careers/",
-        "title": "Algoworks Careers | Join and Build a Career with Global Impacts",
-        "discoveredAt": "2026-10-29T05:55:18.121Z",
-        "discoveryMethod": "search-result"
-      }
     }
   ],
   "failures": [
     "IIT Research Labs Tech Transfer: search returned anti-bot page",
     "Max Fashion (IT): search returned anti-bot page",
     "Mentor Graphics (Siemens EDA) India: search returned anti-bot page",
-    "Suryoday Small Finance Bank (IT): search returned anti-bot page",
-    "ZF Group India: search returned anti-bot page",
-    "Zimyo HRMS: search returned anti-bot page"
+    "Suryoday Small Finance Bank (IT): search returned anti-bot page"
   ]
 }
