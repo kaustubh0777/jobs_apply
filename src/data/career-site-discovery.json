@@ -1,9 +1,20 @@
 {
-  "generatedAt": "2026-12-16T18:59:19.160Z",
+  "generatedAt": "2026-12-17T01:27:31.698Z",
   "batchSize": 120,
-  "successfulCount": 0,
-  "failedCount": 4,
+  "successfulCount": 1,
+  "failedCount": 3,
   "results": [
+    {
+      "company": "Max Fashion (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://www.maxclothing.com/pages/careers",
+        "title": "Careers - Max",
+        "discoveredAt": "2026-12-17T01:27:31.693Z",
+        "discoveryMethod": "search-result"
+      }
+    },
     {
       "company": "ZF Group India",
       "found": {
@@ -5492,22 +5503,10 @@
         "discoveredAt": "2026-10-29T19:41:45.226Z",
         "discoveryMethod": "search-result"
       }
-    },
-    {
-      "company": "CIGNEX Datamatics",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.datamatics.com/human-resources/job-openings",
-        "title": "Job Openings. Career Oppurtunities in Tech, Consulting ... - Datamatics",
-        "discoveredAt": "2026-10-29T13:11:45.801Z",
-        "discoveryMethod": "search-result"
-      }
     }
   ],
   "failures": [
     "IIT Research Labs Tech Transfer: search returned anti-bot page",
-    "Max Fashion (IT): search returned anti-bot page",
     "Mentor Graphics (Siemens EDA) India: search returned anti-bot page",
     "Suryoday Small Finance Bank (IT): search returned anti-bot page"
   ]
