@@ -1,9 +1,31 @@
 {
-  "generatedAt": "2026-12-17T16:40:30.567Z",
+  "generatedAt": "2026-12-17T22:13:11.180Z",
   "batchSize": 120,
-  "successfulCount": 0,
+  "successfulCount": 2,
   "failedCount": 3,
   "results": [
+    {
+      "company": "Discovery Inc",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://jobs.discovery.com/careers-home/jobs",
+        "title": "Discovery Careers",
+        "discoveredAt": "2026-12-17T22:13:11.177Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "NTPC (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://careers-ntpc.icims.com/jobs/intro?hashed=-435594588&mobile=false&width=1044&height=500&bga=true&needsRedirect=false&jan1offset=-420&jun1offset=-360",
+        "title": "Current Job Openings",
+        "discoveredAt": "2026-12-17T22:13:08.828Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
     {
       "company": "Max Fashion (IT)",
       "found": {
@@ -5480,28 +5502,6 @@
         "title": "Careers",
         "discoveredAt": "2026-10-29T23:58:30.697Z",
         "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Caterham India (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://caterhamcars.com/en/about/careers",
-        "title": "Careers - Job Opportunities | Caterham Cars",
-        "discoveredAt": "2026-10-29T19:41:44.700Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Claas India (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.claas.com/en-in/about-claas/career-light",
-        "title": "Careers | CLAAS",
-        "discoveredAt": "2026-10-29T19:41:45.226Z",
-        "discoveryMethod": "search-result"
       }
     }
   ],
