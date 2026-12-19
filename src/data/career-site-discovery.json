@@ -1,9 +1,20 @@
 {
-  "generatedAt": "2026-12-19T01:23:48.349Z",
+  "generatedAt": "2026-12-19T08:01:03.375Z",
   "batchSize": 120,
-  "successfulCount": 0,
-  "failedCount": 4,
+  "successfulCount": 1,
+  "failedCount": 3,
   "results": [
+    {
+      "company": "99acres.com",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.99acres.com/articles/career-opportunities-in-real-estate-sector.html",
+        "title": "Career opportunities in real estate sector - 99acres.com",
+        "discoveredAt": "2026-12-19T08:01:03.372Z",
+        "discoveryMethod": "search-result"
+      }
+    },
     {
       "company": "Discovery Inc",
       "found": {
@@ -5492,21 +5503,9 @@
         "discoveredAt": "2026-10-29T23:58:28.764Z",
         "discoveryMethod": "search-result"
       }
-    },
-    {
-      "company": "Dezerv",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.dezerv.in/careers/",
-        "title": "Careers",
-        "discoveredAt": "2026-10-29T23:58:30.697Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
     }
   ],
   "failures": [
-    "99acres.com: search returned anti-bot page",
     "IIT Research Labs Tech Transfer: search returned anti-bot page",
     "Mentor Graphics (Siemens EDA) India: search returned anti-bot page",
     "Suryoday Small Finance Bank (IT): search returned anti-bot page"
