@@ -1,9 +1,20 @@
 {
-  "generatedAt": "2026-12-19T08:01:03.375Z",
+  "generatedAt": "2026-12-19T18:37:05.503Z",
   "batchSize": 120,
   "successfulCount": 1,
   "failedCount": 3,
   "results": [
+    {
+      "company": "Rivian India (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://careers.rivian.com/careers-home/jobs",
+        "title": "Rivian Automotive",
+        "discoveredAt": "2026-12-19T18:37:05.500Z",
+        "discoveryMethod": "search-result"
+      }
+    },
     {
       "company": "99acres.com",
       "found": {
@@ -5490,17 +5501,6 @@
         "url": "https://www.cleartrip.com/jobs/",
         "title": "Cleartrip",
         "discoveredAt": "2026-10-29T23:58:28.816Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Cleartrip (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.cleartrip.com/jobs/",
-        "title": "Cleartrip",
-        "discoveredAt": "2026-10-29T23:58:28.764Z",
         "discoveryMethod": "search-result"
       }
     }
