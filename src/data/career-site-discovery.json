@@ -1,9 +1,42 @@
 {
-  "generatedAt": "2026-12-24T00:28:41.390Z",
+  "generatedAt": "2026-12-24T08:57:45.978Z",
   "batchSize": 120,
-  "successfulCount": 0,
-  "failedCount": 3,
+  "successfulCount": 3,
+  "failedCount": 0,
   "results": [
+    {
+      "company": "IIT Research Labs Tech Transfer",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.iit.edu/hr/careers",
+        "title": "Careers - Illinois Institute of Technology",
+        "discoveredAt": "2026-12-24T08:57:45.845Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Mentor Graphics (Siemens EDA) India",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://jobs.sw.siemens.com/locations/ind/business-structure/electronic-design-automation-eda/jobs/",
+        "title": "Electronic Design Automation (EDA) Jobs in IND | Siemens Digital ...",
+        "discoveredAt": "2026-12-24T08:57:45.786Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Suryoday Small Finance Bank (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://suryoday.bank.in/careers/",
+        "title": "Careers at Suryoday Small Finance Bank. Join Our Family",
+        "discoveredAt": "2026-12-24T08:57:45.976Z",
+        "discoveryMethod": "search-result"
+      }
+    },
     {
       "company": "Rivian India (IT)",
       "found": {
@@ -5470,44 +5503,7 @@
         "discoveredAt": "2026-10-30T05:56:28.491Z",
         "discoveryMethod": "search-result"
       }
-    },
-    {
-      "company": "Darwinbox HR Tech",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://darwinbox.com/careers",
-        "title": "Careers - Darwinbox | End-to-End HRMS Suite",
-        "discoveredAt": "2026-10-30T05:56:28.548Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Delhivery Supply Chain",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.delhivery.com/careers?trk=public_post_comment-text",
-        "title": "Build Your Career with Delhivery - Join India&#x27;s Leading Logistics Innovator",
-        "discoveredAt": "2026-10-30T05:56:28.490Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Cleartrip",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.cleartrip.com/jobs/",
-        "title": "Cleartrip",
-        "discoveredAt": "2026-10-29T23:58:28.816Z",
-        "discoveryMethod": "search-result"
-      }
     }
   ],
-  "failures": [
-    "IIT Research Labs Tech Transfer: search returned anti-bot page",
-    "Mentor Graphics (Siemens EDA) India: search returned anti-bot page",
-    "Suryoday Small Finance Bank (IT): search returned anti-bot page"
-  ]
+  "failures": []
 }
