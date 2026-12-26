@@ -3,13 +3,13 @@
   "intervalMinutes": 30,
   "discoveryBatchSize": 250,
   "discoveryEnabled": true,
-  "updatedAt": "2026-12-25T21:24:55.142Z",
+  "updatedAt": "2026-12-26T11:48:09.646Z",
   "cycleNumber": 1,
-  "cycleStartedAt": "2026-12-25T21:22:09.452Z",
+  "cycleStartedAt": "2026-12-26T11:03:26.898Z",
   "lastError": null,
   "currentStep": null,
-  "lastSuccessfulCycleAt": "2026-12-25T21:24:55.138Z",
-  "lastCycleStartedAt": "2026-12-25T21:22:09.452Z",
+  "lastSuccessfulCycleAt": "2026-12-26T11:48:09.645Z",
+  "lastCycleStartedAt": "2026-12-26T11:03:26.898Z",
   "nextRunAt": null,
   "companyCatalogSize": 1649,
   "configuredCompanies": 960,
@@ -25,20 +25,19 @@
     "microsoft": 1,
     "icims": 1
   },
-  "jobCount": 4060,
+  "jobCount": 571,
   "jobSourceCounts": {
     "Apple Jobs official site": 10,
-    "Greenhouse career portal": 3216,
-    "Amazon Jobs official site": 226,
+    "Amazon Jobs official site": 224,
     "Google Careers official site": 22,
     "SmartRecruiters career portal": 133,
     "Microsoft career portal": 4,
-    "Ashby career portal": 297,
     "Lever career portal": 143,
+    "Company career site (structured data)": 4,
     "Flipkart Careers official site": 8,
-    "Company career site (structured data)": 1
+    "Ashby career portal": 23
   },
-  "jobsGeneratedAt": "2026-12-25T21:24:55.051Z",
+  "jobsGeneratedAt": "2026-12-26T11:48:09.592Z",
   "atsDiscoveryBatchSize": 250,
   "webDiscoveryBatchSize": 120
 }
