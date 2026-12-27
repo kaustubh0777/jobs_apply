@@ -1,9 +1,97 @@
 {
-  "generatedAt": "2026-12-26T17:43:31.995Z",
+  "generatedAt": "2026-12-27T01:39:06.228Z",
   "batchSize": 120,
-  "successfulCount": 0,
-  "failedCount": 0,
+  "successfulCount": 8,
+  "failedCount": 4,
   "results": [
+    {
+      "company": "1mg",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://1mg.com/jobs",
+        "title": "Careers@Tata1mg",
+        "discoveredAt": "2026-12-27T01:39:00.149Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "1mg (Tata 1mg)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://1mg.com/jobs",
+        "title": "Careers@Tata1mg",
+        "discoveredAt": "2026-12-27T01:38:59.634Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "5paisa Capital",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.5paisa.com/careers",
+        "title": "Careers - 5paisa",
+        "discoveredAt": "2026-12-27T01:39:01.509Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Aavas Financiers (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.aavas.in/career",
+        "title": "Job Opportunity & Career - Aavas.in",
+        "discoveredAt": "2026-12-27T01:39:01.732Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Acko",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://acko.com/careers/",
+        "title": "Careers",
+        "discoveredAt": "2026-12-27T01:38:58.045Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Acqueon",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://acqueon.com/company/careers",
+        "title": "Careers",
+        "discoveredAt": "2026-12-27T01:38:57.738Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Active.Ai",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://active.ai/careers",
+        "title": "Careers",
+        "discoveredAt": "2026-12-27T01:38:58.577Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Aditya Birla Capital Tech",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.adityabirlacapital.com/careers/jobs",
+        "title": "Search Jobs at Aditya Birla Capital",
+        "discoveredAt": "2026-12-27T01:39:01.440Z",
+        "discoveryMethod": "search-result"
+      }
+    },
     {
       "company": "IIT Research Labs Tech Transfer",
       "found": {
@@ -5415,95 +5503,12 @@
         "discoveredAt": "2026-10-31T12:42:48.529Z",
         "discoveryMethod": "search-result"
       }
-    },
-    {
-      "company": "Croma Digital",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.croma.com/careers-at-croma",
-        "title": "Career Opportunities at Croma | Buy Electronic Appliances online | Croma",
-        "discoveredAt": "2026-10-31T05:53:31.396Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Desktop Metal",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.desktopmetal.com/careers",
-        "title": "Partner with the binder jetting leaders | Desktop Metal",
-        "discoveredAt": "2026-10-31T05:53:31.646Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Damco Solutions",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.damcogroup.com/careers",
-        "title": "Explore Job Opportunities at Damco | Careers - Damco Solutions",
-        "discoveredAt": "2026-10-30T23:52:32.904Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Adobe",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.adobe.com/careers.html",
-        "title": "Let&#x27;s Adobe together. | Adobe Careers",
-        "discoveredAt": "2026-10-30T19:27:14.981Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Digitrak India (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://www.ibm.com/in-en/careers/search",
-        "title": "Search jobs | IBM Careers",
-        "discoveredAt": "2026-10-30T19:27:13.484Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Crowe India",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.crowe.com/careers",
-        "title": "Careers | Crowe",
-        "discoveredAt": "2026-10-30T05:56:28.504Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Dacia India (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://dtici.daimlertruck.com/career/",
-        "title": "Career - DTICI - Daimler Truck",
-        "discoveredAt": "2026-10-30T05:56:28.492Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Daffodil Software Pvt Ltd",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.daffodilsw.com/career/",
-        "title": "Careers & Culture at Daffodil Software",
-        "discoveredAt": "2026-10-30T05:56:28.491Z",
-        "discoveryMethod": "search-result"
-      }
     }
   ],
-  "failures": []
+  "failures": [
+    "24[7].ai: search returned anti-bot page",
+    "5ire: company discovery timeout",
+    "5paisa (IT): company discovery timeout",
+    "99acres (IT): company discovery timeout"
+  ]
 }
