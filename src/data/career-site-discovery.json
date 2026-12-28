@@ -1,9 +1,163 @@
 {
-  "generatedAt": "2026-12-27T22:25:59.229Z",
+  "generatedAt": "2026-12-28T06:51:54.890Z",
   "batchSize": 120,
-  "successfulCount": 15,
-  "failedCount": 85,
+  "successfulCount": 14,
+  "failedCount": 46,
   "results": [
+    {
+      "company": "Agritrac India (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://agricareers.in/jobs/",
+        "title": "Jobs - agricareers.in",
+        "discoveredAt": "2026-12-28T06:51:18.984Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Coal India (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.coalindia.in/career-cil/jobs-coal-india/",
+        "title": "Jobs at Coal India",
+        "discoveredAt": "2026-12-28T06:51:18.908Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Cogno AI",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://www.cogna.co/careers/",
+        "title": "Careers at Cogna | Build AI for Critical Work | Cogna",
+        "discoveredAt": "2026-12-28T06:51:18.896Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Cropin",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://cropin.com/career/",
+        "title": "Careers Agronomists, engineers and data scientists.",
+        "discoveredAt": "2026-12-28T06:51:19.180Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "CrowdStrike",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://crowdstrike.com/en-us/careers/",
+        "title": "Careers",
+        "discoveredAt": "2026-12-28T06:51:19.465Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Cure.fit",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://cure.fit/careers",
+        "title": "Careers | Cult.Fit",
+        "discoveredAt": "2026-12-28T06:51:22.512Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "Cure.fit (Cult.fit)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://cure.fit/careers",
+        "title": "Careers | Cult.Fit",
+        "discoveredAt": "2026-12-28T06:51:21.063Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "Cyfuture",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://cyfuture.com/careers.html",
+        "title": "Overview",
+        "discoveredAt": "2026-12-28T06:51:21.339Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Cyient DLM",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.cyientdlm.com/careers/life-at-cyient-dlm/",
+        "title": "Life at Cyient DLM",
+        "discoveredAt": "2026-12-28T06:51:22.719Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "DeHaat",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://agrevolution.in/careers",
+        "title": "Careers at Dehaat",
+        "discoveredAt": "2026-12-28T06:51:36.556Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "DeHaat (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://agrevolution.in/careers",
+        "title": "Careers at Dehaat",
+        "discoveredAt": "2026-12-28T06:51:36.572Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Dhan (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://dhan.com/careers",
+        "title": "Careers · Dhan Accountants",
+        "discoveredAt": "2026-12-28T06:51:35.712Z",
+        "discoveryMethod": "common-career-path"
+      }
+    },
+    {
+      "company": "DigitalOcean",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://digitalocean.com/careers",
+        "title": "Careers",
+        "discoveredAt": "2026-12-28T06:51:37.481Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Dolby",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://dolby.com/careers/",
+        "title": "Careers",
+        "discoveredAt": "2026-12-28T06:51:37.990Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
     {
       "company": "Adobe Systems India Engineering",
       "found": {
@@ -5349,212 +5503,54 @@
         "discoveredAt": "2026-11-04T18:03:34.321Z",
         "discoveryMethod": "common-career-path"
       }
-    },
-    {
-      "company": "Komatsu India (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://komatsuindia.com/company/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-11-04T18:03:35.699Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "KreditBee",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://kreditbee.darwinbox.in/ms/candidatev2/main/careers/home",
-        "title": "Careers",
-        "discoveredAt": "2026-11-04T18:03:42.292Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "L&T Finance (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://ltfinance.com/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-11-04T18:03:43.269Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Lam Research",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://lamresearch.com/careers/careers-overview/",
-        "title": "Careers Overview Overview",
-        "discoveredAt": "2026-11-04T18:03:43.360Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Lexus India (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://lexusindia.in/careers.html",
-        "title": "Administrator",
-        "discoveredAt": "2026-11-04T18:03:46.829Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Exotel",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://exotel.com/about-us/careers/",
-        "title": "Careers",
-        "discoveredAt": "2026-11-04T09:24:43.238Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "F5",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://f5.com/company/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-11-04T09:24:43.341Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "FabHotels",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://fabhotels.com/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-11-04T09:24:44.445Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "FabHotels (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://fabhotels.com/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-11-04T09:24:44.475Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "FarEye",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://fareye.com/about/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-11-04T09:24:42.830Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Federal Bank (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://federalbank.co.in/careers",
-        "title": "Radware Captcha Page",
-        "discoveredAt": "2026-11-04T09:24:46.279Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "Federal Bank Tech",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.federal.bank.in/careers",
-        "title": "Careers at Federal Bank | Shape the Future of Banking",
-        "discoveredAt": "2026-11-04T09:24:46.472Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Fidelity National Information Services India",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://www.fisglobal.com/careers",
-        "title": "Careers | FIS",
-        "discoveredAt": "2026-11-04T09:24:46.586Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "FirstCry",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.firstcry.com/careers",
-        "title": "Current Openings at FirstCry.com",
-        "discoveredAt": "2026-11-04T09:24:44.930Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
     }
   ],
   "failures": [
-    "Airtel Payments Bank (IT): company discovery timeout",
-    "Alibaba: company discovery timeout",
-    "Alice Blue (IT): company discovery timeout",
+    "Agco India (IT): search returned anti-bot page",
+    "Akrivia HCM: search returned anti-bot page",
+    "Alfa Romeo India (IT): search returned anti-bot page",
+    "Altran India (Capgemini Engineering): search returned anti-bot page",
+    "Bajaj Auto Tech: search returned anti-bot page",
+    "Bajaj Markets: search returned anti-bot page",
     "Bank of America India: search returned anti-bot page",
     "Blinkit (IT): search returned anti-bot page",
-    "Bloomberg: company discovery timeout",
     "BMC Software: search returned anti-bot page",
-    "BMW India (IT): company discovery timeout",
-    "BNY Mellon India: company discovery timeout",
-    "Bobcat India (IT): company discovery timeout",
-    "Boeing India Engineering Center: company discovery timeout",
-    "Bogdan India (IT): company discovery timeout",
-    "Booking Holdings India: company discovery timeout",
-    "Booking.com India: company discovery timeout",
-    "BookMyShow: company discovery timeout",
-    "Bosch Global Software Technologies: company discovery timeout",
-    "Bot.Mp: company discovery timeout",
-    "Bowler India (IT): company discovery timeout",
-    "Box8: company discovery timeout",
-    "BPCL (IT): company discovery timeout",
-    "Brainvire Infotech: company discovery timeout",
-    "Brilliance India (IT): company discovery timeout",
-    "Brillio: company discovery timeout",
-    "Bristol India (IT): company discovery timeout",
-    "Broadcom: company discovery timeout",
-    "BrowserStack: company discovery timeout",
-    "BSNL (IT): company discovery timeout",
-    "BSNL Technology Division: company discovery timeout",
-    "Bugatti India (IT): company discovery timeout",
-    "BYJU'S: company discovery timeout",
-    "Cadence: company discovery timeout",
-    "Cadence Design Systems India: company discovery timeout",
-    "CallHealth: company discovery timeout",
-    "Calsoft: company discovery timeout",
-    "Can Fin Homes (IT): company discovery timeout",
-    "Canara Bank (IT): company discovery timeout",
-    "Canoo: company discovery timeout",
-    "Capillary: company discovery timeout",
-    "Capita India: company discovery timeout",
-    "Captain India (IT): company discovery timeout",
-    "CarDekho: company discovery timeout",
-    "CarTrade Tech: company discovery timeout",
-    "Case India (IT): company discovery timeout",
-    "Cashfree: company discovery timeout",
-    "Cashfree Payments: company discovery timeout",
-    "Caterpillar India: company discovery timeout",
-    "Caterpillar India (IT): company discovery timeout",
-    "Catholic Syrian Bank (IT): company discovery timeout",
-    "CCAvenue: company discovery timeout",
-    "CDAC: company discovery timeout"
+    "Cohesity: company discovery timeout",
+    "CtrlS Datacenters: company discovery timeout",
+    "Cuelogic Technologies: company discovery timeout",
+    "Cuemath: company discovery timeout",
+    "Cummins India (IT): company discovery timeout",
+    "Cupra India (IT): company discovery timeout",
+    "CureFit Healthcare: company discovery timeout",
+    "Curefoods: company discovery timeout",
+    "D-Mart (IT): company discovery timeout",
+    "D. E. Shaw: company discovery timeout",
+    "Dailyhunt: company discovery timeout",
+    "Daimler India: company discovery timeout",
+    "Daimler India (IT): company discovery timeout",
+    "Darwinbox: company discovery timeout",
+    "Datamatics: company discovery timeout",
+    "DBFS (IT): company discovery timeout",
+    "DBS Bank India: company discovery timeout",
+    "DCB Bank (IT): company discovery timeout",
+    "DealShare: company discovery timeout",
+    "Delhivery: company discovery timeout",
+    "Deutsche Bank: company discovery timeout",
+    "Dhanlaxmi Bank (IT): company discovery timeout",
+    "DICGC (IT): company discovery timeout",
+    "Digio: company discovery timeout",
+    "Dish Network Technologies India: company discovery timeout",
+    "District (by Zomato): company discovery timeout",
+    "DocsApp: company discovery timeout",
+    "Dongfeng India (IT): company discovery timeout",
+    "Doosan India (IT): company discovery timeout",
+    "DraftKings: company discovery timeout",
+    "DRDO (IT): company discovery timeout",
+    "DRDO (Software Engineering): company discovery timeout",
+    "Dream11: company discovery timeout",
+    "Drift India: company discovery timeout",
+    "Drivezy (IT): company discovery timeout",
+    "Droom: company discovery timeout",
+    "DS India (IT): company discovery timeout"
   ]
 }
