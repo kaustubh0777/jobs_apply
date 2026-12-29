@@ -1,9 +1,53 @@
 {
-  "generatedAt": "2026-12-28T19:11:18.092Z",
+  "generatedAt": "2026-12-29T03:02:14.359Z",
   "batchSize": 120,
-  "successfulCount": 0,
-  "failedCount": 12,
+  "successfulCount": 4,
+  "failedCount": 2,
   "results": [
+    {
+      "company": "Alfa Romeo India (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://www.alfaindia.com/career/",
+        "title": "Career - Alfa India",
+        "discoveredAt": "2026-12-29T03:02:13.344Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Algoworks Solutions",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.algoworks.com/careers/",
+        "title": "Algoworks Careers | Join and Build a Career with Global Impacts",
+        "discoveredAt": "2026-12-29T03:02:13.539Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Caterham India (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://caterhamcars.com/en/about/careers",
+        "title": "Careers - Job Opportunities | Caterham Cars",
+        "discoveredAt": "2026-12-29T03:02:13.400Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "CIGNEX Datamatics",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.datamatics.com/human-resources/job-openings",
+        "title": "Job Openings. Career Opportunities in Tech, Consulting ... - Datamatics",
+        "discoveredAt": "2026-12-29T03:02:13.503Z",
+        "discoveryMethod": "search-result"
+      }
+    },
     {
       "company": "Agritrac India (IT)",
       "found": {
@@ -5459,64 +5503,10 @@
         "discoveredAt": "2026-11-04T18:02:40.967Z",
         "discoveryMethod": "common-career-path"
       }
-    },
-    {
-      "company": "Indus Valley Partners",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://indusvalleypartners.com/careers/",
-        "title": "Careers",
-        "discoveredAt": "2026-11-04T18:02:46.383Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "KhetiGaadi",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://khetigaadi.com/career/en",
-        "title": "We Are Hiring",
-        "discoveredAt": "2026-11-04T18:03:33.157Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Kissflow",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://kissflow.com/careers",
-        "title": "Careers - Kissflow",
-        "discoveredAt": "2026-11-04T18:03:35.069Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "KLA",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://kla.com/careers",
-        "title": "KLA careers",
-        "discoveredAt": "2026-11-04T18:03:34.321Z",
-        "discoveryMethod": "common-career-path"
-      }
     }
   ],
   "failures": [
-    "Agco India (IT): company discovery timeout",
-    "Akrivia HCM: company discovery timeout",
-    "Alfa Romeo India (IT): search returned anti-bot page",
-    "Altran India (Capgemini Engineering): company discovery timeout",
-    "Bain & Company India: company discovery timeout",
-    "Bajaj Allianz Tech: company discovery timeout",
-    "Bajaj Auto Tech: company discovery timeout",
-    "Bajaj Markets: company discovery timeout",
-    "Bank of America India: company discovery timeout",
-    "Blinkit (IT): company discovery timeout",
-    "Bloomberg L.P. India: company discovery timeout",
-    "BMC Software: company discovery timeout"
+    "CASHe: search returned anti-bot page",
+    "Claas India (IT): search returned anti-bot page"
   ]
 }
