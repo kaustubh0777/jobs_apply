@@ -1,9 +1,31 @@
 {
-  "generatedAt": "2026-12-29T12:43:43.471Z",
+  "generatedAt": "2026-12-29T21:17:12.169Z",
   "batchSize": 120,
-  "successfulCount": 1,
-  "failedCount": 1,
+  "successfulCount": 2,
+  "failedCount": 3,
   "results": [
+    {
+      "company": "Affine Analytics",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://affineanalytics.com/about-us/careers/",
+        "title": "Careers",
+        "discoveredAt": "2026-12-29T21:17:09.123Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
+    {
+      "company": "Dezerv",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.dezerv.in/careers/",
+        "title": "Careers",
+        "discoveredAt": "2026-12-29T21:17:09.093Z",
+        "discoveryMethod": "homepage-link-crawl"
+      }
+    },
     {
       "company": "Claas India (IT)",
       "found": {
@@ -5481,31 +5503,11 @@
         "discoveredAt": "2026-11-04T23:45:58.338Z",
         "discoveryMethod": "homepage-link-crawl"
       }
-    },
-    {
-      "company": "Hilton Technology India",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://hiltonglobal.in/careers",
-        "title": "Careers | Hilton Software Technologies Pvt Ltd.",
-        "discoveredAt": "2026-11-04T18:02:45.259Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Hinduja Global Solutions Ltd",
-      "found": {
-        "source": "generic",
-        "confidence": 75,
-        "url": "https://careerpanels.com/company-career-portals/company/hinduja-global-solutions",
-        "title": "Hinduja Global Solutions Careers, Jobs and Official Career Portal ...",
-        "discoveredAt": "2026-11-04T18:02:45.135Z",
-        "discoveryMethod": "search-result"
-      }
     }
   ],
   "failures": [
-    "CASHe: company discovery timeout"
+    "Canoo India (IT): search returned anti-bot page",
+    "Cleartrip: search returned anti-bot page",
+    "Cleartrip (IT): search returned anti-bot page"
   ]
 }
