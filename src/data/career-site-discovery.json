@@ -1,9 +1,20 @@
 {
-  "generatedAt": "2026-12-29T03:02:14.359Z",
+  "generatedAt": "2026-12-29T12:43:43.471Z",
   "batchSize": 120,
-  "successfulCount": 4,
-  "failedCount": 2,
+  "successfulCount": 1,
+  "failedCount": 1,
   "results": [
+    {
+      "company": "Claas India (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.claas.com/en-in/about-claas/career-light",
+        "title": "Careers | CLAAS",
+        "discoveredAt": "2026-12-29T12:43:36.766Z",
+        "discoveryMethod": "search-result"
+      }
+    },
     {
       "company": "Alfa Romeo India (IT)",
       "found": {
@@ -5492,21 +5503,9 @@
         "discoveredAt": "2026-11-04T18:02:45.135Z",
         "discoveryMethod": "search-result"
       }
-    },
-    {
-      "company": "IIFL Securities (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://iiflsecurities.com/careers",
-        "title": "Open Demat Account Online: Start Investing with our Premium Services | IIFL Capital Services",
-        "discoveredAt": "2026-11-04T18:02:40.967Z",
-        "discoveryMethod": "common-career-path"
-      }
     }
   ],
   "failures": [
-    "CASHe: search returned anti-bot page",
-    "Claas India (IT): search returned anti-bot page"
+    "CASHe: company discovery timeout"
   ]
 }
