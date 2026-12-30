@@ -1,9 +1,53 @@
 {
-  "generatedAt": "2026-12-30T02:46:15.012Z",
+  "generatedAt": "2026-12-30T11:58:42.967Z",
   "batchSize": 120,
-  "successfulCount": 3,
+  "successfulCount": 4,
   "failedCount": 10,
   "results": [
+    {
+      "company": "Canoo India (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://kanooit.com/careers/",
+        "title": "Careers - Kanoo",
+        "discoveredAt": "2026-12-30T11:58:40.622Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Citicorp Services India",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://jobs.citi.com/location/india-jobs/287/1269750/2",
+        "title": "Job Search | Citi Careers",
+        "discoveredAt": "2026-12-30T11:58:40.570Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Coca-Cola India",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.coca-colacompany.com/careers",
+        "title": "Careers at The Coca-Cola Company",
+        "discoveredAt": "2026-12-30T11:58:40.620Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Daffodil Software Pvt Ltd",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.daffodilsw.com/career/",
+        "title": "Careers & Culture at Daffodil Software",
+        "discoveredAt": "2026-12-30T11:58:40.584Z",
+        "discoveryMethod": "search-result"
+      }
+    },
     {
       "company": "Cholamandalam Finance (IT)",
       "found": {
@@ -5459,50 +5503,6 @@
         "discoveredAt": "2026-11-04T23:45:53.075Z",
         "discoveryMethod": "homepage-link-crawl"
       }
-    },
-    {
-      "company": "Mensa Brands",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://mensabrands.com/join-us.html",
-        "title": "Join Us",
-        "discoveredAt": "2026-11-04T23:45:54.377Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Micron",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.micron.com/about/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-11-04T23:45:54.734Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Mindteck",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://mindteck.com/career",
-        "title": "Mindteck Careers",
-        "discoveredAt": "2026-11-04T23:45:55.959Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "MoEngage",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://moengage.com/careers/",
-        "title": "Careers Join our team, make an impact",
-        "discoveredAt": "2026-11-04T23:45:56.449Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
     }
   ],
   "failures": [
@@ -5512,9 +5512,9 @@
     "Aibono: search returned anti-bot page",
     "Airbus: search returned anti-bot page",
     "Allsec Technologies: search returned anti-bot page",
-    "Canoo India (IT): search returned anti-bot page",
-    "Coca-Cola India: search returned anti-bot page",
+    "Crowe India: search returned anti-bot page",
     "Dacia India (IT): search returned anti-bot page",
-    "Daffodil Software Pvt Ltd: search returned anti-bot page"
+    "Darwinbox HR Tech: search returned anti-bot page",
+    "Directi: search returned anti-bot page"
   ]
 }
