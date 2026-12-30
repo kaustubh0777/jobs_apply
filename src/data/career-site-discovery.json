@@ -1,9 +1,42 @@
 {
-  "generatedAt": "2026-12-29T21:17:12.169Z",
+  "generatedAt": "2026-12-30T02:46:15.012Z",
   "batchSize": 120,
-  "successfulCount": 2,
-  "failedCount": 3,
+  "successfulCount": 3,
+  "failedCount": 10,
   "results": [
+    {
+      "company": "Cholamandalam Finance (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://cholarisk.com/careers/",
+        "title": "Cholamandalam Careers | Chola MS Risk Career | Chola MS Jobs",
+        "discoveredAt": "2026-12-30T02:46:12.743Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Cleartrip",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.cleartrip.ae/careers",
+        "title": "Careers at Cleartrip - Join Our Team",
+        "discoveredAt": "2026-12-30T02:46:12.579Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Cleartrip (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.cleartrip.ae/careers",
+        "title": "Careers at Cleartrip - Join Our Team",
+        "discoveredAt": "2026-12-30T02:46:12.671Z",
+        "discoveryMethod": "search-result"
+      }
+    },
     {
       "company": "Affine Analytics",
       "found": {
@@ -5470,44 +5503,18 @@
         "discoveredAt": "2026-11-04T23:45:56.449Z",
         "discoveryMethod": "homepage-link-crawl"
       }
-    },
-    {
-      "company": "Moj",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://moj.com/job-openings/",
-        "title": "Job Openings",
-        "discoveredAt": "2026-11-04T23:45:56.681Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Molbio Diagnostics",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://molbiodiagnostics.com/careers/",
-        "title": "Careers",
-        "discoveredAt": "2026-11-04T23:45:59.041Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "MoneyTap",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://moneytap.com/careers/",
-        "title": "Careers",
-        "discoveredAt": "2026-11-04T23:45:58.338Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
     }
   ],
   "failures": [
+    "ABB India: search returned anti-bot page",
+    "Aditya Birla Money (IT): search returned anti-bot page",
+    "Adobe: search returned anti-bot page",
+    "Aibono: search returned anti-bot page",
+    "Airbus: search returned anti-bot page",
+    "Allsec Technologies: search returned anti-bot page",
     "Canoo India (IT): search returned anti-bot page",
-    "Cleartrip: search returned anti-bot page",
-    "Cleartrip (IT): search returned anti-bot page"
+    "Coca-Cola India: search returned anti-bot page",
+    "Dacia India (IT): search returned anti-bot page",
+    "Daffodil Software Pvt Ltd: search returned anti-bot page"
   ]
 }
