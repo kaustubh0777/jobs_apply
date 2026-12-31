@@ -1,9 +1,42 @@
 {
-  "generatedAt": "2026-12-30T19:40:31.442Z",
+  "generatedAt": "2026-12-31T01:07:06.718Z",
   "batchSize": 120,
-  "successfulCount": 4,
-  "failedCount": 9,
+  "successfulCount": 3,
+  "failedCount": 1,
   "results": [
+    {
+      "company": "Damco Solutions",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.damcogroup.com/careers",
+        "title": "Careers · Damco - Damco Solutions",
+        "discoveredAt": "2026-12-31T01:07:06.541Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Darwinbox HR Tech",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://darwinbox.com/careers",
+        "title": "Careers - Darwinbox | End-to-End HRMS Suite",
+        "discoveredAt": "2026-12-31T01:07:06.052Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Delhivery Supply Chain",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.delhivery.com/careers?trk=public_post_comment-text",
+        "title": "Build Your Career with Delhivery - Join India&#x27;s Leading Logistics Innovator",
+        "discoveredAt": "2026-12-31T01:07:06.062Z",
+        "discoveryMethod": "search-result"
+      }
+    },
     {
       "company": "Auth0",
       "found": {
@@ -5470,50 +5503,9 @@
         "discoveredAt": "2026-11-04T23:45:27.128Z",
         "discoveryMethod": "homepage-link-crawl"
       }
-    },
-    {
-      "company": "Majesco",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.majesco.com/why-majesco/careers/",
-        "title": "Careers",
-        "discoveredAt": "2026-11-04T23:45:51.746Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "Marlabs",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://marlabs.com/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-11-04T23:45:50.579Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "Marriott (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://marriott.com/careers",
-        "title": "Marriott International Careers | Find Job & Career Opportunities",
-        "discoveredAt": "2026-11-04T23:45:51.526Z",
-        "discoveryMethod": "common-career-path"
-      }
     }
   ],
   "failures": [
-    "Aditya Birla Money (IT): company discovery timeout",
-    "Adobe: company discovery timeout",
-    "Aibono: company discovery timeout",
-    "Airbus: company discovery timeout",
-    "Allsec Technologies: company discovery timeout",
-    "Damco Solutions: search returned anti-bot page",
-    "Darwinbox HR Tech: search returned anti-bot page",
-    "Delhivery Supply Chain: search returned anti-bot page",
     "Directi: search returned anti-bot page"
   ]
 }
