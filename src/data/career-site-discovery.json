@@ -1,9 +1,42 @@
 {
-  "generatedAt": "2026-12-31T01:07:06.718Z",
+  "generatedAt": "2026-12-31T09:33:03.404Z",
   "batchSize": 120,
   "successfulCount": 3,
-  "failedCount": 1,
+  "failedCount": 2,
   "results": [
+    {
+      "company": "Airtel X Labs",
+      "found": {
+        "source": "generic",
+        "confidence": 75,
+        "url": "https://erey.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
+        "title": "Search Jobs - Airtel Africa Careers Careers",
+        "discoveredAt": "2026-12-31T09:33:02.727Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Croma Digital",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.croma.com/careers-at-croma",
+        "title": "Career Opportunities at Croma | Buy Electronic Appliances online | Croma",
+        "discoveredAt": "2026-12-31T09:33:03.345Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Directi",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://directiveconsulting.com/about/careers/",
+        "title": "Explore Our Performance Marketing Careers - Directive",
+        "discoveredAt": "2026-12-31T09:33:02.841Z",
+        "discoveryMethod": "search-result"
+      }
+    },
     {
       "company": "Damco Solutions",
       "found": {
@@ -5470,42 +5503,10 @@
         "discoveredAt": "2026-11-04T23:45:23.951Z",
         "discoveryMethod": "search-result"
       }
-    },
-    {
-      "company": "Hino India (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://hino.co.in/careers/",
-        "title": "Careers - HINO",
-        "discoveredAt": "2026-11-04T23:45:25.870Z",
-        "discoveryMethod": "search-result"
-      }
-    },
-    {
-      "company": "Locus",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://locus.com/careers",
-        "title": "Locus careers",
-        "discoveredAt": "2026-11-04T23:45:29.334Z",
-        "discoveryMethod": "common-career-path"
-      }
-    },
-    {
-      "company": "Locus.sh",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://locus.sh/careers/",
-        "title": "Careers",
-        "discoveredAt": "2026-11-04T23:45:27.128Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
     }
   ],
   "failures": [
-    "Directi: search returned anti-bot page"
+    "Arcesium: search returned anti-bot page",
+    "Crofarm (IT): search returned anti-bot page"
   ]
 }
