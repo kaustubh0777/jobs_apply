@@ -1,9 +1,31 @@
 {
-  "generatedAt": "2026-12-31T09:33:03.404Z",
+  "generatedAt": "2026-12-31T17:57:41.887Z",
   "batchSize": 120,
-  "successfulCount": 3,
-  "failedCount": 2,
+  "successfulCount": 2,
+  "failedCount": 0,
   "results": [
+    {
+      "company": "Arcesium",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.arcesium.com/careers",
+        "title": "Careers - Arcesium",
+        "discoveredAt": "2026-12-31T17:57:41.883Z",
+        "discoveryMethod": "search-result"
+      }
+    },
+    {
+      "company": "Crofarm (IT)",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://crofarm-talent.freshteam.com/jobs",
+        "title": "Careers - Freshteam",
+        "discoveredAt": "2026-12-31T17:57:41.793Z",
+        "discoveryMethod": "search-result"
+      }
+    },
     {
       "company": "Airtel X Labs",
       "found": {
@@ -5481,32 +5503,7 @@
         "discoveredAt": "2026-11-05T06:57:29.200Z",
         "discoveryMethod": "homepage-link-crawl"
       }
-    },
-    {
-      "company": "North East Small Finance Bank (IT)",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://northeastsmallfinancebank.com/careers",
-        "title": "Careers",
-        "discoveredAt": "2026-11-05T06:57:31.511Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
-    },
-    {
-      "company": "HashiCorp",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://www.hashicorp.com/en/careers",
-        "title": "Careers Overview - HashiCorp",
-        "discoveredAt": "2026-11-04T23:45:23.951Z",
-        "discoveryMethod": "search-result"
-      }
     }
   ],
-  "failures": [
-    "Arcesium: search returned anti-bot page",
-    "Crofarm (IT): search returned anti-bot page"
-  ]
+  "failures": []
 }
