@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-01T07:06:57.816Z",
+  "generatedAt": "2027-01-01T16:47:13.210Z",
   "batchSize": 120,
-  "successfulCount": 1,
-  "failedCount": 2,
+  "successfulCount": 0,
+  "failedCount": 0,
   "results": [
     {
       "company": "Desktop Metal",
@@ -5505,8 +5505,5 @@
       }
     }
   ],
-  "failures": [
-    "3i Infotech: company discovery timeout",
-    "Addverb Technologies: company discovery timeout"
-  ]
+  "failures": []
 }
