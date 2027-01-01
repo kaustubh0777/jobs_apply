@@ -1,9 +1,20 @@
 {
-  "generatedAt": "2026-12-31T23:41:44.455Z",
+  "generatedAt": "2027-01-01T07:06:57.816Z",
   "batchSize": 120,
-  "successfulCount": 0,
-  "failedCount": 0,
+  "successfulCount": 1,
+  "failedCount": 2,
   "results": [
+    {
+      "company": "Desktop Metal",
+      "found": {
+        "source": "generic",
+        "confidence": 95,
+        "url": "https://www.desktopmetal.com/careers",
+        "title": "Partner with the binder jetting leaders | Desktop Metal",
+        "discoveredAt": "2027-01-01T07:06:52.131Z",
+        "discoveryMethod": "search-result"
+      }
+    },
     {
       "company": "Arcesium",
       "found": {
@@ -5492,18 +5503,10 @@
         "discoveredAt": "2026-11-05T06:57:28.658Z",
         "discoveryMethod": "homepage-link-crawl"
       }
-    },
-    {
-      "company": "Noom",
-      "found": {
-        "source": "generic",
-        "confidence": 95,
-        "url": "https://noom.com/careers/",
-        "title": "Careers",
-        "discoveredAt": "2026-11-05T06:57:29.200Z",
-        "discoveryMethod": "homepage-link-crawl"
-      }
     }
   ],
-  "failures": []
+  "failures": [
+    "3i Infotech: company discovery timeout",
+    "Addverb Technologies: company discovery timeout"
+  ]
 }
