@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T00:13:42.337Z",
+  "generatedAt": "2027-01-02T06:42:31.763Z",
   "sourceNote": "Fetched from each company in the Excel-backed catalog using known ATS portals plus direct official company career pages when configured or confirmed. Generic official pages are only trusted when the script finds structured JobPosting data or a supported official payload such as Google, Amazon, Apple, Flipkart, or Meta Careers.",
   "sourceStats": {
     "companyCatalogSize": 1649,
@@ -7,7 +7,7 @@
     "unconfiguredRemaining": 687,
     "discoveryProbedThisRun": 0,
     "totalSourcesAttempted": 467,
-    "successfulSources": 173,
+    "successfulSources": 176,
     "cutoffDays": 90,
     "genericSourcesConfirmed": 15,
     "genericCandidatesProbedThisRun": 498,
@@ -42,18 +42,15 @@
     "Angel One (IT) LV 404",
     "Angel One Technology LV 404",
     "Atlassian LV 404",
-    "This operation was aborted",
+    "Atlassian Bengaluru LV 404",
     "Axis Bank Technology LV 404",
     "Better.com LV 404",
-    "This operation was aborted",
     "Clari India LV 404",
-    "This operation was aborted",
     "FIS Global India LV 404",
     "Hotstar LV 404",
     "Hotstar (Disney+ Hotstar) LV 404",
     "Mistral Solutions LV 404",
     "Netflix LV 404",
-    "This operation was aborted",
     "Plaid LV 404",
     "Plivo LV 404",
     "Starlink Ashby: Starlink AB 404",
@@ -63,7 +60,10 @@
     "Bank of America Continuum Solutions Workday: no working datacenter found",
     "Ciena India Workday: no working datacenter found",
     "Citi India Tech Workday: no working datacenter found",
-    "Citroen India (IT) Workday: no working datacenter found"
+    "Citroen India (IT) Workday: no working datacenter found",
+    "Cyient Workday: no working datacenter found",
+    "Deloitte India Workday: no working datacenter found",
+    "Deutsche Bank Global Technology India Workday: no working datacenter found"
   ],
   "jobs": [
     {
@@ -9641,6 +9641,27 @@
       "directApplyUrl": "https://stripe.com/jobs/search?gh_jid=8185012",
       "department": "8516 Payments Global",
       "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue and accelerate new business opportunities. Our mis"
+    },
+    {
+      "id": "lever-outreach-75b437e3-8c71-4df7-905b-fddf7c68fd19",
+      "role": "Staff Software Engineer (Backend)",
+      "company": "Outreach India",
+      "companyType": "Product",
+      "location": "Hyderabad",
+      "country": "India",
+      "countryGroup": "India",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryCurrency": "INR",
+      "experienceMin": 7,
+      "experienceMax": null,
+      "experienceLabel": "7+ yrs est.",
+      "experienceSource": "Estimated from seniority",
+      "postedAt": "2026-10-19T10:26:32.590Z",
+      "source": "Lever career portal",
+      "directApplyUrl": "https://jobs.lever.co/outreach/75b437e3-8c71-4df7-905b-fddf7c68fd19",
+      "department": "Engineering",
+      "summary": "About Outreach\nOutreach is a leading agentic AI platform built for revenue teams. Outreach lets revenue leaders hireAI agents that act rather than advise, working as true teammates that expand capacity and embed the skills of top sellers across every go-to-market workflow, from p"
     },
     {
       "id": "greenhouse-five9-6227958004",
@@ -49100,27 +49121,6 @@
       "directApplyUrl": "https://boards.greenhouse.io/spacex/jobs/8950291002?gh_jid=8950291002",
       "department": "Falcon Engineering",
       "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars."
-    },
-    {
-      "id": "greenhouse-samsara-8364980",
-      "role": "Senior Software Engineer I",
-      "company": "Samsara",
-      "companyType": "Product",
-      "location": "Remote - Toronto",
-      "country": "Canada",
-      "countryGroup": "Global",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": "INR",
-      "experienceMin": 4,
-      "experienceMax": null,
-      "experienceLabel": "4+ yrs",
-      "experienceSource": "Portal requirement",
-      "postedAt": "2026-11-18T19:16:45-05:00",
-      "source": "Greenhouse career portal",
-      "directApplyUrl": "https://www.samsara.com/company/careers/roles/8364980?gh_jid=8364980",
-      "department": "Safety",
-      "summary": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we"
     },
     {
       "id": "smartrecruiters-kioxia-744000162406139",
